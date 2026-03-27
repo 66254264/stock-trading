@@ -66,10 +66,13 @@
 
 <script setup>
 import { ref, reactive, computed, watch, onMounted } from 'vue'
+import { useRoute } from 'vue-router'
 import { ReloadOutlined } from '@ant-design/icons-vue'
 import { useTradingStore } from '../stores/trading'
 import { fetchKLine, fetchStockNames } from '../api/data'
 import KLinePanel from '../components/charts/KLinePanel.vue'
+
+const route = useRoute()
 
 const store = useTradingStore()
 
@@ -171,7 +174,11 @@ onMounted(async () => {
   await store.fetchAll()
   store.fetchDecisionsData()
   await loadStockNames()
-  if (codeOptions.value.length) {
+
+  const queryCode = route.query.code
+  if (queryCode) {
+    selectedCode.value = String(queryCode)
+  } else if (codeOptions.value.length) {
     selectedCode.value = codeOptions.value[0].value
   }
 })

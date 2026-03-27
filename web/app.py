@@ -467,15 +467,73 @@ async def decision_history():
         return JSONResponse({"error": str(e)}, status_code=500)
 
 
-# ====================== 股票名称缓存 ======================
+# ====================== 智能选股 API ======================
+
+@app.get("/api/screener/result")
+async def screener_result():
+    """获取最新智能选股结果"""
+    if _trading_engine is None:
+        return JSONResponse({"stocks": [], "date": "", "count": 0})
+    try:
+        return JSONResponse(_trading_engine.get_screener_result())
+    except Exception as e:
+        return JSONResponse({"error": str(e)}, status_code=500)
+
+
+@app.post("/api/screener/run")
+async def screener_run(request: Request):
+    """手动触发智能选股（支持 top_n 参数）"""
+    if _trading_engine is None:
+        return JSONResponse({"error": "引擎未启动"}, status_code=400)
+    try:
+        body = {}
+        try:
+            body = await request.json()
+        except Exception:
+            pass
+        top_n = int(body.get("top_n", 20))
+        result = _trading_engine.run_screener_manual(top_n=top_n)
+        return JSONResponse(result)
+    except Exception as e:
+        return JSONResponse({"error": str(e)}, status_code=500)
+
+
+@app.post("/api/screener/merge")
+async def screener_merge(request: Request):
+    """将选中的股票合并到监控股票池"""
+    if _trading_engine is None:
+        return JSONResponse({"error": "引擎未启动"}, status_code=400)
+    try:
+        body = await request.json()
+        codes = body.get("codes", [])
+        if not codes:
+            return JSONResponse({"error": "未选择股票"}, status_code=400)
+        old_pool = list(_trading_engine.stock_codes)
+        old_set = set(old_pool)
+        added = [c for c in codes if c not in old_set]
+        if added:
+            merged = old_pool + added
+            _trading_engine.update_stock_codes(merged)
+        return JSONResponse({
+            "success": True,
+            "added": added,
+            "added_count": len(added),
+            "total_count": len(_trading_engine.stock_codes),
+        })
+    except Exception as e:
+        return JSONResponse({"error": str(e)}, status_code=500)
+
+
+# ====================== 股票名称缓存（腾讯优先）======================
 
 import akshare as ak
+from data.data_provider import _fetch_realtime_tencent
 
 _stock_name_cache: dict = {}
 _stock_name_cache_ts: float = 0
 
 def _ensure_name_cache():
-    """懒加载并缓存 A 股代码→名称映射，每天刷新一次"""
+    """懒加载并缓存 A 股代码→名称映射（腾讯优先，AKShare降级），每天刷新一次"""
     global _stock_name_cache, _stock_name_cache_ts
     import time
     if _stock_name_cache and (time.time() - _stock_name_cache_ts < 86400):
@@ -488,23 +546,55 @@ def _ensure_name_cache():
         pass
 
 def _get_stock_name(code: str) -> str:
+    """获取股票名称：缓存 → 腾讯实时 → 空"""
     _ensure_name_cache()
-    return _stock_name_cache.get(code, "")
+    name = _stock_name_cache.get(code, "")
+    if name:
+        return name
+    try:
+        data = _fetch_realtime_tencent([code])
+        if code in data and data[code].get("name"):
+            _stock_name_cache[code] = data[code]["name"]
+            return data[code]["name"]
+    except Exception:
+        pass
+    return ""
 
 
 @app.get("/api/data/stock_names")
 async def stock_names(codes: str = Query("", description="逗号分隔的股票代码")):
-    """批量查询股票代码→中文名称"""
+    """批量查询股票代码→中文名称（腾讯补全缺失的名称）"""
     _ensure_name_cache()
     if codes:
         code_list = [c.strip() for c in codes.split(",") if c.strip()]
     else:
         code_list = list(_stock_name_cache.keys())[:50]
     result = {c: _stock_name_cache.get(c, "") for c in code_list}
+
+    missing = [c for c, n in result.items() if not n]
+    if missing:
+        try:
+            tc_data = _fetch_realtime_tencent(missing)
+            for c in missing:
+                if c in tc_data and tc_data[c].get("name"):
+                    result[c] = tc_data[c]["name"]
+                    _stock_name_cache[c] = tc_data[c]["name"]
+        except Exception:
+            pass
     return JSONResponse(result)
 
 
 # ====================== K线数据 API ======================
+
+_CN_TZ = pd.Timestamp.now(tz="Asia/Shanghai").tzinfo
+
+def _to_china_ms(dt) -> int:
+    """将 naive datetime 当作中国时间转为正确的 POSIX 毫秒时间戳"""
+    ts = pd.Timestamp(dt)
+    if ts.tzinfo is None:
+        ts = ts.tz_localize("Asia/Shanghai")
+    return int(ts.timestamp() * 1000)
+
 
 @app.get("/api/data/kline/{code}")
 async def get_kline(
@@ -525,7 +615,7 @@ async def get_kline(
             records = []
             for _, row in df.iterrows():
                 records.append({
-                    "timestamp": int(pd.Timestamp(row["date"]).timestamp() * 1000),
+                    "timestamp": _to_china_ms(row["date"]),
                     "open": float(row["open"]),
                     "high": float(row["high"]),
                     "low": float(row["low"]),
@@ -543,7 +633,7 @@ async def get_kline(
             for _, row in df.iterrows():
                 ts = row.get("timestamp", row.get("date"))
                 records.append({
-                    "timestamp": int(pd.Timestamp(ts).timestamp() * 1000),
+                    "timestamp": _to_china_ms(ts),
                     "open": float(row["open"]),
                     "high": float(row["high"]),
                     "low": float(row["low"]),

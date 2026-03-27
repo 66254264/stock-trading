@@ -38,6 +38,7 @@ from data.realtime_feed import (
     get_market_state, MarketState, is_trading_time,
 )
 from data.data_provider import get_stock_daily, get_index_daily
+from strategies.stock_screener import StockScreener
 from monitor.trade_logger import TradeLogger
 from monitor.alert import AlertManager, AlertType, AlertLevel
 from monitor.health_check import HealthChecker, PauseReason
@@ -163,6 +164,15 @@ class TradingEngine:
         self._decision_history: list = []
         self._max_decision_history = 50
 
+        # ===== 智能选股系统 =====
+        screener_cfg = t_cfg.get("screener", {})
+        self.screener = StockScreener(
+            top_n=screener_cfg.get("top_n", 20),
+            cache_dir=self._state_dir,
+        )
+        self._screener_auto = screener_cfg.get("auto", True)
+        self._screener_last_date = ""
+
     # ======================== 生命周期管理 ========================
 
     def start(self):
@@ -273,6 +283,9 @@ class TradingEngine:
         equity = balance.get("total", 0)
         self.health_checker.new_trading_day(equity)
         self._daily_trades_count = 0
+
+        # 智能选股：每日自动筛选并合并到股票池
+        self._run_screener_if_needed()
 
         self._load_history_data()
         self._update_market_environment()
@@ -974,6 +987,11 @@ class TradingEngine:
             "strategy_names": [s.name for s in self.strategies],
             "strategy_keys": self._strategy_keys,
             "market_regime": self._regime_state.to_dict(),
+            "screener": {
+                "auto": self._screener_auto,
+                "last_date": self.screener.last_run_date,
+                "count": len(self.screener.get_recommended_codes()),
+            },
         }
 
     def get_today_trades(self) -> List[dict]:
@@ -1015,6 +1033,42 @@ class TradingEngine:
                 return json.load(f)
         except Exception:
             return {}
+
+    # ======================== 智能选股 ========================
+
+    def _run_screener_if_needed(self):
+        """每日自动选股（仅筛选，不自动合并到股票池）"""
+        today = date.today().isoformat()
+        if not self._screener_auto:
+            return
+        if self._screener_last_date == today:
+            return
+        if self.screener.last_run_date == today:
+            self._screener_last_date = today
+            logger.info("智能选股完成（已有缓存） | 等待用户在前端手动选择合并")
+            return
+        try:
+            logger.info("开始每日智能选股...")
+            self.screener.run()
+            self._screener_last_date = today
+            logger.info("智能选股完成 | 等待用户在前端手动选择合并")
+        except Exception as e:
+            logger.error(f"智能选股失败: {e}")
+
+    def run_screener_manual(self, top_n: int = 20) -> Dict:
+        """手动触发智能选股（支持指定数量）"""
+        try:
+            self.screener.top_n = top_n
+            result = self.screener.run()
+            self._screener_last_date = date.today().isoformat()
+            return {"success": True, "count": len(result), "result": self.screener.get_result()}
+        except Exception as e:
+            logger.error(f"手动选股失败: {e}")
+            return {"success": False, "error": str(e)}
+
+    def get_screener_result(self) -> Dict:
+        """获取最新选股结果"""
+        return self.screener.get_result()
 
     def update_stock_codes(self, codes: List[str]):
         """运行时更新监控股票池"""

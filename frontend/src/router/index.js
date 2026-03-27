@@ -18,6 +18,12 @@ const routes = [
     meta: { title: '决策透明', icon: 'AimOutlined' },
   },
   {
+    path: '/screener',
+    name: 'Screener',
+    component: () => import('../views/ScreenerView.vue'),
+    meta: { title: '智能选股', icon: 'ThunderboltOutlined' },
+  },
+  {
     path: '/kline',
     name: 'KLine',
     component: () => import('../views/KLineView.vue'),

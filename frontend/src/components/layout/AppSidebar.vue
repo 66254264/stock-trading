@@ -21,6 +21,10 @@
         <template #icon><DashboardOutlined /></template>
         <span>实时监控</span>
       </a-menu-item>
+      <a-menu-item key="screener">
+        <template #icon><ThunderboltOutlined /></template>
+        <span>智能选股</span>
+      </a-menu-item>
       <a-menu-item key="decision">
         <template #icon><AimOutlined /></template>
         <span>决策透明</span>
@@ -46,6 +50,7 @@ import { computed } from 'vue'
 import { useRouter, useRoute } from 'vue-router'
 import {
   DashboardOutlined,
+  ThunderboltOutlined,
   AimOutlined,
   StockOutlined,
   ExperimentOutlined,
@@ -57,11 +62,12 @@ defineEmits(['toggle'])
 
 const router = useRouter()
 const route = useRoute()
-const menuKeyMap = { Monitor: 'monitor', Decision: 'decision', KLine: 'kline', Backtest: 'backtest', Logs: 'logs' }
+const menuKeyMap = { Monitor: 'monitor', Screener: 'screener', Decision: 'decision', KLine: 'kline', Backtest: 'backtest', Logs: 'logs' }
 const currentRoute = computed(() => menuKeyMap[route.name] || 'monitor')
 
 const routeNameMap = {
   monitor: 'Monitor',
+  screener: 'Screener',
   decision: 'Decision',
   kline: 'KLine',
   backtest: 'Backtest',

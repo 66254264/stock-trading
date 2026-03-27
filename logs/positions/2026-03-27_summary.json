@@ -131,5 +131,119 @@
     "risk_level": "normal",
     "drawdown": 0.0,
     "mode": "paper"
+  },
+  {
+    "timestamp": "2026-03-27T18:19:40.823125",
+    "type": "daily_summary",
+    "date": "2026-03-27",
+    "balance": {
+      "total": 999676.5,
+      "available": 859315.28,
+      "market_value": 140361.22,
+      "frozen": 0,
+      "initial_capital": 1000000,
+      "total_pnl": -323.5,
+      "total_pnl_pct": -0.03
+    },
+    "position_count": 3,
+    "daily_trades": 0,
+    "risk_level": "normal",
+    "drawdown": 0.0,
+    "mode": "paper"
+  },
+  {
+    "timestamp": "2026-03-27T18:31:43.252303",
+    "type": "daily_summary",
+    "date": "2026-03-27",
+    "balance": {
+      "total": 999676.5,
+      "available": 859315.28,
+      "market_value": 140361.22,
+      "frozen": 0,
+      "initial_capital": 1000000,
+      "total_pnl": -323.5,
+      "total_pnl_pct": -0.03
+    },
+    "position_count": 3,
+    "daily_trades": 0,
+    "risk_level": "normal",
+    "drawdown": 0.0,
+    "mode": "paper"
+  },
+  {
+    "timestamp": "2026-03-27T18:37:31.456508",
+    "type": "daily_summary",
+    "date": "2026-03-27",
+    "balance": {
+      "total": 999676.5,
+      "available": 859315.28,
+      "market_value": 140361.22,
+      "frozen": 0,
+      "initial_capital": 1000000,
+      "total_pnl": -323.5,
+      "total_pnl_pct": -0.03
+    },
+    "position_count": 3,
+    "daily_trades": 0,
+    "risk_level": "normal",
+    "drawdown": 0.0,
+    "mode": "paper"
+  },
+  {
+    "timestamp": "2026-03-27T18:47:57.431658",
+    "type": "daily_summary",
+    "date": "2026-03-27",
+    "balance": {
+      "total": 999676.5,
+      "available": 859315.28,
+      "market_value": 140361.22,
+      "frozen": 0,
+      "initial_capital": 1000000,
+      "total_pnl": -323.5,
+      "total_pnl_pct": -0.03
+    },
+    "position_count": 3,
+    "daily_trades": 0,
+    "risk_level": "normal",
+    "drawdown": 0.0,
+    "mode": "paper"
+  },
+  {
+    "timestamp": "2026-03-27T18:54:59.449171",
+    "type": "daily_summary",
+    "date": "2026-03-27",
+    "balance": {
+      "total": 999676.5,
+      "available": 859315.28,
+      "market_value": 140361.22,
+      "frozen": 0,
+      "initial_capital": 1000000,
+      "total_pnl": -323.5,
+      "total_pnl_pct": -0.03
+    },
+    "position_count": 3,
+    "daily_trades": 0,
+    "risk_level": "normal",
+    "drawdown": 0.0,
+    "mode": "paper"
+  },
+  {
+    "timestamp": "2026-03-27T18:58:39.805708",
+    "type": "daily_summary",
+    "date": "2026-03-27",
+    "balance": {
+      "total": 999676.5,
+      "available": 859315.28,
+      "market_value": 140361.22,
+      "frozen": 0,
+      "initial_capital": 1000000,
+      "total_pnl": -323.5,
+      "total_pnl_pct": -0.03
+    },
+    "position_count": 3,
+    "daily_trades": 0,
+    "risk_level": "normal",
+    "drawdown": 0.0,
+    "mode": "paper"
   }
 ]

@@ -57,7 +57,7 @@
 
       <div class="panel">
         <div class="panel-title">权益曲线 vs 沪深300</div>
-        <div ref="equityRef" style="height:360px;" />
+        <div ref="equityRef" style="height:360px;width:100%;"></div>
       </div>
 
       <div v-if="result.trades?.length" class="panel">
@@ -186,7 +186,8 @@ async function onBacktest() {
     if (data.error) { error.value = data.error; return }
     result.value = data
     await nextTick()
-    renderEquity(data)
+    await nextTick()
+    await renderEquity(data)
   } catch (e) {
     error.value = '请求失败: ' + e.message
   } finally {
@@ -211,39 +212,68 @@ async function onWalkForward() {
 
 async function renderEquity(data) {
   if (!equityRef.value || !data.equity) return
-  const { DualAxes } = await import('@antv/g2plot')
-  if (equityChart) { equityChart.destroy(); equityChart = null }
 
-  const eq = data.equity
-  const bm = data.benchmark || { dates: [], values: [] }
-  const base = eq.values[0]
-  const bmBase = bm.values[0] || 1
-  const bmMap = {}
-  bm.dates.forEach((d, i) => { bmMap[d] = (bm.values[i] / bmBase - 1) * 100 })
+  try {
+    const { Line } = await import('@antv/g2plot')
 
-  const lineData = eq.dates.map((d, i) => ({
-    date: d,
-    strategy: ((eq.values[i] / base - 1) * 100),
-    benchmark: bmMap[d] ?? null,
-  }))
+    if (equityChart) {
+      try { equityChart.destroy() } catch (_) {}
+      equityChart = null
+    }
 
-  equityChart = new DualAxes(equityRef.value, {
-    data: [lineData, lineData],
-    xField: 'date',
-    yField: ['strategy', 'benchmark'],
-    geometryOptions: [
-      { geometry: 'line', smooth: true, color: '#6c63ff', lineStyle: { lineWidth: 2 } },
-      { geometry: 'line', smooth: true, color: '#ff9800', lineStyle: { lineWidth: 1, lineDash: [4, 4] } },
-    ],
-    yAxis: {
-      strategy: { label: { formatter: v => v.toFixed(1) + '%', style: { fill: '#555' } } },
-      benchmark: { label: { style: { fill: '#555' } } },
-    },
-    xAxis: { label: { style: { fill: '#555' } } },
-    legend: { itemName: { style: { fill: '#888' } } },
-    theme: { background: 'transparent' },
-  })
-  equityChart.render()
+    const eq = data.equity
+    const bm = data.benchmark || { dates: [], values: [] }
+    if (!eq.dates || !eq.dates.length) return
+
+    const base = eq.values[0] || 1
+    const bmBase = bm.values[0] || 1
+    const bmMap = {}
+    if (bm.dates) {
+      bm.dates.forEach((d, i) => { bmMap[d] = +((bm.values[i] / bmBase - 1) * 100).toFixed(2) })
+    }
+
+    const chartData = []
+    eq.dates.forEach((d, i) => {
+      chartData.push({ date: d, value: +((eq.values[i] / base - 1) * 100).toFixed(2), type: '策略收益' })
+    })
+    eq.dates.forEach((d) => {
+      if (bmMap[d] !== undefined) {
+        chartData.push({ date: d, value: bmMap[d], type: '沪深300' })
+      }
+    })
+
+    if (!chartData.length) return
+
+    equityChart = new Line(equityRef.value, {
+      data: chartData,
+      xField: 'date',
+      yField: 'value',
+      seriesField: 'type',
+      smooth: true,
+      color: ['#6c63ff', '#ff9800'],
+      lineStyle: { lineWidth: 2 },
+      yAxis: {
+        label: {
+          formatter: (v) => parseFloat(v).toFixed(1) + '%',
+          style: { fill: '#888' },
+        },
+        grid: { line: { style: { stroke: '#2a2a4a', lineWidth: 1 } } },
+      },
+      xAxis: {
+        label: { style: { fill: '#888' }, autoRotate: true },
+        tickCount: 8,
+      },
+      legend: {
+        position: 'top-right',
+        itemName: { style: { fill: '#ccc' } },
+      },
+      tooltip: { showMarkers: true, shared: true },
+      theme: { background: 'transparent' },
+    })
+    equityChart.render()
+  } catch (e) {
+    console.error('权益曲线渲染失败:', e)
+  }
 }
 </script>
 
