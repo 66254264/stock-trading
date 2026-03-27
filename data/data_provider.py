@@ -351,6 +351,74 @@ def get_stock_list() -> list:
         return []
 
 
+def get_stock_minute(code: str, period: str = "5",
+                     start_date: str = None, end_date: str = None,
+                     retries: int = 2) -> pd.DataFrame:
+    """
+    获取个股分钟级K线数据
+    period: "1", "5", "15", "30", "60"
+    """
+    if start_date is None:
+        start_date = (datetime.now() - timedelta(days=5)).strftime("%Y-%m-%d 09:30:00")
+    if end_date is None:
+        end_date = datetime.now().strftime("%Y-%m-%d 15:00:00")
+
+    cache_key = f"min_{code}_{period}_{start_date[:10]}_{end_date[:10]}"
+    cached = _read_cache(cache_key, max_age_hours=0.5)
+    if cached is not None:
+        return cached
+
+    last_err = None
+    for attempt in range(retries + 1):
+        try:
+            if attempt > 0:
+                time.sleep(min(2 ** attempt, 8))
+
+            df = ak.stock_zh_a_hist_min_em(
+                symbol=code,
+                period=period,
+                start_date=start_date,
+                end_date=end_date,
+            )
+            if df is None or df.empty:
+                break
+
+            col_map = {
+                "时间": "timestamp", "开盘": "open", "最高": "high",
+                "最低": "low", "收盘": "close", "成交量": "volume",
+                "成交额": "amount", "最新价": "avg_price",
+            }
+            df = df.rename(columns=col_map)
+
+            keep = ["timestamp", "open", "high", "low", "close", "volume", "amount"]
+            df = df[[c for c in keep if c in df.columns]]
+
+            if "timestamp" in df.columns:
+                df["timestamp"] = pd.to_datetime(df["timestamp"])
+            for col in ["open", "high", "low", "close", "volume", "amount"]:
+                if col in df.columns:
+                    df[col] = pd.to_numeric(df[col], errors="coerce")
+
+            df = df.sort_values("timestamp").reset_index(drop=True)
+            df["code"] = code
+
+            _write_cache(cache_key, df)
+            return df
+
+        except Exception as e:
+            last_err = e
+            if attempt < retries:
+                print(f"[分钟K线] {code} 第{attempt+1}次失败: {type(e).__name__}")
+
+    stale = _read_stale_cache(cache_key)
+    if stale is not None:
+        print(f"[分钟K线降级] {code}: 使用本地缓存")
+        return stale
+
+    print(f"[分钟K线获取失败] {code}: {last_err}")
+    return pd.DataFrame()
+
+
 # ============ 测试用 ============
 if __name__ == "__main__":
     print("测试数据获取...")

@@ -1,23 +1,26 @@
 """
-Web界面 v3 - 回测 + 实时监控仪表盘
+Web界面 v4 - Vue 3 SPA + 回测 + 实时监控 + 决策透明度
 """
 
 import os
 import sys
 import json
+import glob as _glob
 import pandas as pd
 import numpy as np
 from datetime import datetime
 from typing import Dict, List, Optional
 
-from fastapi import FastAPI, Request, Form
-from fastapi.responses import HTMLResponse, JSONResponse
+from fastapi import FastAPI, Request, Form, Query
+from fastapi.responses import HTMLResponse, JSONResponse, FileResponse
 from fastapi.templating import Jinja2Templates
+from fastapi.staticfiles import StaticFiles
+from fastapi.middleware.cors import CORSMiddleware
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import config
-from data.data_provider import get_stock_daily, get_index_daily
+from data.data_provider import get_stock_daily, get_index_daily, get_stock_minute
 from strategies.ma_cross import MACrossStrategy, TripleMAStrategy
 from strategies.macd_strategy import MACDStrategy
 from strategies.bollinger_strategy import BollingerBandStrategy
@@ -33,10 +36,22 @@ from engine.backtest_engine_v3 import MultiStrategyBacktestV3
 from engine.walk_forward import WalkForwardAnalyzer
 from monitor.trade_logger import TradeLogger
 
-app = FastAPI(title="A股量化交易系统 v3", version="3.0")
+app = FastAPI(title="A股智能量化交易系统", version="4.0")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 templates = Jinja2Templates(directory=os.path.join(BASE_DIR, "web", "templates"))
+
+FRONTEND_DIST = os.path.join(BASE_DIR, "frontend", "dist")
+if os.path.isdir(os.path.join(FRONTEND_DIST, "assets")):
+    app.mount("/assets", StaticFiles(directory=os.path.join(FRONTEND_DIST, "assets")), name="frontend-assets")
 
 backtest_results = {}
 
@@ -83,6 +98,9 @@ STRATEGY_REGISTRY = {**LIVE_STRATEGY_REGISTRY, **LEGACY_STRATEGY_REGISTRY}
 
 @app.get("/", response_class=HTMLResponse)
 async def index(request: Request):
+    vue_index = os.path.join(FRONTEND_DIST, "index.html")
+    if os.path.exists(vue_index):
+        return FileResponse(vue_index, media_type="text/html")
     return templates.TemplateResponse(
         request=request,
         name="index.html",
@@ -423,6 +441,158 @@ async def update_alert_config(
     }
     _trading_engine.update_alert_config(cfg)
     return JSONResponse({"status": "ok", "config": cfg})
+
+
+# ====================== 决策透明度 API ======================
+
+@app.get("/api/trading/decisions")
+async def trading_decisions():
+    """获取最近决策数据（含每只股票五维评分）"""
+    if _trading_engine is None:
+        return JSONResponse({"error": "交易引擎未启动"}, status_code=400)
+    try:
+        return JSONResponse(_trading_engine.get_decisions())
+    except Exception as e:
+        return JSONResponse({"error": str(e)}, status_code=500)
+
+
+@app.get("/api/trading/decision_history")
+async def decision_history():
+    """获取最近N条决策历史"""
+    if _trading_engine is None:
+        return JSONResponse({"history": []})
+    try:
+        return JSONResponse({"history": _trading_engine.get_decision_history()})
+    except Exception as e:
+        return JSONResponse({"error": str(e)}, status_code=500)
+
+
+# ====================== 股票名称缓存 ======================
+
+import akshare as ak
+
+_stock_name_cache: dict = {}
+_stock_name_cache_ts: float = 0
+
+def _ensure_name_cache():
+    """懒加载并缓存 A 股代码→名称映射，每天刷新一次"""
+    global _stock_name_cache, _stock_name_cache_ts
+    import time
+    if _stock_name_cache and (time.time() - _stock_name_cache_ts < 86400):
+        return
+    try:
+        df = ak.stock_info_a_code_name()
+        _stock_name_cache = dict(zip(df["code"].astype(str), df["name"]))
+        _stock_name_cache_ts = time.time()
+    except Exception:
+        pass
+
+def _get_stock_name(code: str) -> str:
+    _ensure_name_cache()
+    return _stock_name_cache.get(code, "")
+
+
+@app.get("/api/data/stock_names")
+async def stock_names(codes: str = Query("", description="逗号分隔的股票代码")):
+    """批量查询股票代码→中文名称"""
+    _ensure_name_cache()
+    if codes:
+        code_list = [c.strip() for c in codes.split(",") if c.strip()]
+    else:
+        code_list = list(_stock_name_cache.keys())[:50]
+    result = {c: _stock_name_cache.get(c, "") for c in code_list}
+    return JSONResponse(result)
+
+
+# ====================== K线数据 API ======================
+
+@app.get("/api/data/kline/{code}")
+async def get_kline(
+    code: str,
+    period: str = Query("daily", description="daily/1/5/15/30/60"),
+    start_date: str = Query("", description="起始日期"),
+    end_date: str = Query("", description="结束日期"),
+):
+    """获取K线数据（日线 + 分钟线）"""
+    try:
+        name = _get_stock_name(code)
+        if period == "daily":
+            sd = start_date if start_date else None
+            ed = end_date if end_date else None
+            df = get_stock_daily(code, sd, ed)
+            if df.empty:
+                return JSONResponse({"data": [], "code": code, "name": name, "period": period})
+            records = []
+            for _, row in df.iterrows():
+                records.append({
+                    "timestamp": int(pd.Timestamp(row["date"]).timestamp() * 1000),
+                    "open": float(row["open"]),
+                    "high": float(row["high"]),
+                    "low": float(row["low"]),
+                    "close": float(row["close"]),
+                    "volume": float(row.get("volume", 0)),
+                })
+            return JSONResponse({"data": records, "code": code, "name": name, "period": period})
+        else:
+            sd = start_date or None
+            ed = end_date or None
+            df = get_stock_minute(code, period, sd, ed)
+            if df.empty:
+                return JSONResponse({"data": [], "code": code, "name": name, "period": period})
+            records = []
+            for _, row in df.iterrows():
+                ts = row.get("timestamp", row.get("date"))
+                records.append({
+                    "timestamp": int(pd.Timestamp(ts).timestamp() * 1000),
+                    "open": float(row["open"]),
+                    "high": float(row["high"]),
+                    "low": float(row["low"]),
+                    "close": float(row["close"]),
+                    "volume": float(row.get("volume", 0)),
+                })
+            return JSONResponse({"data": records, "code": code, "name": name, "period": period})
+    except Exception as e:
+        import traceback
+        traceback.print_exc()
+        return JSONResponse({"error": str(e)}, status_code=500)
+
+
+# ====================== 权益历史 API ======================
+
+@app.get("/api/trading/equity_history")
+async def equity_history():
+    """从持仓快照日志中提取权益历史"""
+    try:
+        logs_dir = os.path.join(BASE_DIR, "logs", "positions")
+        if not os.path.isdir(logs_dir):
+            return JSONResponse({"history": []})
+        files = sorted(_glob.glob(os.path.join(logs_dir, "*_summary.json")))
+        history = []
+        for fp in files[-90:]:
+            try:
+                with open(fp, "r", encoding="utf-8") as f:
+                    d = json.load(f)
+                bal = d.get("balance", {})
+                history.append({
+                    "date": d.get("timestamp", "")[:10],
+                    "total": bal.get("total", 0),
+                    "market_value": bal.get("market_value", 0),
+                    "available": bal.get("available", 0),
+                })
+            except Exception:
+                continue
+        return JSONResponse({"history": history})
+    except Exception as e:
+        return JSONResponse({"error": str(e)}, status_code=500)
+
+
+# Vue SPA 路由回退：所有非 /api 路径都返回 index.html
+@app.get("/{full_path:path}", response_class=HTMLResponse)
+async def spa_fallback(full_path: str):
+    vue_index = os.path.join(FRONTEND_DIST, "index.html")
+    if os.path.exists(vue_index) and not full_path.startswith("api"):
+        return FileResponse(vue_index, media_type="text/html")
+    return JSONResponse({"error": "Not found"}, status_code=404)
 
 
 if __name__ == "__main__":

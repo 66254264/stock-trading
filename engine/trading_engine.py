@@ -158,6 +158,11 @@ class TradingEngine:
                 self._adaptive_strategy.regime_detector = self.regime_detector
                 break
 
+        # ===== 决策透明度：缓存最近决策数据供前端查看 =====
+        self._last_decisions: dict = {}
+        self._decision_history: list = []
+        self._max_decision_history = 50
+
     # ======================== 生命周期管理 ========================
 
     def start(self):
@@ -529,6 +534,79 @@ class TradingEngine:
             else:
                 self.position_mgr.remove_plan(code)
                 logger.info(f"买入被拒: {code} - {result.reject_reason}")
+
+        # ===== 缓存决策数据（供前端决策透明度页面使用） =====
+        self._cache_decision_data(all_signals, realtime_data)
+
+    def _cache_decision_data(self, all_signals, realtime_data):
+        """将本次决策循环的完整数据缓存，供 /api/trading/decisions 使用"""
+        try:
+            stock_scores = {}
+            mode = "range"
+            threshold = 70
+            if self._adaptive_strategy:
+                stock_scores = getattr(self._adaptive_strategy, "_last_scores", {})
+                mode = getattr(self._adaptive_strategy, "_last_mode", "range")
+                threshold = getattr(self._adaptive_strategy, "_last_threshold", 70)
+
+            signals_list = []
+            for s_name, sigs in all_signals.items():
+                for sig in sigs:
+                    signals_list.append({
+                        "strategy": s_name,
+                        "code": sig.code,
+                        "direction": "buy" if sig.direction == 1 else "sell",
+                        "weight": round(sig.weight, 3),
+                        "confidence": round(sig.confidence, 3),
+                        "reason": sig.reason,
+                    })
+
+            exit_states = {}
+            for code in self.broker.get_positions():
+                tracker = self.exit_mgr._trackers.get(code)
+                if tracker:
+                    exit_states[code] = {
+                        "cost": round(tracker.cost, 2),
+                        "highest": round(tracker.highest_price, 2),
+                        "holding_days": tracker.holding_days,
+                        "trailing_active": tracker.trailing_active,
+                        "trailing_stop": round(tracker.trailing_stop, 2) if tracker.trailing_stop else None,
+                    }
+
+            pos_plans = {}
+            for code, plan in self.position_mgr.plans.items():
+                pos_plans[code] = {
+                    "target_ratio": round(plan.target_ratio, 3),
+                    "entry_score": round(plan.entry_score, 1),
+                    "add_count": plan.add_count,
+                    "stop_loss_pct": round(plan.stop_loss_pct, 3),
+                    "take_profit_pct": round(plan.take_profit_pct, 3),
+                }
+
+            decision = {
+                "timestamp": datetime.now().isoformat(),
+                "market_regime": self._regime_state.to_dict(),
+                "mode": mode,
+                "mode_cn": {"bull": "进攻", "range": "均衡", "bear": "防御"}.get(mode, mode),
+                "buy_threshold": threshold,
+                "stock_scores": stock_scores,
+                "signals": signals_list,
+                "exit_states": exit_states,
+                "position_plans": pos_plans,
+            }
+
+            self._last_decisions = decision
+            self._decision_history.append(decision)
+            if len(self._decision_history) > self._max_decision_history:
+                self._decision_history = self._decision_history[-self._max_decision_history:]
+        except Exception as e:
+            logger.debug(f"缓存决策数据失败: {e}")
+
+    def get_decisions(self) -> dict:
+        return self._last_decisions
+
+    def get_decision_history(self) -> list:
+        return self._decision_history[-20:]
 
     # ======================== 智能出场检查 ========================
 

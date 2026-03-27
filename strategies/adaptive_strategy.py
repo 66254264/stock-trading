@@ -51,8 +51,8 @@ class AdaptiveStrategy(BaseStrategy):
     def generate_signals(self, data: Dict[str, pd.DataFrame],
                          date: pd.Timestamp) -> List[Signal]:
         signals = []
+        self._last_scores = {}
 
-        # 确定当前模式
         rs = self._regime_state
         if rs.is_bull:
             mode = "bull"
@@ -63,6 +63,8 @@ class AdaptiveStrategy(BaseStrategy):
 
         weights = self.MODE_WEIGHTS[mode]
         buy_threshold = rs.buy_threshold
+        self._last_mode = mode
+        self._last_threshold = buy_threshold
 
         for code, df in data.items():
             mask = df["date"] == date
@@ -77,7 +79,17 @@ class AdaptiveStrategy(BaseStrategy):
             score_detail = self._score_stock(df, idx, weights)
             total_score = score_detail["total"]
 
-            # ===== 买入信号 =====
+            self._last_scores[code] = {
+                "total": round(total_score, 1),
+                "trend": round(score_detail.get("trend", 0), 1),
+                "momentum": round(score_detail.get("momentum", 0), 1),
+                "volume": round(score_detail.get("volume", 0), 1),
+                "volatility": round(score_detail.get("volatility", 0), 1),
+                "pattern": round(score_detail.get("pattern", 0), 1),
+                "pass": total_score >= buy_threshold,
+                "threshold": buy_threshold,
+            }
+
             if total_score >= buy_threshold:
                 confidence = min(1.0, (total_score - buy_threshold) / 30 + 0.4)
                 sig_weight = self._calc_signal_weight(total_score, mode)
@@ -88,7 +100,6 @@ class AdaptiveStrategy(BaseStrategy):
                     reason=reason, strategy_type="trend" if mode == "bull" else "revert",
                 ))
 
-            # ===== 卖出信号 =====
             sell_score = self._check_sell(df, idx, mode, rs)
             if sell_score > 0:
                 signals.append(Signal(
