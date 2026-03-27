@@ -1,0 +1,41 @@
+[
+  {
+    "timestamp": "2026-03-27T11:24:20.565090",
+    "balance": {
+      "total": 999446.31,
+      "available": 908708.31,
+      "market_value": 90738.0,
+      "frozen": 0,
+      "initial_capital": 1000000,
+      "total_pnl": -553.69,
+      "total_pnl_pct": -0.06
+    },
+    "positions": {
+      "000858": {
+        "code": "000858",
+        "shares": 400,
+        "avg_cost": 102.69,
+        "current_price": 102.07,
+        "market_value": 40828.0,
+        "pnl": -248.0,
+        "pnl_pct": -0.006,
+        "buy_date": "2026-03-27",
+        "strategy": "KDJ_9",
+        "frozen_shares": 0
+      },
+      "601868": {
+        "code": "601868",
+        "shares": 16100,
+        "avg_cost": 3.104,
+        "current_price": 3.1,
+        "market_value": 49910.0,
+        "pnl": -59.89,
+        "pnl_pct": -0.0012,
+        "buy_date": "2026-03-27",
+        "strategy": "布林带_20_2.0",
+        "frozen_shares": 0
+      }
+    },
+    "position_count": 2
+  }
+]

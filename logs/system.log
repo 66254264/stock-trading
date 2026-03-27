@@ -1,0 +1,1052 @@
+2026-03-27 10:13:23,150 [INFO] quant.trade_logger: 交易记录: buy 000001 @ 10.5 x 1000
+2026-03-27 10:13:23,151 [WARNING] quant.trade_logger: 风控事件: test_event - {'detail': 'test'}
+2026-03-27 10:13:23,152 [WARNING] quant.health: 交易引擎已暂停: test_pause
+2026-03-27 10:13:23,153 [INFO] quant.health: 交易引擎已恢复 (之前暂停原因: test_pause)
+2026-03-27 10:13:23,239 [INFO] quant.alert: [报警] Test Trade
+Buy 000001
+2026-03-27 10:23:51,583 [INFO] quant: Web 服务启动: http://127.0.0.1:8501
+2026-03-27 10:23:52,557 [INFO] quant.engine: ============================================================
+2026-03-27 10:23:52,558 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 8 | 股票: 5
+2026-03-27 10:23:52,558 [INFO] quant.engine: Broker: paper
+2026-03-27 10:23:52,558 [INFO] quant.engine: ============================================================
+2026-03-27 10:23:52,558 [INFO] quant.engine: 加载历史数据...
+2026-03-27 10:24:24,470 [INFO] quant: Web 服务启动: http://127.0.0.1:8501
+2026-03-27 10:24:25,447 [INFO] quant.engine: ============================================================
+2026-03-27 10:24:25,448 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 8 | 股票: 5
+2026-03-27 10:24:25,448 [INFO] quant.engine: Broker: paper
+2026-03-27 10:24:25,448 [INFO] quant.engine: ============================================================
+2026-03-27 10:24:25,448 [INFO] quant.engine: 加载历史数据...
+2026-03-27 10:24:49,737 [INFO] quant: Web 服务启动: http://127.0.0.1:8502
+2026-03-27 10:24:50,714 [INFO] quant.engine: ============================================================
+2026-03-27 10:24:50,715 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 8 | 股票: 5
+2026-03-27 10:24:50,715 [INFO] quant.engine: Broker: paper
+2026-03-27 10:24:50,715 [INFO] quant.engine: ============================================================
+2026-03-27 10:24:50,715 [INFO] quant.engine: 加载历史数据...
+2026-03-27 10:25:38,563 [INFO] quant.engine: 历史数据加载完成: 0/5 只股票
+2026-03-27 10:25:38,564 [INFO] quant.health: 新交易日初始化: 起始权益 ¥1,000,000
+2026-03-27 10:25:38,564 [INFO] quant.engine: 加载历史数据...
+2026-03-27 10:25:55,971 [INFO] quant.engine: 历史数据加载完成: 1/5 只股票
+2026-03-27 10:25:55,972 [INFO] quant.health: 新交易日初始化: 起始权益 ¥1,000,000
+2026-03-27 10:25:55,972 [INFO] quant.engine: 每日初始化完成 | 权益: ¥1,000,000
+2026-03-27 10:25:55,973 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 10:25:55,973 [INFO] quant.datafeed: 数据馈送已启动: 5只股票, 间隔30秒
+2026-03-27 10:25:55,974 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 8
+监控股票: 000001, 600519, 000858, 600036, 000333
+2026-03-27 10:25:55,974 [INFO] quant.engine: 进入主循环
+2026-03-27 10:25:55,974 [INFO] quant.health: 新交易日初始化: 起始权益 ¥1,000,000
+2026-03-27 10:25:55,974 [INFO] quant.engine: 每日初始化完成 | 权益: ¥1,000,000
+2026-03-27 10:26:01,019 [INFO] quant.engine: 历史数据加载完成: 1/5 只股票
+2026-03-27 10:26:01,020 [INFO] quant.health: 新交易日初始化: 起始权益 ¥1,000,000
+2026-03-27 10:26:01,020 [INFO] quant.engine: 每日初始化完成 | 权益: ¥1,000,000
+2026-03-27 10:26:01,021 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 10:26:01,021 [INFO] quant.datafeed: 数据馈送已启动: 5只股票, 间隔30秒
+2026-03-27 10:26:01,022 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 8
+监控股票: 000001, 600519, 000858, 600036, 000333
+2026-03-27 10:26:01,022 [INFO] quant.engine: 进入主循环
+2026-03-27 10:26:01,022 [INFO] quant.health: 新交易日初始化: 起始权益 ¥1,000,000
+2026-03-27 10:26:01,022 [INFO] quant.engine: 每日初始化完成 | 权益: ¥1,000,000
+2026-03-27 10:26:02,979 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:26:02,979 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 1)
+2026-03-27 10:26:08,831 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:26:08,831 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 1)
+2026-03-27 10:26:39,801 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:26:39,801 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 2)
+2026-03-27 10:26:46,842 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:26:46,842 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 2)
+2026-03-27 10:26:47,865 [INFO] quant.engine: 历史数据加载完成: 2/5 只股票
+2026-03-27 10:26:47,866 [INFO] quant.engine: 每日初始化完成 | 权益: ¥1,000,000
+2026-03-27 10:26:47,866 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 10:26:47,866 [INFO] quant.datafeed: 数据馈送已启动: 5只股票, 间隔30秒
+2026-03-27 10:26:47,866 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 8
+监控股票: 000001, 600519, 000858, 600036, 000333
+2026-03-27 10:26:47,866 [INFO] quant.engine: 进入主循环
+2026-03-27 10:26:47,867 [INFO] quant.health: 新交易日初始化: 起始权益 ¥1,000,000
+2026-03-27 10:26:47,867 [INFO] quant.engine: 每日初始化完成 | 权益: ¥1,000,000
+2026-03-27 10:26:55,082 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:26:55,083 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 1)
+2026-03-27 10:27:17,516 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:27:17,517 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 3)
+2026-03-27 10:27:23,904 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:27:23,904 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 3)
+2026-03-27 10:27:32,839 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:27:32,839 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 2)
+2026-03-27 10:27:55,607 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:27:55,607 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 4)
+2026-03-27 10:28:01,930 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:28:01,930 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 4)
+2026-03-27 10:28:18,733 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:28:18,733 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 3)
+2026-03-27 10:28:33,511 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:28:33,511 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 5)
+2026-03-27 10:28:39,291 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:28:39,292 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 5)
+2026-03-27 10:28:55,543 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:28:55,544 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 4)
+2026-03-27 10:29:09,741 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:29:09,741 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 6)
+2026-03-27 10:29:16,385 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:29:16,385 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 6)
+2026-03-27 10:29:19,530 [INFO] quant: Web 服务启动: http://127.0.0.1:8502
+2026-03-27 10:29:20,506 [INFO] quant.engine: ============================================================
+2026-03-27 10:29:20,506 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 8 | 股票: 5
+2026-03-27 10:29:20,506 [INFO] quant.engine: Broker: paper
+2026-03-27 10:29:20,507 [INFO] quant.engine: ============================================================
+2026-03-27 10:29:20,507 [INFO] quant.engine: 加载历史数据...
+2026-03-27 10:29:40,134 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:29:40,134 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 5)
+2026-03-27 10:29:45,896 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:29:45,896 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 7)
+2026-03-27 10:29:57,719 [INFO] quant: Web 服务启动: http://127.0.0.1:8510
+2026-03-27 10:29:58,695 [INFO] quant.engine: ============================================================
+2026-03-27 10:29:58,695 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 8 | 股票: 5
+2026-03-27 10:29:58,695 [INFO] quant.engine: Broker: paper
+2026-03-27 10:29:58,695 [INFO] quant.engine: ============================================================
+2026-03-27 10:29:58,695 [INFO] quant.engine: 加载历史数据...
+2026-03-27 10:30:16,562 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:30:16,563 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 6)
+2026-03-27 10:30:21,836 [INFO] quant.engine: 历史数据加载完成: 2/5 只股票
+2026-03-27 10:30:21,837 [INFO] quant.health: 新交易日初始化: 起始权益 ¥1,000,000
+2026-03-27 10:30:21,837 [INFO] quant.engine: 每日初始化完成 | 权益: ¥1,000,000
+2026-03-27 10:30:21,837 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 10:30:21,837 [INFO] quant.datafeed: 数据馈送已启动: 5只股票, 间隔30秒
+2026-03-27 10:30:21,838 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 8
+监控股票: 000001, 600519, 000858, 600036, 000333
+2026-03-27 10:30:21,838 [INFO] quant.engine: 进入主循环
+2026-03-27 10:30:21,838 [INFO] quant.health: 新交易日初始化: 起始权益 ¥1,000,000
+2026-03-27 10:30:21,839 [INFO] quant.engine: 每日初始化完成 | 权益: ¥1,000,000
+2026-03-27 10:30:23,093 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:30:23,093 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 8)
+2026-03-27 10:30:28,728 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:30:28,728 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 1)
+2026-03-27 10:30:52,020 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:30:52,021 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 7)
+2026-03-27 10:30:55,174 [INFO] quant.engine: 历史数据加载完成: 4/5 只股票
+2026-03-27 10:30:55,174 [INFO] quant.health: 新交易日初始化: 起始权益 ¥1,000,000
+2026-03-27 10:30:55,174 [INFO] quant.engine: 每日初始化完成 | 权益: ¥1,000,000
+2026-03-27 10:30:55,175 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 10:30:55,175 [INFO] quant.datafeed: 数据馈送已启动: 5只股票, 间隔30秒
+2026-03-27 10:30:55,175 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 8
+监控股票: 000001, 600519, 000858, 600036, 000333
+2026-03-27 10:30:55,175 [INFO] quant.engine: 进入主循环
+2026-03-27 10:30:55,175 [INFO] quant.health: 新交易日初始化: 起始权益 ¥1,000,000
+2026-03-27 10:30:55,175 [INFO] quant.engine: 每日初始化完成 | 权益: ¥1,000,000
+2026-03-27 10:31:00,670 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:31:00,670 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 9)
+2026-03-27 10:31:01,690 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:31:01,690 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 1)
+2026-03-27 10:31:04,861 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:31:04,861 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 2)
+2026-03-27 10:31:28,736 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:31:28,737 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 8)
+2026-03-27 10:31:45,448 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:31:45,449 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 2)
+2026-03-27 10:31:45,669 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:31:45,669 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 3)
+2026-03-27 10:31:47,397 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:31:47,397 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 10)
+2026-03-27 10:31:47,397 [ERROR] quant.datafeed: 连续10次获取失败，暂停60秒
+2026-03-27 10:31:47,397 [ERROR] quant.alert: [报警] 数据获取连续失败 (10次)
+**错误**: 连续10次数据获取失败
+
+连续失败 **10** 次
+2026-03-27 10:31:47,398 [WARNING] quant.health: 交易引擎已暂停: data_source_failure
+2026-03-27 10:32:06,972 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:32:06,972 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 9)
+2026-03-27 10:32:23,649 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:32:23,649 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 3)
+2026-03-27 10:32:24,200 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:32:24,200 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 4)
+2026-03-27 10:32:35,676 [INFO] quant.datafeed: 监控列表已更新: 5只股票
+2026-03-27 10:32:35,677 [INFO] quant.engine: 加载历史数据...
+2026-03-27 10:32:45,497 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:32:45,497 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 10)
+2026-03-27 10:32:45,497 [ERROR] quant.datafeed: 连续10次获取失败，暂停60秒
+2026-03-27 10:32:45,498 [ERROR] quant.alert: [报警] 数据获取连续失败 (10次)
+**错误**: 连续10次数据获取失败
+
+连续失败 **10** 次
+2026-03-27 10:32:45,499 [WARNING] quant.health: 交易引擎已暂停: data_source_failure
+2026-03-27 10:32:55,515 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:32:55,516 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 1)
+2026-03-27 10:33:02,678 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:33:02,678 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 5)
+2026-03-27 10:33:12,378 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:33:12,378 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 4)
+2026-03-27 10:33:33,619 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:33:33,619 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 2)
+2026-03-27 10:33:36,132 [INFO] quant.engine: 历史数据加载完成: 2/5 只股票
+2026-03-27 10:33:36,132 [INFO] quant.engine: 股票池已更新: ['600089', '600104', '603601', '002378', '601288']
+2026-03-27 10:33:36,134 [INFO] quant.datafeed: 监控列表已更新: 5只股票
+2026-03-27 10:33:36,135 [INFO] quant.engine: 加载历史数据...
+2026-03-27 10:33:40,389 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:33:40,390 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 6)
+2026-03-27 10:33:52,415 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:33:52,415 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:33:52,415 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 1)
+2026-03-27 10:33:52,415 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 5)
+2026-03-27 10:34:14,015 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:34:14,016 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 3)
+2026-03-27 10:34:17,254 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:34:17,254 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 7)
+2026-03-27 10:34:29,162 [INFO] quant.engine: 历史数据加载完成: 2/5 只股票
+2026-03-27 10:34:29,162 [INFO] quant.engine: 股票池已更新: ['600089', '600104', '603601', '002378', '601288']
+2026-03-27 10:34:29,165 [INFO] quant.datafeed: 监控列表已更新: 5只股票
+2026-03-27 10:34:29,165 [INFO] quant.engine: 加载历史数据...
+2026-03-27 10:34:29,878 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:34:29,878 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 2)
+2026-03-27 10:34:29,879 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 6)
+2026-03-27 10:34:51,421 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:34:51,422 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 4)
+2026-03-27 10:34:54,261 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:34:54,261 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 8)
+2026-03-27 10:35:05,558 [INFO] quant.engine: 历史数据加载完成: 3/5 只股票
+2026-03-27 10:35:05,558 [INFO] quant.engine: 股票池已更新: ['600089', '600104', '603601', '002378', '601288']
+2026-03-27 10:35:07,588 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:35:07,588 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 7)
+2026-03-27 10:35:14,894 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:35:14,894 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 3)
+2026-03-27 10:35:34,031 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:35:34,031 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 9)
+2026-03-27 10:35:34,743 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:35:34,743 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 5)
+2026-03-27 10:35:46,342 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:35:46,343 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 8)
+2026-03-27 10:35:52,609 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:35:52,609 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 4)
+2026-03-27 10:36:12,634 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:36:12,634 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:36:12,634 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 10)
+2026-03-27 10:36:12,634 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 6)
+2026-03-27 10:36:12,634 [ERROR] quant.datafeed: 连续10次获取失败，暂停60秒
+2026-03-27 10:36:12,634 [ERROR] quant.alert: [报警] 数据获取连续失败 (10次)
+**错误**: 连续10次数据获取失败
+
+连续失败 **10** 次
+2026-03-27 10:36:12,639 [WARNING] quant.health: 交易引擎已暂停: data_source_failure
+2026-03-27 10:36:24,701 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:36:24,701 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 9)
+2026-03-27 10:36:29,894 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:36:29,894 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 5)
+2026-03-27 10:36:58,391 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:36:58,391 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 7)
+2026-03-27 10:37:03,384 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:37:03,384 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 10)
+2026-03-27 10:37:03,384 [ERROR] quant.datafeed: 连续10次获取失败，暂停60秒
+2026-03-27 10:37:03,385 [ERROR] quant.alert: [报警] 数据获取连续失败 (10次)
+**错误**: 连续10次数据获取失败
+
+连续失败 **10** 次
+2026-03-27 10:37:03,386 [WARNING] quant.health: 交易引擎已暂停: data_source_failure
+2026-03-27 10:37:08,585 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:37:08,586 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 6)
+2026-03-27 10:37:19,409 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:37:19,409 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 1)
+2026-03-27 10:37:35,113 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:37:35,114 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 8)
+2026-03-27 10:37:46,149 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:37:46,150 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 7)
+2026-03-27 10:37:58,761 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:37:58,761 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 2)
+2026-03-27 10:38:10,351 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:38:10,351 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 1)
+2026-03-27 10:38:11,684 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:38:11,684 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 9)
+2026-03-27 10:38:30,509 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:38:30,509 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 8)
+2026-03-27 10:38:35,319 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:38:35,319 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 3)
+2026-03-27 10:38:46,693 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:38:46,693 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 2)
+2026-03-27 10:38:51,409 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:38:51,409 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 10)
+2026-03-27 10:38:51,409 [ERROR] quant.datafeed: 连续10次获取失败，暂停60秒
+2026-03-27 10:38:51,410 [ERROR] quant.alert: [报警] 数据获取连续失败 (10次)
+**错误**: 连续10次数据获取失败
+
+连续失败 **10** 次
+2026-03-27 10:38:51,410 [WARNING] quant.health: 交易引擎已暂停: data_source_failure
+2026-03-27 10:39:07,106 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:39:07,106 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 9)
+2026-03-27 10:39:11,834 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:39:11,834 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 4)
+2026-03-27 10:39:23,059 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:39:23,060 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 3)
+2026-03-27 10:39:44,349 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:39:44,349 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 10)
+2026-03-27 10:39:44,349 [ERROR] quant.datafeed: 连续10次获取失败，暂停60秒
+2026-03-27 10:39:44,349 [ERROR] quant.alert: [报警] 数据获取连续失败 (10次)
+**错误**: 连续10次数据获取失败
+
+连续失败 **10** 次
+2026-03-27 10:39:44,350 [WARNING] quant.health: 交易引擎已暂停: data_source_failure
+2026-03-27 10:39:49,135 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:39:49,135 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 5)
+2026-03-27 10:39:58,102 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:39:58,102 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 1)
+2026-03-27 10:40:00,514 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:40:00,515 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 4)
+2026-03-27 10:40:25,555 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:40:25,555 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 6)
+2026-03-27 10:40:34,593 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:40:34,593 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 2)
+2026-03-27 10:40:36,834 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:40:36,835 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 5)
+2026-03-27 10:40:50,593 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:40:50,594 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 1)
+2026-03-27 10:41:01,877 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:41:01,877 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 7)
+2026-03-27 10:41:13,177 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:41:13,177 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 3)
+2026-03-27 10:41:13,661 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:41:13,661 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 6)
+2026-03-27 10:41:27,026 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:41:27,026 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 2)
+2026-03-27 10:41:38,572 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:41:38,573 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 8)
+2026-03-27 10:41:49,318 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:41:49,318 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 4)
+2026-03-27 10:41:50,359 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:41:50,359 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 7)
+2026-03-27 10:42:03,953 [ERROR] quant.datafeed: 实时行情获取失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-27 10:42:03,953 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 3)
+2026-03-27 10:42:17,757 [INFO] quant: Web 服务启动: http://127.0.0.1:8520
+2026-03-27 10:42:18,733 [INFO] quant.engine: ============================================================
+2026-03-27 10:42:18,734 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 8 | 股票: 5
+2026-03-27 10:42:18,734 [INFO] quant.engine: Broker: paper
+2026-03-27 10:42:18,734 [INFO] quant.engine: ============================================================
+2026-03-27 10:42:18,734 [INFO] quant.engine: 加载历史数据...
+2026-03-27 10:42:39,873 [INFO] quant.engine: 历史数据加载完成: 4/5 只股票
+2026-03-27 10:42:39,873 [INFO] quant.health: 新交易日初始化: 起始权益 ¥1,000,000
+2026-03-27 10:42:39,873 [INFO] quant.engine: 每日初始化完成 | 权益: ¥1,000,000
+2026-03-27 10:42:39,873 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 10:42:39,874 [INFO] quant.datafeed: 数据馈送已启动: 5只股票, 间隔30秒
+2026-03-27 10:42:39,874 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 8
+监控股票: 000001, 600519, 000858, 600036, 000333
+2026-03-27 10:42:39,874 [INFO] quant.engine: 进入主循环
+2026-03-27 10:42:39,875 [INFO] quant.health: 新交易日初始化: 起始权益 ¥1,000,000
+2026-03-27 10:42:39,875 [INFO] quant.engine: 每日初始化完成 | 权益: ¥1,000,000
+2026-03-27 10:43:24,257 [INFO] quant.trade_logger: 交易记录: buy 000858 @ 102.690035 x 400
+2026-03-27 10:43:24,258 [INFO] quant.alert: [报警] 交易执行: buy 000858
+- **方向**: buy
+- **代码**: 000858
+- **价格**: 102.690035
+- **数量**: 400
+- **策略**: KDJ_9
+2026-03-27 10:43:24,258 [INFO] quant.engine: 买入成功: 000858 @ 102.69 x 400
+2026-03-27 10:45:58,262 [INFO] quant.datafeed: 监控列表已更新: 5只股票
+2026-03-27 10:45:58,262 [INFO] quant.engine: 加载历史数据...
+2026-03-27 10:46:35,661 [INFO] quant.engine: 历史数据加载完成: 3/5 只股票
+2026-03-27 10:46:35,662 [INFO] quant.engine: 股票池已更新: ['600089', '600104', '603601', '002378', '601288']
+2026-03-27 10:55:20,416 [INFO] quant: Web 服务启动: http://127.0.0.1:8520
+2026-03-27 10:55:21,394 [INFO] quant.engine: ============================================================
+2026-03-27 10:55:21,394 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 8 | 股票: 5
+2026-03-27 10:55:21,394 [INFO] quant.engine: Broker: paper
+2026-03-27 10:55:21,395 [INFO] quant.engine: ============================================================
+2026-03-27 10:55:21,395 [INFO] quant.engine: 加载历史数据...
+2026-03-27 10:55:40,657 [INFO] quant.engine: 历史数据加载完成: 5/5 只股票
+2026-03-27 10:55:40,658 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,804
+2026-03-27 10:55:40,658 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,804
+2026-03-27 10:55:40,659 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 10:55:40,659 [INFO] quant.datafeed: 数据馈送已启动: 5只股票, 间隔30秒
+2026-03-27 10:55:40,660 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 8
+监控股票: 000001, 600519, 000858, 600036, 000333
+2026-03-27 10:55:40,660 [INFO] quant.engine: 进入主循环
+2026-03-27 10:55:40,661 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,804
+2026-03-27 10:55:40,661 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,804
+2026-03-27 10:56:45,159 [INFO] quant: Web 服务启动: http://127.0.0.1:8530
+2026-03-27 10:56:46,137 [INFO] quant.engine: ============================================================
+2026-03-27 10:56:46,137 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 8 | 股票: 5
+2026-03-27 10:56:46,138 [INFO] quant.engine: Broker: paper
+2026-03-27 10:56:46,138 [INFO] quant.engine: ============================================================
+2026-03-27 10:56:46,138 [INFO] quant.engine: 加载历史数据...
+2026-03-27 10:56:48,200 [INFO] quant.engine: 历史数据加载完成: 5/5 只股票
+2026-03-27 10:56:48,201 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,804
+2026-03-27 10:56:48,201 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,804
+2026-03-27 10:56:48,201 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 10:56:48,201 [INFO] quant.datafeed: 数据馈送已启动: 5只股票, 间隔30秒
+2026-03-27 10:56:48,201 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 8
+监控股票: 000001, 600519, 000858, 600036, 000333
+2026-03-27 10:56:48,202 [INFO] quant.engine: 进入主循环
+2026-03-27 10:56:48,202 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,804
+2026-03-27 10:56:48,202 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,804
+2026-03-27 10:59:49,063 [INFO] quant: Web 服务启动: http://127.0.0.1:8540
+2026-03-27 10:59:50,042 [INFO] quant.engine: ============================================================
+2026-03-27 10:59:50,043 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 8 | 股票: 5
+2026-03-27 10:59:50,043 [INFO] quant.engine: Broker: paper
+2026-03-27 10:59:50,043 [INFO] quant.engine: ============================================================
+2026-03-27 10:59:50,043 [INFO] quant.engine: 加载历史数据...
+2026-03-27 10:59:52,093 [INFO] quant.engine: 历史数据加载完成: 5/5 只股票
+2026-03-27 10:59:52,093 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,748
+2026-03-27 10:59:52,093 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,748
+2026-03-27 10:59:52,094 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 10:59:52,094 [INFO] quant.datafeed: 数据馈送已启动: 5只股票, 间隔30秒
+2026-03-27 10:59:52,094 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 8
+监控股票: 000001, 600519, 000858, 600036, 000333
+2026-03-27 10:59:52,094 [INFO] quant.engine: 进入主循环
+2026-03-27 10:59:52,094 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,748
+2026-03-27 10:59:52,095 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,748
+2026-03-27 11:07:24,183 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 11:07:25,160 [INFO] quant.engine: ============================================================
+2026-03-27 11:07:25,161 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 8 | 股票: 5
+2026-03-27 11:07:25,161 [INFO] quant.engine: Broker: paper
+2026-03-27 11:07:25,161 [INFO] quant.engine: ============================================================
+2026-03-27 11:07:25,161 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:07:30,448 [INFO] quant.engine: 历史数据加载完成: 5/5 只股票
+2026-03-27 11:07:30,449 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,752
+2026-03-27 11:07:30,449 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,752
+2026-03-27 11:07:30,450 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 11:07:30,450 [INFO] quant.datafeed: 数据馈送已启动: 5只股票, 间隔30秒
+2026-03-27 11:07:30,450 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 8
+监控股票: 000001, 600519, 000858, 600036, 000333
+2026-03-27 11:07:30,450 [INFO] quant.engine: 进入主循环
+2026-03-27 11:07:30,451 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,752
+2026-03-27 11:07:30,452 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,752
+2026-03-27 11:09:24,038 [INFO] quant.datafeed: 监控列表已更新: 8只股票
+2026-03-27 11:09:24,038 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:09:32,840 [INFO] quant.trade_logger: 交易记录: buy 002378 @ 32.668216 x 1500
+2026-03-27 11:09:32,840 [INFO] quant.alert: [报警] 交易执行: buy 002378
+- **方向**: buy
+- **代码**: 002378
+- **价格**: 32.668216
+- **数量**: 1500
+- **策略**: KDJ_9
+2026-03-27 11:09:32,841 [INFO] quant.engine: 买入成功: 002378(章源钨业) @ 32.67 x 1500
+2026-03-27 11:09:32,847 [INFO] quant.trade_logger: 交易记录: buy 601868 @ 3.1037200000000005 x 16100
+2026-03-27 11:09:32,847 [INFO] quant.alert: [报警] 交易执行: buy 601868
+- **方向**: buy
+- **代码**: 601868
+- **价格**: 3.1037200000000005
+- **数量**: 16100
+- **策略**: 布林带_20_2.0
+2026-03-27 11:09:32,848 [INFO] quant.engine: 买入成功: 601868(中国能建) @ 3.10 x 16100
+2026-03-27 11:09:33,152 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 11:09:33,153 [INFO] quant.engine: 股票池已更新: ['601868', '000737', '601212', '600089', '600104', '603601', '002378', '601288']
+2026-03-27 11:14:43,942 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 11:14:44,921 [INFO] quant.engine: ============================================================
+2026-03-27 11:14:44,922 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 8 | 股票: 5
+2026-03-27 11:14:44,922 [INFO] quant.engine: Broker: paper
+2026-03-27 11:14:44,922 [INFO] quant.engine: ============================================================
+2026-03-27 11:14:44,922 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:14:46,977 [INFO] quant.engine: 历史数据加载完成: 5/5 只股票
+2026-03-27 11:14:46,978 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,761
+2026-03-27 11:14:46,978 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,761
+2026-03-27 11:14:46,979 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 11:14:46,980 [INFO] quant.datafeed: 数据馈送已启动: 5只股票, 间隔30秒
+2026-03-27 11:14:46,980 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 8
+监控股票: 000001, 600519, 000858, 600036, 000333
+2026-03-27 11:14:46,980 [INFO] quant.engine: 进入主循环
+2026-03-27 11:14:46,981 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,761
+2026-03-27 11:14:46,981 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,761
+2026-03-27 11:16:08,782 [INFO] quant.datafeed: 监控列表已更新: 5只股票
+2026-03-27 11:16:08,782 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:16:10,807 [INFO] quant.engine: 历史数据加载完成: 5/5 只股票
+2026-03-27 11:16:10,807 [INFO] quant.engine: 股票池已更新: ['600089', '600104', '603601', '002378', '601288']
+2026-03-27 11:16:21,127 [INFO] quant.engine: 策略已更新: ['放量突破_2.0x', '放量突破_3.0x', '缺口策略_2%']
+2026-03-27 11:16:48,796 [INFO] quant.trade_logger: 交易记录: sell 002378 @ 32.57472 x 1500
+2026-03-27 11:16:48,797 [INFO] quant.alert: [报警] 交易执行: sell 002378
+- **方向**: sell
+- **代码**: 002378
+- **价格**: 32.57472
+- **数量**: 1500
+- **策略**: KDJ_9
+2026-03-27 11:16:48,797 [INFO] quant.engine: 卖出成功: 002378(章源钨业) @ 32.57 x 1500
+2026-03-27 11:24:55,989 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 11:24:56,965 [INFO] quant.engine: ============================================================
+2026-03-27 11:24:56,966 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 8 | 股票: 5
+2026-03-27 11:24:56,966 [INFO] quant.engine: Broker: paper
+2026-03-27 11:24:56,966 [INFO] quant.engine: ============================================================
+2026-03-27 11:24:56,966 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:24:59,027 [INFO] quant.engine: 历史数据加载完成: 5/5 只股票
+2026-03-27 11:24:59,027 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,446
+2026-03-27 11:24:59,027 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,446
+2026-03-27 11:24:59,028 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 11:24:59,028 [INFO] quant.datafeed: 数据馈送已启动: 5只股票, 间隔30秒
+2026-03-27 11:24:59,030 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 8
+监控股票: 000001, 600519, 000858, 600036, 000333
+2026-03-27 11:24:59,030 [INFO] quant.engine: 进入主循环
+2026-03-27 11:24:59,031 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,446
+2026-03-27 11:24:59,032 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,446
+2026-03-27 11:26:10,847 [INFO] quant.datafeed: 监控列表已更新: 8只股票
+2026-03-27 11:26:10,847 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:26:14,389 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 11:26:14,390 [INFO] quant.engine: 股票池已更新: ['601868', '000737', '601212', '600089', '600104', '603601', '002378', '601288']
+2026-03-27 11:26:20,814 [INFO] quant.engine: 策略已更新: ['MA5_20交叉', 'MACD_12_26_9', 'RSI_14', '均值回归_20日', '行业轮动_20日', '资金流_5日']
+2026-03-27 11:26:37,167 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 11:27:07,351 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 11:27:37,536 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 11:28:07,713 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 11:28:37,802 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 11:29:07,972 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 11:29:38,066 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 11:30:57,368 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 11:30:58,344 [INFO] quant.engine: ============================================================
+2026-03-27 11:30:58,345 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 8 | 股票: 5
+2026-03-27 11:30:58,345 [INFO] quant.engine: Broker: paper
+2026-03-27 11:30:58,345 [INFO] quant.engine: ============================================================
+2026-03-27 11:30:58,345 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:31:00,399 [INFO] quant.engine: 历史数据加载完成: 5/5 只股票
+2026-03-27 11:31:00,399 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,438
+2026-03-27 11:31:00,399 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,438
+2026-03-27 11:31:00,399 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 11:31:00,399 [INFO] quant.datafeed: 数据馈送已启动: 5只股票, 间隔30秒
+2026-03-27 11:31:00,400 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 8
+监控股票: 000001, 600519, 000858, 600036, 000333
+2026-03-27 11:31:00,400 [INFO] quant.engine: 进入主循环
+2026-03-27 11:31:00,400 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,438
+2026-03-27 11:31:00,400 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,438
+2026-03-27 11:31:26,437 [INFO] quant.datafeed: 监控列表已更新: 8只股票
+2026-03-27 11:31:26,437 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:31:29,979 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 11:31:29,981 [INFO] quant.engine: 股票池已更新: ['601868', '000737', '601212', '600089', '600104', '603601', '002378', '601288']
+2026-03-27 11:31:31,036 [INFO] quant.datafeed: 监控列表已更新: 3只股票
+2026-03-27 11:31:31,037 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:31:32,052 [INFO] quant.engine: 历史数据加载完成: 3/3 只股票
+2026-03-27 11:31:32,053 [INFO] quant.engine: 股票池已更新: ['000001', '600519', '000858']
+2026-03-27 11:31:47,997 [INFO] quant.datafeed: 监控列表已更新: 8只股票
+2026-03-27 11:31:47,997 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:31:51,541 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 11:31:51,542 [INFO] quant.engine: 股票池已更新: ['601868', '000737', '601212', '600089', '600104', '603601', '002378', '601288']
+2026-03-27 11:33:15,126 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 11:33:16,104 [INFO] quant.engine: ============================================================
+2026-03-27 11:33:16,105 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 8 | 股票: 5
+2026-03-27 11:33:16,105 [INFO] quant.engine: Broker: paper
+2026-03-27 11:33:16,105 [INFO] quant.engine: ============================================================
+2026-03-27 11:33:16,105 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:33:18,161 [INFO] quant.engine: 历史数据加载完成: 5/5 只股票
+2026-03-27 11:33:18,162 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,438
+2026-03-27 11:33:18,162 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,438
+2026-03-27 11:33:18,162 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 11:33:18,162 [INFO] quant.datafeed: 数据馈送已启动: 5只股票, 间隔30秒
+2026-03-27 11:33:18,163 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 8
+监控股票: 000001, 600519, 000858, 600036, 000333
+2026-03-27 11:33:18,163 [INFO] quant.engine: 进入主循环
+2026-03-27 11:33:18,163 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,438
+2026-03-27 11:33:18,163 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,438
+2026-03-27 11:33:42,202 [INFO] quant.datafeed: 监控列表已更新: 3只股票
+2026-03-27 11:33:42,203 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:33:43,863 [INFO] quant.engine: 历史数据加载完成: 3/3 只股票
+2026-03-27 11:33:43,864 [INFO] quant.engine: 股票池已更新: ['000001', '600519', '300750']
+2026-03-27 11:33:48,525 [INFO] quant.engine: 策略已更新: ['MACD_12_26_9', 'RSI_14', 'KDJ_9']
+2026-03-27 11:34:02,397 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 11:34:03,373 [INFO] quant.engine: ============================================================
+2026-03-27 11:34:03,374 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 3 | 股票: 3
+2026-03-27 11:34:03,374 [INFO] quant.engine: Broker: paper
+2026-03-27 11:34:03,374 [INFO] quant.engine: ============================================================
+2026-03-27 11:34:03,374 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:34:04,426 [INFO] quant.engine: 历史数据加载完成: 3/3 只股票
+2026-03-27 11:34:04,426 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,438
+2026-03-27 11:34:04,426 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,438
+2026-03-27 11:34:04,427 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 11:34:04,427 [INFO] quant.datafeed: 数据馈送已启动: 3只股票, 间隔30秒
+2026-03-27 11:34:04,428 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 3
+监控股票: 000001, 600519, 300750
+2026-03-27 11:34:04,428 [INFO] quant.engine: 进入主循环
+2026-03-27 11:34:04,428 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,438
+2026-03-27 11:34:04,428 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,438
+2026-03-27 11:36:16,247 [INFO] quant.datafeed: 监控列表已更新: 8只股票
+2026-03-27 11:36:16,247 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:36:19,792 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 11:36:19,794 [INFO] quant.engine: 股票池已更新: ['601868', '000737', '601212', '600089', '600104', '603601', '002378', '601288']
+2026-03-27 11:36:22,590 [INFO] quant.engine: 策略已更新: ['MA5_20交叉', 'MACD_12_26_9', 'RSI_14', 'KDJ_9', '三均线_5_10_20', '放量突破_2.0x', '缺口策略_2%', '连阳连阴_3天', '均值回归_20日', '行业轮动_20日']
+2026-03-27 11:42:16,776 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 11:42:17,752 [INFO] quant.engine: ============================================================
+2026-03-27 11:42:17,753 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 7 | 股票: 8
+2026-03-27 11:42:17,753 [INFO] quant.engine: Broker: paper
+2026-03-27 11:42:17,753 [INFO] quant.engine: ============================================================
+2026-03-27 11:42:17,753 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:42:21,330 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 11:42:21,330 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,438
+2026-03-27 11:42:21,330 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,438
+2026-03-27 11:42:21,331 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 11:42:21,331 [INFO] quant.datafeed: 数据馈送已启动: 8只股票, 间隔30秒
+2026-03-27 11:42:21,332 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 7
+监控股票: 601868, 000737, 601212, 600089, 600104, 603601, 002378, 601288
+2026-03-27 11:42:21,332 [INFO] quant.engine: 进入主循环
+2026-03-27 11:42:21,332 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,438
+2026-03-27 11:42:21,332 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,438
+2026-03-27 11:44:38,579 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 11:44:39,557 [INFO] quant.engine: ============================================================
+2026-03-27 11:44:39,558 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 7 | 股票: 8
+2026-03-27 11:44:39,558 [INFO] quant.engine: Broker: paper
+2026-03-27 11:44:39,558 [INFO] quant.engine: ============================================================
+2026-03-27 11:44:39,558 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:44:43,134 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 11:44:43,135 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,438
+2026-03-27 11:44:43,135 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,438
+2026-03-27 11:44:43,136 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 11:44:43,136 [INFO] quant.datafeed: 数据馈送已启动: 9只股票, 间隔30秒
+2026-03-27 11:44:43,137 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 7
+监控股票: 601868, 000737, 601212, 600089, 600104, 603601, 002378, 601288
+2026-03-27 11:44:43,137 [INFO] quant.engine: 进入主循环
+2026-03-27 11:44:43,138 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,438
+2026-03-27 11:44:43,138 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,438
+2026-03-27 11:48:46,814 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 11:48:47,792 [INFO] quant.engine: ============================================================
+2026-03-27 11:48:47,793 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 7 | 股票: 8
+2026-03-27 11:48:47,793 [INFO] quant.engine: Broker: paper
+2026-03-27 11:48:47,793 [INFO] quant.engine: ============================================================
+2026-03-27 11:48:47,793 [INFO] quant.engine: 加载历史数据...
+2026-03-27 11:48:51,360 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 11:48:51,360 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,438
+2026-03-27 11:48:51,361 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,438
+2026-03-27 11:48:51,361 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 11:48:51,361 [INFO] quant.datafeed: 数据馈送已启动: 9只股票, 间隔30秒
+2026-03-27 11:48:51,361 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 7
+监控股票: 601868, 000737, 601212, 600089, 600104, 603601, 002378, 601288
+2026-03-27 11:48:51,361 [INFO] quant.engine: 进入主循环
+2026-03-27 11:48:51,361 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,438
+2026-03-27 11:48:51,361 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,438
+2026-03-27 13:00:22,109 [INFO] quant.trade_logger: 交易记录: buy 002378 @ 32.918816 x 1500
+2026-03-27 13:00:22,109 [INFO] quant.alert: [报警] 交易执行: buy 002378
+- **方向**: buy
+- **代码**: 002378
+- **价格**: 32.918816
+- **数量**: 1500
+- **策略**: KDJ_9
+2026-03-27 13:00:22,109 [INFO] quant.engine: 买入成功: 002378(章源钨业) @ 32.92 x 1500
+2026-03-27 13:07:34,475 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 13:07:35,451 [INFO] quant.engine: ============================================================
+2026-03-27 13:07:35,452 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 7 | 股票: 8
+2026-03-27 13:07:35,452 [INFO] quant.engine: Broker: paper
+2026-03-27 13:07:35,452 [INFO] quant.engine: ============================================================
+2026-03-27 13:07:35,452 [INFO] quant.engine: 加载历史数据...
+2026-03-27 13:07:39,018 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 13:07:39,018 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:07:39,018 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:07:39,018 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 13:07:39,018 [INFO] quant.datafeed: 数据馈送已启动: 9只股票, 间隔30秒
+2026-03-27 13:07:39,019 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 7
+监控股票: 601868, 000737, 601212, 600089, 600104, 603601, 002378, 601288
+2026-03-27 13:07:39,019 [INFO] quant.engine: 进入主循环
+2026-03-27 13:07:39,019 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:07:39,019 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:14:57,211 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 13:14:58,189 [INFO] quant.engine: ============================================================
+2026-03-27 13:14:58,189 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 10 | 股票: 8
+2026-03-27 13:14:58,189 [INFO] quant.engine: Broker: paper
+2026-03-27 13:14:58,189 [INFO] quant.engine: ============================================================
+2026-03-27 13:14:58,189 [INFO] quant.engine: 加载历史数据...
+2026-03-27 13:15:01,751 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 13:15:01,751 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:15:01,751 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:15:01,752 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 13:15:01,752 [INFO] quant.datafeed: 数据馈送已启动: 9只股票, 间隔30秒
+2026-03-27 13:15:01,752 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 10
+监控股票: 601868, 000737, 601212, 600089, 600104, 603601, 002378, 601288
+2026-03-27 13:15:01,752 [INFO] quant.engine: 进入主循环
+2026-03-27 13:15:01,753 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:15:01,753 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:15:02,266 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:15:02,266 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:15:32,437 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:15:32,437 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:16:02,695 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:16:02,695 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:16:32,973 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:16:32,974 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:17:03,188 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:17:03,188 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:17:33,324 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:17:33,324 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:18:03,464 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:18:03,465 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:18:33,625 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:18:33,626 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:18:48,733 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 13:18:49,710 [INFO] quant.engine: ============================================================
+2026-03-27 13:18:49,711 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 10 | 股票: 8
+2026-03-27 13:18:49,711 [INFO] quant.engine: Broker: paper
+2026-03-27 13:18:49,711 [INFO] quant.engine: ============================================================
+2026-03-27 13:18:49,711 [INFO] quant.engine: 加载历史数据...
+2026-03-27 13:18:53,274 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 13:18:53,274 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:18:53,336 [INFO] quant.engine: 策略评估数据不足，保持当前权重
+2026-03-27 13:18:53,336 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:18:53,337 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 13:18:53,337 [INFO] quant.datafeed: 数据馈送已启动: 9只股票, 间隔30秒
+2026-03-27 13:18:53,337 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 10
+监控股票: 601868, 000737, 601212, 600089, 600104, 603601, 002378, 601288
+2026-03-27 13:18:53,337 [INFO] quant.engine: 进入主循环
+2026-03-27 13:18:53,337 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:18:53,381 [INFO] quant.engine: 策略评估数据不足，保持当前权重
+2026-03-27 13:18:53,382 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:18:53,961 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:18:53,961 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:19:24,224 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:19:24,224 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:20:01,402 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 13:20:02,378 [INFO] quant.engine: ============================================================
+2026-03-27 13:20:02,379 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 10 | 股票: 8
+2026-03-27 13:20:02,379 [INFO] quant.engine: Broker: paper
+2026-03-27 13:20:02,379 [INFO] quant.engine: ============================================================
+2026-03-27 13:20:02,379 [INFO] quant.engine: 加载历史数据...
+2026-03-27 13:20:05,954 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 13:20:05,954 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:20:09,819 [INFO] quant.engine: 策略权重动态更新 | Top3: MA5_20交叉: 10.0%, MACD_12_26_9: 10.0%, RSI_14: 10.0%
+2026-03-27 13:20:09,820 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:20:09,820 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 13:20:09,820 [INFO] quant.datafeed: 数据馈送已启动: 9只股票, 间隔30秒
+2026-03-27 13:20:09,820 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 10
+监控股票: 601868, 000737, 601212, 600089, 600104, 603601, 002378, 601288
+2026-03-27 13:20:09,821 [INFO] quant.engine: 进入主循环
+2026-03-27 13:20:09,821 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:20:10,688 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:20:10,688 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:20:12,586 [INFO] quant.engine: 策略权重动态更新 | Top3: MA5_20交叉: 10.0%, MACD_12_26_9: 10.0%, RSI_14: 10.0%
+2026-03-27 13:20:12,586 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:20:40,995 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:20:40,996 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:21:11,228 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:21:11,228 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:21:41,355 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:21:41,355 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:22:08,442 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 13:22:09,418 [INFO] quant.engine: ============================================================
+2026-03-27 13:22:09,418 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 10 | 股票: 8
+2026-03-27 13:22:09,419 [INFO] quant.engine: Broker: paper
+2026-03-27 13:22:09,419 [INFO] quant.engine: ============================================================
+2026-03-27 13:22:09,419 [INFO] quant.engine: 加载历史数据...
+2026-03-27 13:22:12,983 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 13:22:12,983 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:22:15,798 [INFO] quant.engine: 策略评分无显著差异，保持均分权重
+2026-03-27 13:22:15,798 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:22:15,799 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 13:22:15,799 [INFO] quant.datafeed: 数据馈送已启动: 9只股票, 间隔30秒
+2026-03-27 13:22:15,799 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 10
+监控股票: 601868, 000737, 601212, 600089, 600104, 603601, 002378, 601288
+2026-03-27 13:22:15,799 [INFO] quant.engine: 进入主循环
+2026-03-27 13:22:15,799 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:22:16,775 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:22:16,776 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:22:18,898 [INFO] quant.engine: 策略评分无显著差异，保持均分权重
+2026-03-27 13:22:18,898 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:22:47,049 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:22:47,049 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:23:17,291 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:23:17,291 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:23:47,523 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:23:47,523 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:24:07,521 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 13:24:08,498 [INFO] quant.engine: ============================================================
+2026-03-27 13:24:08,499 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 10 | 股票: 8
+2026-03-27 13:24:08,499 [INFO] quant.engine: Broker: paper
+2026-03-27 13:24:08,499 [INFO] quant.engine: ============================================================
+2026-03-27 13:24:08,499 [INFO] quant.engine: 加载历史数据...
+2026-03-27 13:24:12,064 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 13:24:12,064 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:24:14,796 [INFO] quant.engine: 策略原始评分: MA5_20交叉=0.50, MACD_12_26_9=0.50, RSI_14=0.50, KDJ_9=0.50, 三均线_5_10_20=0.50, 放量突破_2.0x=0.50, 缺口策略_2%=0.50, 连阳连阴_3天=0.50, 均值回归_20日=0.50, 行业轮动_20日=0.50
+2026-03-27 13:24:14,796 [INFO] quant.engine: 策略评分无显著差异，保持均分权重
+2026-03-27 13:24:14,796 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:24:14,797 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 13:24:14,797 [INFO] quant.datafeed: 数据馈送已启动: 9只股票, 间隔30秒
+2026-03-27 13:24:14,797 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 10
+监控股票: 601868, 000737, 601212, 600089, 600104, 603601, 002378, 601288
+2026-03-27 13:24:14,798 [INFO] quant.engine: 进入主循环
+2026-03-27 13:24:14,798 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:24:15,700 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:24:15,700 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:24:17,721 [INFO] quant.engine: 策略原始评分: MA5_20交叉=0.50, MACD_12_26_9=0.50, RSI_14=0.50, KDJ_9=0.50, 三均线_5_10_20=0.50, 放量突破_2.0x=0.50, 缺口策略_2%=0.50, 连阳连阴_3天=0.50, 均值回归_20日=0.50, 行业轮动_20日=0.50
+2026-03-27 13:24:17,722 [INFO] quant.engine: 策略评分无显著差异，保持均分权重
+2026-03-27 13:24:17,722 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:24:45,855 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:24:45,855 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:25:15,981 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:25:15,981 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:25:21,151 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 13:25:22,130 [INFO] quant.engine: ============================================================
+2026-03-27 13:25:22,130 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 10 | 股票: 8
+2026-03-27 13:25:22,130 [INFO] quant.engine: Broker: paper
+2026-03-27 13:25:22,130 [INFO] quant.engine: ============================================================
+2026-03-27 13:25:22,130 [INFO] quant.engine: 加载历史数据...
+2026-03-27 13:25:25,692 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 13:25:25,692 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:25:30,056 [INFO] quant.engine: 策略原始评分: MA5_20交叉=43.77, MACD_12_26_9=35.71, RSI_14=60.03, KDJ_9=77.33, 三均线_5_10_20=60.08, 放量突破_2.0x=49.45, 缺口策略_2%=61.50, 连阳连阴_3天=68.21, 均值回归_20日=37.77, 行业轮动_20日=68.06
+2026-03-27 13:25:30,056 [INFO] quant.engine: 策略权重动态更新:
+  KDJ_9: 96.7% (胜率71.4% 均收2.19% 信号56)
+  连阳连阴_3天: 1.7% (胜率59.0% 均收1.15% 信号105)
+  行业轮动_20日: 1.5% (胜率55.7% 均收1.45% 信号379)
+  缺口策略_2%: 0.1% (胜率52.4% 均收0.13% 信号124)
+  三均线_5_10_20: 0.0% (胜率51.4% 均收1.38% 信号35)
+  RSI_14: 0.0% (胜率58.1% 均收1.1% 信号31)
+  放量突破_2.0x: 0.0% (胜率52.2% 均收-0.16% 信号23)
+  MA5_20交叉: 0.0% (胜率50.0% 均收-0.06% 信号10)
+  均值回归_20日: 0.0% (胜率35.1% 均收-4.07% 信号74)
+  MACD_12_26_9: 0.0% (胜率31.2% 均收-0.8% 信号16)
+2026-03-27 13:25:30,056 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:25:30,057 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 13:25:30,057 [INFO] quant.datafeed: 数据馈送已启动: 9只股票, 间隔30秒
+2026-03-27 13:25:30,057 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 10
+监控股票: 601868, 000737, 601212, 600089, 600104, 603601, 002378, 601288
+2026-03-27 13:25:30,058 [INFO] quant.engine: 进入主循环
+2026-03-27 13:25:30,058 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:25:30,717 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:25:30,717 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:25:34,602 [INFO] quant.engine: 策略原始评分: MA5_20交叉=43.77, MACD_12_26_9=35.71, RSI_14=60.03, KDJ_9=77.33, 三均线_5_10_20=60.08, 放量突破_2.0x=49.45, 缺口策略_2%=61.50, 连阳连阴_3天=68.21, 均值回归_20日=37.77, 行业轮动_20日=68.06
+2026-03-27 13:25:34,602 [INFO] quant.engine: 策略权重动态更新:
+  KDJ_9: 96.7% (胜率71.4% 均收2.19% 信号56)
+  连阳连阴_3天: 1.7% (胜率59.0% 均收1.15% 信号105)
+  行业轮动_20日: 1.5% (胜率55.7% 均收1.45% 信号379)
+  缺口策略_2%: 0.1% (胜率52.4% 均收0.13% 信号124)
+  三均线_5_10_20: 0.0% (胜率51.4% 均收1.38% 信号35)
+  RSI_14: 0.0% (胜率58.1% 均收1.1% 信号31)
+  放量突破_2.0x: 0.0% (胜率52.2% 均收-0.16% 信号23)
+  MA5_20交叉: 0.0% (胜率50.0% 均收-0.06% 信号10)
+  均值回归_20日: 0.0% (胜率35.1% 均收-4.07% 信号74)
+  MACD_12_26_9: 0.0% (胜率31.2% 均收-0.8% 信号16)
+2026-03-27 13:25:34,602 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:26:00,989 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:26:00,990 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:26:31,167 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:26:31,167 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:26:46,331 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 13:26:47,307 [INFO] quant.engine: ============================================================
+2026-03-27 13:26:47,308 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 10 | 股票: 8
+2026-03-27 13:26:47,308 [INFO] quant.engine: Broker: paper
+2026-03-27 13:26:47,308 [INFO] quant.engine: ============================================================
+2026-03-27 13:26:47,308 [INFO] quant.engine: 加载历史数据...
+2026-03-27 13:26:50,869 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 13:26:50,869 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:26:55,471 [INFO] quant.engine: 策略权重动态更新:
+  KDJ_9: 28.9% (胜率71.4% 均收2.19% 信号56)
+  连阳连阴_3天: 15.7% (胜率59.0% 均收1.15% 信号105)
+  行业轮动_20日: 15.6% (胜率55.7% 均收1.45% 信号379)
+  缺口策略_2%: 10.1% (胜率52.4% 均收0.13% 信号124)
+  三均线_5_10_20: 9.2% (胜率51.4% 均收1.38% 信号35)
+  RSI_14: 9.1% (胜率58.1% 均收1.1% 信号31)
+  放量突破_2.0x: 4.5% (胜率52.2% 均收-0.16% 信号23)
+  MA5_20交叉: 3.1% (胜率50.0% 均收-0.06% 信号10)
+  均值回归_20日: 2.1% (胜率35.1% 均收-4.07% 信号74)
+  MACD_12_26_9: 1.8% (胜率31.2% 均收-0.8% 信号16)
+2026-03-27 13:26:55,471 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:26:55,471 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 13:26:55,471 [INFO] quant.datafeed: 数据馈送已启动: 9只股票, 间隔30秒
+2026-03-27 13:26:55,472 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 10
+监控股票: 601868, 000737, 601212, 600089, 600104, 603601, 002378, 601288
+2026-03-27 13:26:55,472 [INFO] quant.engine: 进入主循环
+2026-03-27 13:26:55,472 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:26:56,340 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:26:56,342 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:27:00,177 [INFO] quant.engine: 策略权重动态更新:
+  KDJ_9: 28.9% (胜率71.4% 均收2.19% 信号56)
+  连阳连阴_3天: 15.7% (胜率59.0% 均收1.15% 信号105)
+  行业轮动_20日: 15.6% (胜率55.7% 均收1.45% 信号379)
+  缺口策略_2%: 10.1% (胜率52.4% 均收0.13% 信号124)
+  三均线_5_10_20: 9.2% (胜率51.4% 均收1.38% 信号35)
+  RSI_14: 9.1% (胜率58.1% 均收1.1% 信号31)
+  放量突破_2.0x: 4.5% (胜率52.2% 均收-0.16% 信号23)
+  MA5_20交叉: 3.1% (胜率50.0% 均收-0.06% 信号10)
+  均值回归_20日: 2.1% (胜率35.1% 均收-4.07% 信号74)
+  MACD_12_26_9: 1.8% (胜率31.2% 均收-0.8% 信号16)
+2026-03-27 13:27:00,178 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:27:26,470 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:27:26,470 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:27:56,605 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:27:56,605 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:28:26,737 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:28:26,737 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:28:56,902 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:28:56,902 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:29:27,033 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:29:27,033 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:29:57,176 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:29:57,176 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:30:16,977 [INFO] quant: Web 服务启动: http://127.0.0.1:8550
+2026-03-27 13:30:17,954 [INFO] quant.engine: ============================================================
+2026-03-27 13:30:17,954 [INFO] quant.engine: 交易引擎启动 | 模式: paper | 策略: 10 | 股票: 8
+2026-03-27 13:30:17,954 [INFO] quant.engine: Broker: paper
+2026-03-27 13:30:17,954 [INFO] quant.engine: ============================================================
+2026-03-27 13:30:17,955 [INFO] quant.engine: 加载历史数据...
+2026-03-27 13:30:21,521 [INFO] quant.engine: 历史数据加载完成: 8/8 只股票
+2026-03-27 13:30:21,522 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:30:26,116 [INFO] quant.engine: 策略权重动态更新:
+  KDJ_9: 28.9% (胜率71.4% 均收2.19% 信号56)
+  连阳连阴_3天: 15.7% (胜率59.0% 均收1.15% 信号105)
+  行业轮动_20日: 15.6% (胜率55.7% 均收1.45% 信号379)
+  缺口策略_2%: 10.1% (胜率52.4% 均收0.13% 信号124)
+  三均线_5_10_20: 9.2% (胜率51.4% 均收1.38% 信号35)
+  RSI_14: 9.1% (胜率58.1% 均收1.1% 信号31)
+  放量突破_2.0x: 4.5% (胜率52.2% 均收-0.16% 信号23)
+  MA5_20交叉: 3.1% (胜率50.0% 均收-0.06% 信号10)
+  均值回归_20日: 2.1% (胜率35.1% 均收-4.07% 信号74)
+  MACD_12_26_9: 1.8% (胜率31.2% 均收-0.8% 信号16)
+2026-03-27 13:30:26,116 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:30:26,116 [INFO] quant.datafeed: 数据馈送循环启动
+2026-03-27 13:30:26,116 [INFO] quant.datafeed: 数据馈送已启动: 9只股票, 间隔30秒
+2026-03-27 13:30:26,117 [INFO] quant.alert: [报警] 交易引擎已启动
+模式: paper
+策略数: 10
+监控股票: 601868, 000737, 601212, 600089, 600104, 603601, 002378, 601288
+2026-03-27 13:30:26,117 [INFO] quant.engine: 进入主循环
+2026-03-27 13:30:26,117 [INFO] quant.health: 新交易日初始化: 起始权益 ¥999,676
+2026-03-27 13:30:26,842 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:30:26,844 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:30:30,850 [INFO] quant.engine: 策略权重动态更新:
+  KDJ_9: 28.9% (胜率71.4% 均收2.19% 信号56)
+  连阳连阴_3天: 15.7% (胜率59.0% 均收1.15% 信号105)
+  行业轮动_20日: 15.6% (胜率55.7% 均收1.45% 信号379)
+  缺口策略_2%: 10.1% (胜率52.4% 均收0.13% 信号124)
+  三均线_5_10_20: 9.2% (胜率51.4% 均收1.38% 信号35)
+  RSI_14: 9.1% (胜率58.1% 均收1.1% 信号31)
+  放量突破_2.0x: 4.5% (胜率52.2% 均收-0.16% 信号23)
+  MA5_20交叉: 3.1% (胜率50.0% 均收-0.06% 信号10)
+  均值回归_20日: 2.1% (胜率35.1% 均收-4.07% 信号74)
+  MACD_12_26_9: 1.8% (胜率31.2% 均收-0.8% 信号16)
+2026-03-27 13:30:30,851 [INFO] quant.engine: 每日初始化完成 | 权益: ¥999,676
+2026-03-27 13:30:57,030 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:30:57,030 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:31:27,154 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:31:27,154 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:31:57,328 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:31:57,328 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:32:27,628 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:32:27,629 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:32:57,969 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:32:57,969 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:33:28,298 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:33:28,298 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:33:58,563 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:33:58,563 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:34:28,866 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:34:28,866 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:34:59,132 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:34:59,133 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:35:29,486 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:35:29,487 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:35:59,799 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:35:59,799 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:36:30,081 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:36:30,082 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:37:00,404 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:37:00,404 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:37:30,690 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:37:30,690 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:38:01,000 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:38:01,000 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:43:21,785 [ERROR] quant.datafeed: 腾讯行情请求失败: HTTPSConnectionPool(host='qt.gtimg.cn', port=443): Read timed out. (read timeout=10)
+2026-03-27 13:43:21,786 [WARNING] quant.datafeed: 主数据源失败(1): HTTPSConnectionPool(host='qt.gtimg.cn', port=443): Read timed out. (read timeout=10)
+2026-03-27 13:43:21,786 [WARNING] quant.datafeed: 行情数据为空 (连续失败: 1)
+2026-03-27 13:43:53,104 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:43:53,105 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:44:23,387 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:44:23,387 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:44:53,911 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:44:53,911 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:45:24,527 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:45:24,528 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:45:55,122 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:45:55,128 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:46:25,665 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:46:25,667 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:46:56,286 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:46:56,289 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:47:26,723 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:47:26,724 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:47:57,151 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:47:57,151 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:48:27,757 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:48:27,758 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:48:58,429 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:48:58,429 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:49:28,722 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:49:28,722 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:49:59,043 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:49:59,043 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:50:29,467 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:50:29,467 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:50:59,791 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:50:59,792 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:51:30,088 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:51:30,089 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:52:00,703 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:52:00,708 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:52:31,254 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:52:31,254 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:53:01,721 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:53:01,723 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:53:32,480 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:53:32,481 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:54:02,949 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:54:02,950 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:54:33,276 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:54:33,276 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:55:03,526 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:55:03,526 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:55:33,879 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:55:33,879 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:56:04,529 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:56:04,529 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:56:07,453 [INFO] quant.engine: 策略已更新: ['MA5_20交叉', 'MACD_12_26_9', 'RSI_14', 'KDJ_9', '布林带_20_2.0', 'MA10_30交叉', '三均线_5_10_20', '动量突破_20日', '动量突破_55日', '放量突破_2.0x', '放量突破_3.0x', '缺口策略_2%', '连阳连阴_3天', '多因子选股_5只', '配对强弱_1.5σ', '均值回归_20日', '行业轮动_20日', '资金流_5日']
+2026-03-27 13:56:35,023 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:56:35,024 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:57:05,394 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:57:05,395 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:57:35,790 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:57:35,790 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:58:06,257 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:58:06,258 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:58:36,688 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:58:36,688 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:59:07,061 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:59:07,061 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 13:59:37,405 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 13:59:37,405 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 14:00:07,826 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 14:00:07,827 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 14:00:38,235 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 14:00:38,236 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 14:01:08,622 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 14:01:08,623 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
+2026-03-27 14:01:38,929 [INFO] quant.engine: 卖出被拒: 601868 - T+1限制:当日买入不可卖出
+2026-03-27 14:01:38,929 [INFO] quant.engine: 卖出被拒: 002378 - T+1限制:当日买入不可卖出
