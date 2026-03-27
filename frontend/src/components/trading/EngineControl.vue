@@ -22,6 +22,9 @@
         un-checked-children="手动"
         @change="$emit('toggleAutoRefresh')"
       />
+      <a-tag :color="store.wsConnected ? 'green' : 'red'">
+        {{ store.wsConnected ? 'WS 实时' : 'HTTP 轮询' }}
+      </a-tag>
     </a-space>
   </div>
 </template>
@@ -34,6 +37,9 @@ import {
   ClearOutlined, UndoOutlined,
 } from '@ant-design/icons-vue'
 import * as api from '../../api/trading'
+import { useTradingStore } from '../../stores/trading'
+
+const store = useTradingStore()
 
 const emit = defineEmits(['refresh', 'toggleAutoRefresh'])
 const autoRefreshOn = ref(false)

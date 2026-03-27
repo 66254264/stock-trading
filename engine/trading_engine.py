@@ -173,6 +173,9 @@ class TradingEngine:
         self._screener_auto = screener_cfg.get("auto", True)
         self._screener_last_date = ""
 
+        # WebSocket 广播回调（由 web 层注入）
+        self._ws_broadcast_fn = None
+
     # ======================== 生命周期管理 ========================
 
     def start(self):
@@ -363,6 +366,13 @@ class TradingEngine:
             if self._loop_count % 20 == 0:
                 positions = {code: pos.to_dict() for code, pos in self.broker.get_positions().items()}
                 self.trade_logger.log_position_snapshot(positions, balance)
+
+            # 11. 触发 WebSocket 广播
+            if self._ws_broadcast_fn:
+                try:
+                    self._ws_broadcast_fn()
+                except Exception:
+                    pass
 
         except Exception as e:
             logger.error(f"交易决策异常: {e}", exc_info=True)
@@ -943,6 +953,11 @@ class TradingEngine:
         """收盘后处理"""
         logger.info("收盘处理...")
         self._save_daily_summary()
+        if self._ws_broadcast_fn:
+            try:
+                self._ws_broadcast_fn()
+            except Exception:
+                pass
 
     def _save_daily_summary(self):
         """保存每日汇总"""

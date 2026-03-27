@@ -61,6 +61,7 @@ const displayAlerts = computed(() => [...(store.alerts || [])].slice(-30).revers
 onMounted(() => {
   store.fetchAll()
   store.fetchEquity()
+  store.connectWebSocket()
 })
 </script>
 

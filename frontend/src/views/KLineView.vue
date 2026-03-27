@@ -22,6 +22,10 @@
         <a-button type="primary" size="small" :loading="loading" @click="loadData">
           <ReloadOutlined /> 加载
         </a-button>
+        <a-button size="small" @click="forceReload" title="清除缓存并重新加载">
+          <ClearOutlined /> 刷新数据
+        </a-button>
+        <a-tag v-if="cacheHit" color="cyan" style="margin-left:4px;">缓存</a-tag>
         <span v-if="activeStockName" class="active-stock-label">
           {{ activeCode }} {{ activeStockName }}
         </span>
@@ -67,7 +71,7 @@
 <script setup>
 import { ref, reactive, computed, watch, onMounted } from 'vue'
 import { useRoute } from 'vue-router'
-import { ReloadOutlined } from '@ant-design/icons-vue'
+import { ReloadOutlined, ClearOutlined } from '@ant-design/icons-vue'
 import { useTradingStore } from '../stores/trading'
 import { fetchKLine, fetchStockNames } from '../api/data'
 import KLinePanel from '../components/charts/KLinePanel.vue'
@@ -83,6 +87,10 @@ const loading = ref(false)
 const klineData = ref([])
 const activeStockName = ref('')
 const stockNameMap = reactive({})
+const cacheHit = ref(false)
+
+const CACHE_MAX = 50
+const klineCache = new Map()
 
 const periodOptions = [
   { label: '日K', value: 'daily' },
@@ -134,22 +142,46 @@ function loadCustom() {
   }
 }
 
-async function loadData() {
+async function loadData(skipCache = false) {
   const code = activeCode.value
   if (!code) return
+  const cacheKey = `${code}_${period.value}`
+
+  if (!skipCache && klineCache.has(cacheKey)) {
+    const cached = klineCache.get(cacheKey)
+    klineData.value = cached.data
+    activeStockName.value = cached.name || stockNameMap[code] || ''
+    cacheHit.value = true
+    return
+  }
+
+  cacheHit.value = false
   loading.value = true
   try {
     const res = await fetchKLine(code, period.value)
-    klineData.value = res.data || []
+    const data = res.data || []
+    klineData.value = data
     if (res.name) {
       activeStockName.value = res.name
       stockNameMap[code] = res.name
     }
+    if (klineCache.size >= CACHE_MAX) {
+      klineCache.delete(klineCache.keys().next().value)
+    }
+    klineCache.set(cacheKey, { data, name: res.name || '' })
   } catch (e) {
     console.error('K线加载失败:', e)
   } finally {
     loading.value = false
   }
+}
+
+function forceReload() {
+  const code = activeCode.value
+  if (!code) return
+  const cacheKey = `${code}_${period.value}`
+  klineCache.delete(cacheKey)
+  loadData(true)
 }
 
 async function loadStockNames() {

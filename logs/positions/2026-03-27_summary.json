@@ -245,5 +245,24 @@
     "risk_level": "normal",
     "drawdown": 0.0,
     "mode": "paper"
+  },
+  {
+    "timestamp": "2026-03-27T19:31:52.743850",
+    "type": "daily_summary",
+    "date": "2026-03-27",
+    "balance": {
+      "total": 999676.5,
+      "available": 859315.28,
+      "market_value": 140361.22,
+      "frozen": 0,
+      "initial_capital": 1000000,
+      "total_pnl": -323.5,
+      "total_pnl_pct": -0.03
+    },
+    "position_count": 3,
+    "daily_trades": 0,
+    "risk_level": "normal",
+    "drawdown": 0.0,
+    "mode": "paper"
   }
 ]

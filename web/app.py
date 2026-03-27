@@ -11,11 +11,16 @@ import numpy as np
 from datetime import datetime
 from typing import Dict, List, Optional
 
-from fastapi import FastAPI, Request, Form, Query
+import asyncio
+import logging as _logging
+
+from fastapi import FastAPI, Request, Form, Query, WebSocket, WebSocketDisconnect
 from fastapi.responses import HTMLResponse, JSONResponse, FileResponse
 from fastapi.templating import Jinja2Templates
 from fastapi.staticfiles import StaticFiles
 from fastapi.middleware.cors import CORSMiddleware
+
+_ws_logger = _logging.getLogger("quant.ws")
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -62,6 +67,71 @@ def set_trading_engine(engine):
     """供 main.py 调用，注入交易引擎实例"""
     global _trading_engine
     _trading_engine = engine
+    engine._ws_broadcast_fn = _trigger_ws_broadcast
+
+
+# ====================== WebSocket 实时推送 ======================
+
+_ws_clients: list = []
+
+@app.websocket("/ws/trading")
+async def ws_trading_endpoint(websocket: WebSocket):
+    await websocket.accept()
+    _ws_clients.append(websocket)
+    _ws_logger.info(f"WebSocket 客户端连接 | 当前 {len(_ws_clients)} 个")
+    try:
+        while True:
+            await websocket.receive_text()
+    except WebSocketDisconnect:
+        pass
+    except Exception:
+        pass
+    finally:
+        if websocket in _ws_clients:
+            _ws_clients.remove(websocket)
+        _ws_logger.info(f"WebSocket 客户端断开 | 剩余 {len(_ws_clients)} 个")
+
+
+async def broadcast_trading_status():
+    """向所有 WebSocket 客户端广播最新交易状态（由引擎回调触发）"""
+    if not _ws_clients or not _trading_engine:
+        return
+    try:
+        payload = json.dumps({
+            "type": "status_update",
+            "status": _trading_engine.get_status(),
+            "trades": _trading_engine.get_today_trades(),
+            "alerts": _trading_engine.get_alerts_history(),
+        }, default=str, ensure_ascii=False)
+    except Exception as e:
+        _ws_logger.error(f"WebSocket 序列化失败: {e}")
+        return
+
+    stale = []
+    for ws in _ws_clients[:]:
+        try:
+            await ws.send_text(payload)
+        except Exception:
+            stale.append(ws)
+    for ws in stale:
+        if ws in _ws_clients:
+            _ws_clients.remove(ws)
+
+
+def _trigger_ws_broadcast():
+    """同步上下文中触发异步广播（供引擎线程调用）"""
+    try:
+        loop = asyncio.get_event_loop()
+        if loop.is_running():
+            asyncio.ensure_future(broadcast_trading_status())
+        else:
+            loop.run_until_complete(broadcast_trading_status())
+    except RuntimeError:
+        try:
+            loop = asyncio.new_event_loop()
+            loop.run_until_complete(broadcast_trading_status())
+        except Exception:
+            pass
 
 from strategies.adaptive_strategy import AdaptiveStrategy
 from strategies.market_regime import MarketRegimeDetector
