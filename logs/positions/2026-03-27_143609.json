@@ -1,0 +1,83 @@
+[
+  {
+    "timestamp": "2026-03-27T14:36:09.127229",
+    "balance": {
+      "total": 998759.28,
+      "available": 859315.28,
+      "market_value": 139444.0,
+      "frozen": 0,
+      "initial_capital": 1000000,
+      "total_pnl": -1240.72,
+      "total_pnl_pct": -0.12
+    },
+    "positions": {
+      "000858": {
+        "code": "000858",
+        "name": "五 粮 液",
+        "shares": 400,
+        "available_shares": 0,
+        "frozen_shares": 400,
+        "avg_cost": 102.69,
+        "current_price": 102.71,
+        "cost_amount": 41076.0,
+        "market_value": 41084.0,
+        "pnl": 8.0,
+        "pnl_pct": 0.0002,
+        "today_change_pct": 1.41,
+        "today_high": 102.88,
+        "today_low": 100.41,
+        "today_open": 100.5,
+        "today_turnover": 0.24,
+        "today_amplitude": 2.44,
+        "buy_date": "2026-03-27",
+        "holding_days": 0,
+        "strategy": "KDJ_9"
+      },
+      "601868": {
+        "code": "601868",
+        "name": "中国能建",
+        "shares": 16100,
+        "available_shares": 0,
+        "frozen_shares": 16100,
+        "avg_cost": 3.104,
+        "current_price": 3.1,
+        "cost_amount": 49974.4,
+        "market_value": 49910.0,
+        "pnl": -64.4,
+        "pnl_pct": -0.0013,
+        "today_change_pct": -2.52,
+        "today_high": 3.14,
+        "today_low": 3.07,
+        "today_open": 3.12,
+        "today_turnover": 2.63,
+        "today_amplitude": 2.2,
+        "buy_date": "2026-03-27",
+        "holding_days": 0,
+        "strategy": "布林带_20_2.0"
+      },
+      "002378": {
+        "code": "002378",
+        "name": "章源钨业",
+        "shares": 1500,
+        "available_shares": 0,
+        "frozen_shares": 1500,
+        "avg_cost": 32.919,
+        "current_price": 32.3,
+        "cost_amount": 49378.5,
+        "market_value": 48450.0,
+        "pnl": -928.5,
+        "pnl_pct": -0.0188,
+        "today_change_pct": 5.59,
+        "today_high": 33.09,
+        "today_low": 30.07,
+        "today_open": 30.08,
+        "today_turnover": 8.06,
+        "today_amplitude": 9.87,
+        "buy_date": "2026-03-27",
+        "holding_days": 0,
+        "strategy": "KDJ_9"
+      }
+    },
+    "position_count": 3
+  }
+]

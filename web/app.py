@@ -48,8 +48,16 @@ def set_trading_engine(engine):
     global _trading_engine
     _trading_engine = engine
 
-STRATEGY_REGISTRY = {
-    # === 技术指标策略 (第一阶段) ===
+from strategies.adaptive_strategy import AdaptiveStrategy
+from strategies.market_regime import MarketRegimeDetector
+
+# ===== 新策略（实时交易用） =====
+LIVE_STRATEGY_REGISTRY = {
+    "自适应智能策略": lambda: AdaptiveStrategy(regime_detector=MarketRegimeDetector()),
+}
+
+# ===== 旧策略（回测兼容） =====
+LEGACY_STRATEGY_REGISTRY = {
     "MA5_20": lambda: MACrossStrategy(5, 20),
     "MA10_30": lambda: MACrossStrategy(10, 30),
     "三均线": lambda: TripleMAStrategy(5, 10, 20),
@@ -59,21 +67,18 @@ STRATEGY_REGISTRY = {
     "KDJ": lambda: KDJStrategy(9),
     "动量突破20": lambda: MomentumStrategy(20),
     "动量突破55": lambda: MomentumStrategy(55),
-    # === 基本面因子 (第二阶段) ===
     "多因子选股": lambda: FactorScoreStrategy(rebalance_days=20, top_n=5),
-    # === 事件驱动 (第二阶段) ===
     "放量突破2x": lambda: VolumeBreakoutStrategy(volume_mult=2.0),
     "放量突破3x": lambda: VolumeBreakoutStrategy(volume_mult=3.0),
     "跳空缺口": lambda: GapStrategy(gap_threshold=0.02),
     "连阳连阴": lambda: ConsecutivePatternStrategy(consecutive_n=3),
-    # === 统计套利 (第二阶段) ===
     "配对强弱": lambda: PairsRelativeStrengthStrategy(lookback=60, z_threshold=1.5),
     "均值回归": lambda: MeanReversionStrategy(lookback=20, z_buy=-2.0, z_sell=2.0),
-    # === 市场/行业 (第二阶段) ===
     "行业轮动": lambda: SectorRotationStrategy(lookback=20),
-    # === 资金流 (第二阶段) ===
     "北向资金流": lambda: CapitalFlowStrategy(flow_window=5),
 }
+
+STRATEGY_REGISTRY = {**LIVE_STRATEGY_REGISTRY, **LEGACY_STRATEGY_REGISTRY}
 
 
 @app.get("/", response_class=HTMLResponse)

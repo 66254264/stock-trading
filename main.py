@@ -19,6 +19,11 @@ import time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import config
+from strategies.market_timing import MarketTimingStrategy
+from strategies.market_regime import MarketRegimeDetector
+from strategies.adaptive_strategy import AdaptiveStrategy
+
+# 保留旧策略导入（回测仍可使用）
 from strategies.ma_cross import MACrossStrategy, TripleMAStrategy
 from strategies.macd_strategy import MACDStrategy
 from strategies.bollinger_strategy import BollingerBandStrategy
@@ -28,13 +33,22 @@ from strategies.momentum import MomentumStrategy
 from strategies.factor_strategy import FactorScoreStrategy
 from strategies.event_strategy import VolumeBreakoutStrategy, GapStrategy, ConsecutivePatternStrategy
 from strategies.stat_arb import PairsRelativeStrengthStrategy, MeanReversionStrategy
-from strategies.market_timing import MarketTimingStrategy, SectorRotationStrategy
+from strategies.market_timing import SectorRotationStrategy
 from strategies.capital_flow import CapitalFlowStrategy
 
 logger = logging.getLogger("quant")
 
+# 共享的市场环境研判器（自适应策略和引擎共用）
+_shared_regime_detector = MarketRegimeDetector()
 
+
+# ===== 新策略注册表（自适应框架） =====
 STRATEGY_FACTORY = {
+    "自适应智能策略": lambda: AdaptiveStrategy(regime_detector=_shared_regime_detector),
+}
+
+# ===== 旧策略注册表（供回测使用） =====
+LEGACY_STRATEGY_FACTORY = {
     "MA5_20": lambda: MACrossStrategy(5, 20),
     "MA10_30": lambda: MACrossStrategy(10, 30),
     "三均线": lambda: TripleMAStrategy(5, 10, 20),
@@ -55,13 +69,15 @@ STRATEGY_FACTORY = {
     "北向资金流": lambda: CapitalFlowStrategy(flow_window=5),
 }
 
+ALL_STRATEGY_FACTORY = {**STRATEGY_FACTORY, **LEGACY_STRATEGY_FACTORY}
+
 
 def build_strategies(names: list = None) -> list:
     """根据名称列表构建策略实例"""
-    names = names or getattr(config, "TRADE_STRATEGIES", ["MA5_20", "MACD", "RSI"])
+    names = names or ["自适应智能策略"]
     strategies = []
     for name in names:
-        factory = STRATEGY_FACTORY.get(name)
+        factory = ALL_STRATEGY_FACTORY.get(name)
         if factory:
             strategies.append(factory())
         else:
@@ -85,8 +101,12 @@ def start_trading_engine(mode: str = "paper"):
     saved = TradingEngine.load_user_config()
 
     stock_codes = saved.get("stock_codes") or getattr(config, "TRADE_STOCKS", config.DEFAULT_STOCKS)
-    strategy_keys = saved.get("strategy_keys") or getattr(config, "TRADE_STRATEGIES", ["MA5_20", "MACD", "RSI"])
-    valid_keys = [k for k in strategy_keys if k in STRATEGY_FACTORY]
+
+    # 新框架默认使用自适应智能策略
+    strategy_keys = saved.get("strategy_keys") or ["自适应智能策略"]
+    valid_keys = [k for k in strategy_keys if k in ALL_STRATEGY_FACTORY]
+    if not valid_keys:
+        valid_keys = ["自适应智能策略"]
     strategies = build_strategies(valid_keys)
 
     if saved:

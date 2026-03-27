@@ -27,6 +27,10 @@ from selector.strategy_selector import StrategySelector
 from engine.risk_manager import DynamicRiskManager, RiskLevel
 from engine.a_share_rules import SlippageModel
 from strategies.market_timing import MarketTimingStrategy, MarketRegime
+from strategies.market_regime import MarketRegimeDetector, RegimeState
+from strategies.adaptive_strategy import AdaptiveStrategy
+from strategies.smart_position import SmartPositionManager
+from strategies.exit_manager import DynamicExitManager
 from broker.base import BrokerBase, OrderSide, OrderStatus
 from broker.paper_broker import PaperBroker
 from data.realtime_feed import (
@@ -141,6 +145,19 @@ class TradingEngine:
         self._position_atr: Dict[str, float] = {}
         self._position_buy_date: Dict[str, str] = {}
 
+        # ===== 新策略框架：自适应决策系统 =====
+        self.regime_detector = MarketRegimeDetector()
+        self.position_mgr = SmartPositionManager()
+        self.exit_mgr = DynamicExitManager()
+        self._regime_state = RegimeState()
+        self._adaptive_strategy: Optional[AdaptiveStrategy] = None
+        # 检测策略列表中是否有 AdaptiveStrategy 实例
+        for s in self.strategies:
+            if isinstance(s, AdaptiveStrategy):
+                self._adaptive_strategy = s
+                self._adaptive_strategy.regime_detector = self.regime_detector
+                break
+
     # ======================== 生命周期管理 ========================
 
     def start(self):
@@ -253,9 +270,10 @@ class TradingEngine:
         self._daily_trades_count = 0
 
         self._load_history_data()
+        self._update_market_environment()
         self._update_strategy_weights()
 
-        logger.info(f"每日初始化完成 | 权益: ¥{equity:,.0f}")
+        logger.info(f"每日初始化完成 | 权益: ¥{equity:,.0f} | 市场: {self._regime_state.regime.value}({self._regime_state.score:+.2f})")
 
     # ======================== 数据回调 ========================
 
@@ -343,7 +361,7 @@ class TradingEngine:
     # ======================== 核心交易逻辑 ========================
 
     def _generate_and_execute_signals(self, realtime_data: Dict[str, dict]):
-        """策略信号生成 → 聚合 → 过滤 → 下单"""
+        """自适应策略信号生成 → 多维评分 → 智能仓位 → 下单"""
 
         today = pd.Timestamp(datetime.now().date())
         available_data = self._build_available_data(realtime_data)
@@ -377,155 +395,146 @@ class TradingEngine:
         if signal_records:
             self.trade_logger.log_signals_batch(signal_records)
 
-        # 分层信号聚合（复用回测引擎的分层决策逻辑）
-        stock_trend: Dict[str, list] = {}
-        stock_revert: Dict[str, list] = {}
+        # 汇总每只股票的买/卖投票
+        code_buy_signals: Dict[str, List[Signal]] = {}
+        code_sell_signals: Dict[str, List[Signal]] = {}
 
         for s in self.strategies:
             s_weight = self.current_weights.get(s.name, 0)
             if s_weight < 0.01:
                 continue
             for sig in all_signals.get(s.name, []):
-                entry = (sig.direction, s_weight, sig.weight,
-                         s.name, sig.confidence, sig.strategy_type)
-                target = stock_trend if sig.strategy_type == "trend" else stock_revert
-                if sig.code not in target:
-                    target[sig.code] = []
-                target[sig.code].append(entry)
+                if sig.direction == 1:
+                    code_buy_signals.setdefault(sig.code, []).append(sig)
+                elif sig.direction == -1:
+                    code_sell_signals.setdefault(sig.code, []).append(sig)
 
-        all_codes = set(stock_trend.keys()) | set(stock_revert.keys())
         positions = self.broker.get_positions()
+        balance = self.broker.get_balance()
+        total_equity = balance.get("total", 0)
+        available_cash = balance.get("available", 0)
+        current_pos_ratio = 1.0 - (available_cash / total_equity) if total_equity > 0 else 0
 
-        for code in all_codes:
-            trend_sigs = stock_trend.get(code, [])
-            revert_sigs = stock_revert.get(code, [])
-
-            trend_buy = sum(sw * conf for d, sw, sigw, s, conf, st in trend_sigs if d == 1)
-            trend_sell = sum(sw * conf for d, sw, sigw, s, conf, st in trend_sigs if d == -1)
-            revert_buy = sum(sw * conf for d, sw, sigw, s, conf, st in revert_sigs if d == 1)
-            revert_sell = sum(sw * conf for d, sw, sigw, s, conf, st in revert_sigs if d == -1)
-
-            all_sigs = trend_sigs + revert_sigs
-            num_buy = sum(1 for d, *_ in all_sigs if d == 1)
-
-            final_direction = 0
-            position_scale = 1.0
-
-            if trend_sell > 0 and trend_buy == 0:
-                final_direction = -1
-            elif trend_buy > 0 and trend_buy > trend_sell and revert_sell == 0:
-                final_direction = 1
-                position_scale = 1.0
-            elif revert_buy > 0 and revert_buy > revert_sell and trend_sell <= trend_buy:
-                final_direction = 1
-                position_scale = 0.6
-            elif (trend_sell + revert_sell) > (trend_buy + revert_buy) and (trend_sell + revert_sell) > 0:
-                final_direction = -1
-            elif (trend_buy + revert_buy) > (trend_sell + revert_sell) and (trend_buy + revert_buy) > 0:
-                final_direction = 1
-                position_scale = 0.8
-
-            if final_direction == 0:
+        # ===== 处理卖出信号 =====
+        for code in list(code_sell_signals.keys()):
+            if code not in positions:
                 continue
+            sell_sigs = code_sell_signals[code]
+            buy_sigs = code_buy_signals.get(code, [])
+
+            sell_strength = sum(sig.confidence * sig.weight for sig in sell_sigs)
+            buy_strength = sum(sig.confidence * sig.weight for sig in buy_sigs)
+
+            if sell_strength <= buy_strength:
+                continue
+
+            pos = positions[code]
+            rt = realtime_data.get(code, {})
+            price = rt.get("price", 0)
+            if price <= 0:
+                continue
+
+            stock_name = rt.get("name", "")
+            sell_reason = sell_sigs[0].reason if sell_sigs else "策略卖出"
+            result = self.broker.sell(
+                code, price, pos.shares, strategy=sell_reason,
+                volume=rt.get("volume", 100000),
+                amount=rt.get("amount", 1e8),
+                turnover=rt.get("turnover", 2.0),
+                amplitude=rt.get("amplitude", 3.0),
+            )
+            result.name = stock_name
+            if result.status == OrderStatus.FILLED:
+                self.trade_logger.log_order_result(result)
+                self.alert_mgr.alert_trade(result.to_dict())
+                self._daily_trades_count += 1
+                self._position_highest.pop(code, None)
+                self._position_atr.pop(code, None)
+                self._position_buy_date.pop(code, None)
+                self.exit_mgr.remove_position(code)
+                self.position_mgr.remove_plan(code)
+                logger.info(f"卖出成功: {code}({stock_name}) @ {result.executed_price:.2f} x {result.executed_shares} [{sell_reason}]")
+
+        # ===== 处理买入信号（新建仓） =====
+        buy_candidates = []
+        for code, buy_sigs in code_buy_signals.items():
+            if code in positions:
+                continue
+            if code in code_sell_signals:
+                continue
+
+            avg_confidence = np.mean([s.confidence for s in buy_sigs])
+            avg_weight = np.mean([s.weight for s in buy_sigs])
+            composite = avg_confidence * avg_weight * len(buy_sigs)
+            best_reason = max(buy_sigs, key=lambda s: s.confidence).reason
+
+            buy_candidates.append((code, composite, avg_confidence, avg_weight, best_reason, buy_sigs))
+
+        buy_candidates.sort(key=lambda x: -x[1])
+
+        for code, composite, avg_conf, avg_w, reason, sigs in buy_candidates:
+            if not self.health_checker.check_duplicate_signal(code):
+                continue
+            if not self.position_mgr.check_total_position_limit(current_pos_ratio):
+                break
 
             rt = realtime_data.get(code, {})
             price = rt.get("price", 0)
             if price <= 0:
                 continue
 
-            if final_direction == 1 and code not in positions:
-                if not self.health_checker.check_duplicate_signal(code):
-                    continue
+            # 智能仓位计算
+            score = avg_conf * 100
+            buy_amount, plan = self.position_mgr.calc_initial_buy(
+                code, score, total_equity, len(positions),
+            )
+            if buy_amount <= 0:
+                continue
 
-                # 信号过滤
+            buy_amount = min(buy_amount, available_cash * 0.90)
+            if buy_amount < 3000:
+                continue
+
+            shares = int(buy_amount / price / 100) * 100
+            if shares <= 0:
+                continue
+
+            stock_name = rt.get("name", "")
+            result = self.broker.buy(
+                code, price, shares, strategy=reason,
+                volume=rt.get("volume", 100000),
+                amount=rt.get("amount", 1e8),
+                turnover=rt.get("turnover", 2.0),
+                amplitude=rt.get("amplitude", 3.0),
+            )
+            result.name = stock_name
+
+            if result.status == OrderStatus.FILLED:
+                if code in self.broker.positions:
+                    self.broker.positions[code].name = stock_name
+                self.trade_logger.log_order_result(result)
+                self.alert_mgr.alert_trade(result.to_dict())
+                self._daily_trades_count += 1
+                self._position_highest[code] = price
+                self._position_buy_date[code] = date.today().isoformat()
+                self.exit_mgr.track_position(code, price)
+
                 df_avail = available_data.get(code)
                 if df_avail is not None:
-                    filter_score = self.signal_filter.score_buy_signal(
-                        code, df_avail, today, num_buy_strategies=num_buy)
-                    if filter_score < self.min_filter_score:
-                        continue
-                    position_scale *= min(filter_score, 1.5)
+                    self._position_atr[code] = self._calc_atr(df_avail)
 
-                # 仓位计算
-                buy_entries = [(sigw * conf, s) for d, sw, sigw, s, conf, st in all_sigs if d == 1]
-                if not buy_entries:
-                    continue
-                buy_entries.sort(key=lambda x: -x[0])
-                best_strategy = buy_entries[0][1]
+                available_cash -= buy_amount
+                current_pos_ratio = 1.0 - (available_cash / total_equity) if total_equity > 0 else 1.0
+                logger.info(f"买入成功: {code}({stock_name}) @ {result.executed_price:.2f} x {result.executed_shares} [{reason}]")
+            else:
+                self.position_mgr.remove_plan(code)
+                logger.info(f"买入被拒: {code} - {result.reject_reason}")
 
-                balance = self.broker.get_balance()
-                available_cash = balance.get("available", 0)
-
-                kelly_weight = self.risk_mgr.get_trade_size(position_scale * 0.25)
-                buy_amount = min(
-                    balance.get("total", 0) * kelly_weight,
-                    available_cash * 0.95,
-                )
-                if buy_amount < 5000:
-                    continue
-
-                shares = int(buy_amount / price / 100) * 100
-                if shares <= 0:
-                    continue
-
-                stock_name = rt.get("name", "")
-                result = self.broker.buy(
-                    code, price, shares, strategy=best_strategy,
-                    volume=rt.get("volume", 100000),
-                    amount=rt.get("amount", 1e8),
-                    turnover=rt.get("turnover", 2.0),
-                    amplitude=rt.get("amplitude", 3.0),
-                )
-                result.name = stock_name
-
-                if result.status == OrderStatus.FILLED:
-                    if code in self.broker.positions:
-                        self.broker.positions[code].name = stock_name
-                    self.trade_logger.log_order_result(result)
-                    self.alert_mgr.alert_trade(result.to_dict())
-                    self._daily_trades_count += 1
-                    self._position_highest[code] = price
-                    self._position_buy_date[code] = date.today().isoformat()
-                    if df_avail is not None:
-                        self._position_atr[code] = self._calc_atr(df_avail)
-                    logger.info(f"买入成功: {code}({stock_name}) @ {result.executed_price:.2f} x {result.executed_shares}")
-                else:
-                    logger.info(f"买入被拒: {code} - {result.reject_reason}")
-
-            elif final_direction == -1 and code in positions:
-                pos = positions[code]
-                stock_name = rt.get("name", "")
-                result = self.broker.sell(
-                    code, price, pos.shares, strategy=pos.strategy,
-                    volume=rt.get("volume", 100000),
-                    amount=rt.get("amount", 1e8),
-                    turnover=rt.get("turnover", 2.0),
-                    amplitude=rt.get("amplitude", 3.0),
-                )
-                result.name = stock_name
-
-                if result.status == OrderStatus.FILLED:
-                    self.trade_logger.log_order_result(result)
-                    self.alert_mgr.alert_trade(result.to_dict())
-                    self._daily_trades_count += 1
-                    self._position_highest.pop(code, None)
-                    self._position_atr.pop(code, None)
-                    self._position_buy_date.pop(code, None)
-                    logger.info(f"卖出成功: {code}({stock_name}) @ {result.executed_price:.2f} x {result.executed_shares}")
-                else:
-                    logger.info(f"卖出被拒: {code} - {result.reject_reason}")
-
-    # ======================== 止损检查 ========================
+    # ======================== 智能出场检查 ========================
 
     def _check_stop_loss(self, realtime_data: Dict[str, dict]):
-        """自适应止损系统"""
+        """环境自适应出场系统（整合 DynamicExitManager）"""
         positions = self.broker.get_positions()
-        atr_mult = self.stop_cfg.get("atr_multiplier", 2.0)
-        trailing_start_atr = self.stop_cfg.get("trailing_start_atr", 1.5)
-        trailing_step = self.stop_cfg.get("trailing_step_ratio", 0.5)
-        breakeven_thresh = self.stop_cfg.get("breakeven_threshold", 0.06)
-        time_stop_days = self.stop_cfg.get("time_stop_days", 20)
-        max_stop_pct = self.stop_cfg.get("max_stop_pct", 0.08)
 
         for code, pos in positions.items():
             rt = realtime_data.get(code, {})
@@ -541,64 +550,60 @@ class TradingEngine:
 
             cost = pos.avg_cost
             pnl_pct = (price - cost) / cost if cost > 0 else 0
-            atr = self._position_atr.get(code, 0)
 
-            if atr > 0:
-                stop_pct = min(atr_mult * atr / cost, max_stop_pct)
-            else:
-                stop_pct = max_stop_pct
+            # 计算量比和日涨跌幅
+            daily_return = rt.get("change_pct", 0) / 100 if rt.get("change_pct") else 0
+            volume_ratio = 1.0
+            if "volume" in rt and self._history_cache.get(code) is not None:
+                hist_df = self._history_cache[code]
+                if "volume" in hist_df.columns and len(hist_df) >= 21:
+                    avg_vol = hist_df["volume"].iloc[-20:].mean()
+                    if avg_vol > 0:
+                        volume_ratio = rt["volume"] / avg_vol
 
-            should_stop = False
-            stop_reason = ""
+            # 确保出场管理器有跟踪此持仓
+            if code not in self.exit_mgr._trackers:
+                self.exit_mgr.track_position(code, cost)
 
-            # 保本止损
-            if pnl_pct >= breakeven_thresh and price <= cost * 1.005:
-                should_stop = True
-                stop_reason = f"保本止损(最高盈利{pnl_pct*100:.1f}%回落至成本)"
+            exit_result = self.exit_mgr.update_and_check(
+                code, price, daily_return, volume_ratio,
+            )
 
-            # 移动止盈
-            elif atr > 0 and (price - cost) >= trailing_start_atr * atr:
-                trailing_stop = highest - trailing_step * atr
-                if price <= trailing_stop:
-                    should_stop = True
-                    stop_reason = f"移动止盈(高点{highest:.2f}回撤至{price:.2f})"
+            action = exit_result["action"]
+            if action == "hold":
+                continue
 
-            # ATR止损
-            elif pnl_pct <= -stop_pct:
-                should_stop = True
-                stop_reason = f"ATR止损({stop_pct*100:.1f}%)"
+            sell_ratio = exit_result.get("sell_ratio", 1.0)
+            stop_reason = exit_result.get("reason", action)
+            sell_shares = int(pos.shares * sell_ratio / 100) * 100
+            if sell_shares <= 0:
+                sell_shares = pos.shares
 
-            # 时间止损
-            buy_date_str = self._position_buy_date.get(code, pos.buy_date)
-            if buy_date_str:
-                try:
-                    buy_dt = datetime.fromisoformat(buy_date_str)
-                    days_held = (datetime.now() - buy_dt).days
-                    if days_held >= time_stop_days and pnl_pct <= 0:
-                        should_stop = True
-                        stop_reason = f"时间止损({days_held}天未盈利)"
-                except (ValueError, TypeError):
-                    pass
+            result = self.broker.sell(
+                code, price, sell_shares, strategy=stop_reason,
+                volume=rt.get("volume", 100000),
+                amount=rt.get("amount", 1e8),
+            )
+            result.name = rt.get("name", "")
+            if result.status == OrderStatus.FILLED:
+                self.trade_logger.log_order_result(result)
+                self.alert_mgr.alert_trade(result.to_dict())
 
-            if should_stop:
-                result = self.broker.sell(
-                    code, price, pos.shares, strategy=stop_reason,
-                    volume=rt.get("volume", 100000),
-                    amount=rt.get("amount", 1e8),
-                )
-                result.name = rt.get("name", "")
-                if result.status == OrderStatus.FILLED:
-                    self.trade_logger.log_order_result(result)
-                    self.alert_mgr.alert_trade(result.to_dict())
+                if sell_ratio >= 1.0 or pos.shares - sell_shares <= 0:
                     self._position_highest.pop(code, None)
                     self._position_atr.pop(code, None)
                     self._position_buy_date.pop(code, None)
-                    logger.warning(f"止损卖出: {code} - {stop_reason}")
+                    self.exit_mgr.remove_position(code)
+                    self.position_mgr.remove_plan(code)
 
-                    self.trade_logger.log_risk_event("stop_loss", {
-                        "code": code, "reason": stop_reason,
-                        "price": price, "pnl_pct": round(pnl_pct, 4),
-                    })
+                logger.warning(f"出场卖出: {code} - {stop_reason} (卖{sell_shares}股)")
+
+                self.trade_logger.log_risk_event("smart_exit", {
+                    "code": code, "action": action,
+                    "reason": stop_reason,
+                    "price": price, "pnl_pct": round(pnl_pct, 4),
+                    "sell_ratio": sell_ratio,
+                })
 
     def _handle_meltdown(self, data: Dict[str, dict]):
         """熔断处理：清仓所有持仓"""
@@ -789,25 +794,43 @@ class TradingEngine:
 
         return result
 
-    def _update_market_regime(self):
-        """更新大盘择时状态"""
-        if not self.market_timing:
-            return
+    def _update_market_environment(self):
+        """更新市场环境研判（新框架核心：每日初始化时调用）"""
         try:
             index_data = get_index_daily("000300")
-            if index_data is not None and not index_data.empty:
-                today = pd.Timestamp(datetime.now().date())
-                regime = self.market_timing.judge_regime(index_data, today)
-                self.risk_mgr.state.market_regime = regime
-                if regime == MarketRegime.BEAR:
-                    self.risk_mgr.state.position_limit = min(
-                        self.risk_mgr.state.position_limit, 0.2)
-                elif regime == MarketRegime.BULL:
-                    if self.risk_mgr.state.level == RiskLevel.NORMAL:
-                        self.risk_mgr.state.position_limit = max(
-                            self.risk_mgr.state.position_limit, 0.7)
+            if index_data is None or index_data.empty:
+                return
+
+            self._regime_state = self.regime_detector.update(index_data)
+
+            # 同步给自适应策略
+            if self._adaptive_strategy:
+                self._adaptive_strategy.set_index_data(index_data)
+
+            # 同步给仓位管理器和出场管理器
+            self.position_mgr.update_mode(self._regime_state)
+            mode = "bull" if self._regime_state.is_bull else ("bear" if self._regime_state.is_bear else "range")
+            self.exit_mgr.update_mode(mode)
+
+            # 同步给风控：市场环境影响仓位上限
+            self.risk_mgr.state.market_regime = self._regime_state.regime.value
+            max_pos = self._regime_state.max_position_ratio
+            if self.risk_mgr.state.level == RiskLevel.NORMAL:
+                self.risk_mgr.state.position_limit = min(
+                    self.risk_mgr.state.position_limit, max_pos)
+
+            logger.info(
+                f"市场环境更新: {self._regime_state.regime.value} "
+                f"(评分{self._regime_state.score:+.2f}) "
+                f"仓位上限{max_pos*100:.0f}% "
+                f"买入阈值{self._regime_state.buy_threshold:.0f}分"
+            )
         except Exception as e:
-            logger.error(f"大盘择时更新失败: {e}")
+            logger.error(f"市场环境更新失败: {e}")
+
+    def _update_market_regime(self):
+        """更新大盘择时状态（旧接口兼容）"""
+        self._update_market_environment()
 
     @staticmethod
     def _calc_atr(df: pd.DataFrame, period: int = 14) -> float:
@@ -872,6 +895,7 @@ class TradingEngine:
             "stock_codes": self.stock_codes,
             "strategy_names": [s.name for s in self.strategies],
             "strategy_keys": self._strategy_keys,
+            "market_regime": self._regime_state.to_dict(),
         }
 
     def get_today_trades(self) -> List[dict]:
