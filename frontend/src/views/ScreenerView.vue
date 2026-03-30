@@ -255,7 +255,14 @@ async function doRunScreener() {
     const res = await runScreenerApi(topN.value)
     if (res.success) {
       message.success({ content: `选股完成！共筛出 ${res.count} 只`, key: 'screener' })
-      await loadResult()
+      const r = res.result || {}
+      stocks.value = r.stocks || []
+      lastDate.value = r.date || ''
+      lastTime.value = r.time || ''
+      stockCount.value = r.count || 0
+      dimensions.value = r.dimensions || {}
+      weights.value = r.weights || {}
+      selectedCodes.value = []
     } else {
       message.error({ content: `选股失败: ${res.error}`, key: 'screener' })
     }

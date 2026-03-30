@@ -46,13 +46,13 @@ class SmartPositionManager:
     # 各模式下的仓位参数
     MODE_PARAMS = {
         "bull": {
-            "max_single": 0.25,     # 单只最大仓位
-            "max_total": 0.90,      # 总仓位上限
-            "init_ratio": 0.5,      # 首次建仓占目标的比例
+            "max_single": 0.30,     # 单只最大仓位（牛市放大）
+            "max_total": 0.95,      # 总仓位上限（牛市几乎满仓）
+            "init_ratio": 0.6,      # 首次建仓占目标的比例（更果断）
             "add_ratio": 0.3,       # 第一次加仓占目标的比例
             "max_adds": 2,
             "stop_loss": -0.08,
-            "take_profit": 0.15,
+            "take_profit": 0.20,    # 牛市止盈放宽
         },
         "range": {
             "max_single": 0.15,
@@ -109,9 +109,9 @@ class SmartPositionManager:
         score_factor = min(1.0, max(0.3, (score - 40) / 60))
         target_ratio = p["max_single"] * score_factor
 
-        # 首次建仓 = 目标仓位 × 初始比例
         init_amount = total_equity * target_ratio * p["init_ratio"]
-        init_amount = min(init_amount, total_equity * p["max_single"] * 0.6)
+        cap_ratio = 0.75 if self._mode == "bull" else 0.6
+        init_amount = min(init_amount, total_equity * p["max_single"] * cap_ratio)
 
         if init_amount < 3000:
             return 0, None

@@ -14,7 +14,12 @@
             {{ sig.direction === 'buy' ? '买入' : '卖出' }}
           </a-tag>
           <span class="sig-code">{{ sig.code }}</span>
+          <span v-if="sig.name" class="sig-name">{{ sig.name }}</span>
           <span class="sig-strategy">{{ sig.strategy }}</span>
+          <a-tag v-if="sig.resonance_count >= 2" color="volcano" size="small" class="resonance-tag">
+            共振×{{ sig.resonance_count }}
+          </a-tag>
+          <span v-if="sig.time" class="sig-time">{{ sig.time }}</span>
         </div>
         <div class="sig-metrics">
           <span>置信度 <b>{{ (sig.confidence * 100).toFixed(0) }}%</b></span>
@@ -60,8 +65,12 @@ const filteredSignals = computed(() => {
 .signal-item.sell { border-color: #4caf50; }
 .sig-header { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
 .sig-code { font-weight: 700; font-size: 14px; }
+.sig-name { font-size: 13px; color: #ccc; }
 .sig-strategy { font-size: 11px; color: #666; margin-left: auto; }
+.sig-time { font-size: 11px; color: #888; }
 .sig-metrics { font-size: 11px; color: #888; display: flex; gap: 16px; }
 .sig-metrics b { color: #e0e0e0; }
 .sig-reason { font-size: 11px; color: #6c63ff; margin-top: 4px; }
+.resonance-tag { font-size: 10px; animation: pulse 1.5s infinite; }
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.6; } }
 </style>

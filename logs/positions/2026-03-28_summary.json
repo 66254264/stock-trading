@@ -1,0 +1,40 @@
+[
+  {
+    "timestamp": "2026-03-28T09:43:03.167574",
+    "type": "daily_summary",
+    "date": "2026-03-28",
+    "balance": {
+      "total": 999676.5,
+      "available": 859315.28,
+      "market_value": 140361.22,
+      "frozen": 0,
+      "initial_capital": 1000000,
+      "total_pnl": -323.5,
+      "total_pnl_pct": -0.03
+    },
+    "position_count": 3,
+    "daily_trades": 0,
+    "risk_level": "normal",
+    "drawdown": 0.0,
+    "mode": "paper"
+  },
+  {
+    "timestamp": "2026-03-28T09:43:03.329239",
+    "type": "daily_summary",
+    "date": "2026-03-28",
+    "balance": {
+      "total": 999676.5,
+      "available": 859315.28,
+      "market_value": 140361.22,
+      "frozen": 0,
+      "initial_capital": 1000000,
+      "total_pnl": -323.5,
+      "total_pnl_pct": -0.03
+    },
+    "position_count": 3,
+    "daily_trades": 0,
+    "risk_level": "normal",
+    "drawdown": 0.0,
+    "mode": "paper"
+  }
+]

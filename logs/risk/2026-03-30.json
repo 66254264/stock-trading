@@ -1,0 +1,72 @@
+[
+  {
+    "timestamp": "2026-03-30T09:31:59.404271",
+    "event_type": "smart_exit",
+    "code": "002378",
+    "action": "stop_loss",
+    "reason": "止损(-3.0% ≤ -3%)",
+    "price": 31.92,
+    "pnl_pct": -0.0303,
+    "sell_ratio": 1.0
+  },
+  {
+    "timestamp": "2026-03-30T09:35:00.441053",
+    "event_type": "smart_exit",
+    "code": "601868",
+    "action": "stop_loss",
+    "reason": "止损(-3.0% ≤ -3%)",
+    "price": 3.01,
+    "pnl_pct": -0.0303,
+    "sell_ratio": 1.0
+  },
+  {
+    "timestamp": "2026-03-30T09:35:00.532830",
+    "event_type": "smart_exit",
+    "code": "601868",
+    "action": "stop_loss",
+    "reason": "止损(-3.0% ≤ -3%)",
+    "price": 3.01,
+    "pnl_pct": -0.0303,
+    "sell_ratio": 1.0
+  },
+  {
+    "timestamp": "2026-03-30T09:36:00.653755",
+    "event_type": "smart_exit",
+    "code": "000858",
+    "action": "time_stop",
+    "reason": "熊市清退(持10天未盈利)",
+    "price": 102.24,
+    "pnl_pct": -0.0044,
+    "sell_ratio": 1.0
+  },
+  {
+    "timestamp": "2026-03-30T09:36:00.723537",
+    "event_type": "smart_exit",
+    "code": "000858",
+    "action": "time_stop",
+    "reason": "熊市清退(持10天未盈利)",
+    "price": 102.24,
+    "pnl_pct": -0.0044,
+    "sell_ratio": 1.0
+  },
+  {
+    "timestamp": "2026-03-30T09:36:25.936679",
+    "event_type": "smart_exit",
+    "code": "601868",
+    "action": "stop_loss",
+    "reason": "止损(-3.4% ≤ -3%)",
+    "price": 3.0,
+    "pnl_pct": -0.0335,
+    "sell_ratio": 1.0
+  },
+  {
+    "timestamp": "2026-03-30T09:40:57.409513",
+    "event_type": "smart_exit",
+    "code": "000858",
+    "action": "time_stop",
+    "reason": "熊市清退(持10天未盈利)",
+    "price": 102.24,
+    "pnl_pct": -0.0044,
+    "sell_ratio": 1.0
+  }
+]

@@ -49,16 +49,19 @@ class SignalFilter:
 
         score = 1.0
 
-        # 1. 趋势一致性：价格在 60 日均线之上则加成，之下则削弱
+        # 1. 趋势一致性：多周期均线确认
         if pos >= self.trend_ma:
             ma60 = df["close"].iloc[pos - self.trend_ma: pos + 1].mean()
+            ma20 = df["close"].iloc[max(0, pos - 20): pos + 1].mean()
             close = df.iloc[pos]["close"]
-            if close > ma60:
-                score *= 1.3
-            elif close < ma60 * 0.97:
-                score *= 0.4
-            else:
-                score *= 0.7
+            if close > ma60 and close > ma20:
+                score *= 1.4
+            elif close > ma60:
+                score *= 1.15
+            elif close < ma60 * 0.95:
+                score *= 0.3
+            elif close < ma60:
+                score *= 0.5
 
         # 2. 成交量确认：当日成交量 vs 20日均量
         if pos >= self.vol_ma and "volume" in df.columns:
@@ -66,12 +69,14 @@ class SignalFilter:
             curr_vol = df.iloc[pos].get("volume", 0)
             if avg_vol > 0 and curr_vol > 0:
                 vol_ratio = curr_vol / avg_vol
-                if vol_ratio >= 1.5:
-                    score *= 1.3
-                elif vol_ratio >= 0.8:
-                    score *= 1.0
+                if vol_ratio >= 2.0:
+                    score *= 1.4
+                elif vol_ratio >= 1.2:
+                    score *= 1.15
+                elif vol_ratio >= 0.7:
+                    score *= 0.9
                 else:
-                    score *= 0.6
+                    score *= 0.5
 
         # 3. 波动率过滤：近期波动率过高时削弱信号
         if pos >= self.vol_lookback:
@@ -79,13 +84,21 @@ class SignalFilter:
             if len(recent_ret) > 2:
                 ann_vol = float(recent_ret.std() * np.sqrt(250))
                 if ann_vol > self.vol_threshold:
-                    score *= max(0.3, 1.0 - (ann_vol - self.vol_threshold) * 2)
+                    score *= max(0.2, 1.0 - (ann_vol - self.vol_threshold) * 2.5)
 
-        # 4. 多策略共振加成
+        # 4. 多策略共振加成（要求更高共振才加成）
         if num_buy_strategies >= 3:
-            score *= 1.5
+            score *= 1.6
         elif num_buy_strategies >= 2:
-            score *= 1.2
+            score *= 1.15
+
+        # 5. 近期走势强弱判断：近5日涨幅
+        if pos >= 6:
+            ret5 = df["close"].iloc[pos] / df["close"].iloc[pos - 5] - 1
+            if ret5 > 0.08:
+                score *= 0.7
+            elif ret5 < -0.08:
+                score *= 0.6
 
         return np.clip(score, 0.0, 2.0)
 
@@ -111,18 +124,20 @@ class StrategyMetrics:
     @property
     def score(self) -> float:
         """综合评分（用于策略选择器）"""
-        # 无交易 → 给一个很小的基础分，让softmax不会给它0权重
         if self.trade_count == 0:
             return 0.5
 
         sharpe_part = max(0, self.sharpe_ratio) * 30
         return_part = max(0, self.annual_return) * 20
         drawdown_penalty = self.max_drawdown * 40
-        winrate_part = self.win_rate * 10
+        winrate_part = self.win_rate * 20
 
-        raw = sharpe_part + return_part - drawdown_penalty + winrate_part
+        low_winrate_penalty = max(0, 0.35 - self.win_rate) * 60 if self.win_rate < 0.35 else 0
 
-        # 最低1分（有交易的策略一定比无交易的高）
+        plr_bonus = min(self.profit_loss_ratio, 3.0) * 5 if self.profit_loss_ratio > 1.0 else 0
+
+        raw = sharpe_part + return_part - drawdown_penalty + winrate_part - low_winrate_penalty + plr_bonus
+
         return max(1.0, raw + 10)
 
 

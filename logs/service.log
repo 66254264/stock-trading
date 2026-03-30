@@ -1,0 +1,11 @@
+﻿[2026-03-30 16:45:52][WARN
+        exit 0
+    }
+
+    # 鏋勫缓鍚姩鍙傛暟
+     = @(D:\量化交易系统\main.py, --mode, paper, --port, 8550)
+
+     = Get-Date -Format yyyy-MM-dd_HH-mm-ss
+     = Join-Path D:\量化交易系统\logs stdout_.log
+
+    Write-Log 鍚姩鏈嶅姟] 鏈嶅姟宸插湪杩愯锛圥ID= stop 鎴栦娇鐢?restart銆? 

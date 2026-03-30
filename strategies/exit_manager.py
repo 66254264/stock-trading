@@ -6,10 +6,12 @@
 - 熊市中快速止损，小赚即走
 - 持仓越久止盈越紧（时间衰减）
 - 异常行情立即出场（放量长阴）
+- 分批止盈锁定利润（防重复触发）
 """
 
 import numpy as np
-from dataclasses import dataclass
+from datetime import date
+from dataclasses import dataclass, field
 from typing import Dict, Optional
 
 
@@ -26,7 +28,6 @@ class ExitConfig:
     panic_vol_mult: float           # 异常量能倍数
 
 
-# 不同模式的出场参数
 EXIT_CONFIGS = {
     "bull": ExitConfig(
         stop_loss_pct=-0.08,
@@ -67,9 +68,20 @@ class PositionTracker:
     code: str
     cost: float
     highest_price: float
-    holding_days: int = 0
+    entry_date: str = ""
     trailing_active: bool = False
     trailing_stop: float = 0.0
+    partial_exit_count: int = 0
+
+    @property
+    def holding_days(self) -> int:
+        if not self.entry_date:
+            return 0
+        try:
+            entry = date.fromisoformat(self.entry_date)
+            return (date.today() - entry).days
+        except (ValueError, TypeError):
+            return 0
 
 
 class DynamicExitManager:
@@ -81,7 +93,7 @@ class DynamicExitManager:
     2. 移动止盈（ATR或百分比）
     3. 时间衰减止盈（持仓越久止盈越紧）
     4. 异常退出（放量长阴）
-    5. 分批止盈建议
+    5. 分批止盈建议（防重复触发）
     """
 
     def __init__(self):
@@ -99,6 +111,7 @@ class DynamicExitManager:
         """开始跟踪一只持仓"""
         self._trackers[code] = PositionTracker(
             code=code, cost=cost, highest_price=cost,
+            entry_date=date.today().isoformat(),
         )
 
     def remove_position(self, code: str):
@@ -123,12 +136,10 @@ class DynamicExitManager:
         cfg = self.config
         cost = tracker.cost
         pnl_pct = (current_price - cost) / cost if cost > 0 else 0
+        holding_days = tracker.holding_days
 
-        # 更新最高价
         if current_price > tracker.highest_price:
             tracker.highest_price = current_price
-
-        tracker.holding_days += 1
 
         # 1. 异常退出：放量长阴
         if daily_return < cfg.panic_drop_pct and volume_ratio > cfg.panic_vol_mult:
@@ -152,7 +163,6 @@ class DynamicExitManager:
                 tracker.trailing_active = True
                 tracker.trailing_stop = tracker.highest_price * (1 - cfg.trailing_step)
 
-            # 更新移动止盈线
             new_stop = tracker.highest_price * (1 - cfg.trailing_step)
             tracker.trailing_stop = max(tracker.trailing_stop, new_stop)
 
@@ -165,28 +175,30 @@ class DynamicExitManager:
                 }
 
         # 4. 时间衰减止盈
-        if tracker.holding_days >= cfg.time_decay_days and pnl_pct > 0:
-            extra_days = tracker.holding_days - cfg.time_decay_days
+        if holding_days >= cfg.time_decay_days and pnl_pct > 0:
+            extra_days = holding_days - cfg.time_decay_days
             decayed_tp = cfg.take_profit_pct - extra_days * cfg.time_decay_rate
-            decayed_tp = max(decayed_tp, 0.01)  # 最低1%
+            decayed_tp = max(decayed_tp, 0.01)
 
             if pnl_pct >= decayed_tp:
                 return {
                     "action": "time_stop",
-                    "reason": f"时间衰减止盈(持{tracker.holding_days}天, 盈{pnl_pct*100:.1f}%)",
+                    "reason": f"时间衰减止盈(持{holding_days}天, 盈{pnl_pct*100:.1f}%)",
                     "sell_ratio": 1.0,
                 }
 
-        # 5. 固定止盈（达到目标）
-        if pnl_pct >= cfg.take_profit_pct:
+        # 5. 固定止盈（达到目标）— 先卖一半
+        if pnl_pct >= cfg.take_profit_pct and tracker.partial_exit_count < 2:
+            tracker.partial_exit_count = 2
             return {
                 "action": "take_profit",
                 "reason": f"目标止盈({pnl_pct*100:.1f}%)",
-                "sell_ratio": 0.5,      # 先卖一半，另一半用移动止盈
+                "sell_ratio": 0.5,
             }
 
-        # 6. 分批止盈（盈利达到目标70%）
-        if pnl_pct >= cfg.take_profit_pct * 0.7:
+        # 6. 分批止盈（盈利达到目标70%）— 卖1/3，仅触发一次
+        if pnl_pct >= cfg.take_profit_pct * 0.7 and tracker.partial_exit_count < 1:
+            tracker.partial_exit_count = 1
             return {
                 "action": "partial_exit",
                 "reason": f"分批止盈({pnl_pct*100:.1f}%接近目标)",
@@ -194,10 +206,10 @@ class DynamicExitManager:
             }
 
         # 7. 熊市中长期不盈利则清退
-        if self._mode == "bear" and tracker.holding_days >= 10 and pnl_pct <= 0:
+        if self._mode == "bear" and holding_days >= 10 and pnl_pct <= 0:
             return {
                 "action": "time_stop",
-                "reason": f"熊市清退(持{tracker.holding_days}天未盈利)",
+                "reason": f"熊市清退(持{holding_days}天未盈利)",
                 "sell_ratio": 1.0,
             }
 
@@ -205,8 +217,3 @@ class DynamicExitManager:
 
     def get_all_trackers(self) -> Dict[str, PositionTracker]:
         return dict(self._trackers)
-
-    def increment_day(self):
-        """每日调用：所有持仓天数+1（由引擎在 _init_daily 中调用）"""
-        for tracker in self._trackers.values():
-            tracker.holding_days += 1

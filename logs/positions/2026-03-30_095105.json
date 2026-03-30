@@ -1,0 +1,30 @@
+[
+  {
+    "timestamp": "2026-03-30T09:51:05.187569",
+    "balance": {
+      "total": 996172.06,
+      "available": 996172.06,
+      "market_value": 0,
+      "frozen": 0,
+      "initial_capital": 1000000,
+      "total_pnl": -3827.94,
+      "total_pnl_pct": -0.38
+    },
+    "positions": {},
+    "position_count": 0
+  },
+  {
+    "timestamp": "2026-03-30T09:51:05.262606",
+    "balance": {
+      "total": 996172.06,
+      "available": 996172.06,
+      "market_value": 0,
+      "frozen": 0,
+      "initial_capital": 1000000,
+      "total_pnl": -3827.94,
+      "total_pnl_pct": -0.38
+    },
+    "positions": {},
+    "position_count": 0
+  }
+]

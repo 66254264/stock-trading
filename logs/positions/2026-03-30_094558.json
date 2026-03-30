@@ -1,0 +1,16 @@
+[
+  {
+    "timestamp": "2026-03-30T09:45:58.814401",
+    "balance": {
+      "total": 996011.43,
+      "available": 996011.43,
+      "market_value": 0,
+      "frozen": 0,
+      "initial_capital": 1000000,
+      "total_pnl": -3988.57,
+      "total_pnl_pct": -0.4
+    },
+    "positions": {},
+    "position_count": 0
+  }
+]

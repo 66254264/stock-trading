@@ -1,0 +1,6502 @@
+[
+  {
+    "timestamp": "2026-03-30T10:51:25.504925",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:51:27.652395",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:51:37.373465",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:51:55.782133",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:51:55.784979",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:51:57.809082",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:52:07.492094",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:52:25.962183",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:52:25.963472",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:52:28.050408",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:52:37.570922",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:52:56.213342",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:52:56.219382",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:52:58.360376",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:53:07.781648",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:53:26.565887",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:53:28.464271",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:53:31.292631",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:53:37.972060",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:53:56.809474",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:53:58.687280",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:54:01.677893",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:54:08.246003",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:54:27.883686",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:54:28.985397",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:54:31.924370",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:54:38.488482",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:54:58.306029",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:54:59.405727",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:55:02.294040",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:55:08.768698",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:55:28.525801",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:55:29.670676",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:55:32.678371",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:55:38.833278",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:55:58.870954",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:56:00.111292",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:56:03.020559",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:56:09.189476",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:56:29.263623",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:56:30.371149",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:56:33.363866",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:56:39.422568",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:56:59.951538",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:57:00.549627",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:57:03.656362",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:57:09.507536",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:57:30.220366",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:57:30.722592",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:57:33.837378",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:57:39.757164",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:58:00.601124",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:58:00.903587",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:58:03.977154",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:58:09.933480",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:58:30.822211",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:58:31.072684",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:58:34.270640",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:58:40.193130",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:59:01.157371",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:59:01.224003",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:59:04.575598",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:59:10.324384",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:59:31.380451",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:59:31.507752",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:59:34.804640",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T10:59:40.520239",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:00:01.459371",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:00:01.731314",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:00:04.959805",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:00:10.728132",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:00:31.644588",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:00:32.026828",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:00:35.268095",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:00:40.932439",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:01:01.747447",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:01:02.331916",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:01:05.581896",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:01:11.193160",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:01:31.967620",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:01:32.853181",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:01:35.805901",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:01:41.504603",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:02:02.081516",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:02:03.083611",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:02:06.088754",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:02:11.688551",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:02:32.180694",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:02:33.341109",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:02:36.332033",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:02:42.038901",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:03:02.315390",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:03:03.604377",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:03:06.713948",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:03:12.290630",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:03:32.724595",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:03:33.887756",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:03:37.067110",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:03:42.679562",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:04:03.028193",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:04:04.095828",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:04:07.325655",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:04:12.842625",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:04:33.110617",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:04:34.463343",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:04:37.953373",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:04:43.186767",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:05:03.420383",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:05:05.015964",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:05:08.297022",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:05:13.363761",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:05:33.538980",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:05:35.253063",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:05:38.602719",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:05:43.689348",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:06:03.744499",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:06:05.503912",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:06:08.894619",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:06:13.829052",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:06:33.889584",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:06:35.850989",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:06:39.079811",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:06:44.117394",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:07:04.014201",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:07:06.197679",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:07:09.375843",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:07:14.242544",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:07:34.275918",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:07:36.448202",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:07:39.608325",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:07:44.557343",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:08:04.502425",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:08:06.847289",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:08:09.993289",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:08:14.783886",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:08:34.884476",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:08:37.103107",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:08:40.367239",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:08:44.914229",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:09:05.050035",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:09:07.353869",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:09:10.708198",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:09:15.092035",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:09:35.199814",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:09:37.811640",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:09:40.995245",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:09:45.304551",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:10:05.374593",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:10:08.063800",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:10:11.308499",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:10:15.443743",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:10:35.535855",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:10:38.232861",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:10:41.517752",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:10:45.541252",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:11:05.745544",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:11:08.356435",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:11:12.224206",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:11:15.625208",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:11:36.143261",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:11:38.452935",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:11:42.361774",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:11:45.705452",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:12:07.495122",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:12:08.611579",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:12:12.665972",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:12:15.975219",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:12:37.588927",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:12:38.973410",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:12:43.056739",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:12:46.086594",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:13:07.782002",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:13:09.124590",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:13:13.248845",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:13:16.321907",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:13:37.872364",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:13:39.297308",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:13:43.459827",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:13:46.466592",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:14:08.000600",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:14:09.449834",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:14:13.653853",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:14:16.795020",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:14:38.114555",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:14:39.571315",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:14:43.876669",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:14:46.929053",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:15:08.328517",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:15:09.716023",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:15:14.047959",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:15:17.083572",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:15:38.429518",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:15:39.911241",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:15:44.179138",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:15:47.202995",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:16:08.535830",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:16:10.050447",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:16:14.332213",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:16:17.429289",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:16:38.661717",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:16:40.190508",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:16:44.622456",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:16:47.647139",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:17:08.921367",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:17:10.347581",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:17:14.791992",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:17:17.808903",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:17:33.451800",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:17:39.087978",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:17:40.546069",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:17:48.045171",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:18:03.849346",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:18:09.263032",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:18:10.847335",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:18:18.394011",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:18:34.198353",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:18:39.361486",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:18:41.015550",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:18:48.558537",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:19:04.481275",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:19:09.448522",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:19:11.235751",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:19:18.717045",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:19:34.790057",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:19:39.578435",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:19:41.465721",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:19:49.072543",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:20:05.139323",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:20:10.391248",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:20:11.810582",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:20:19.350210",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:20:35.443962",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:20:40.531677",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:20:42.092557",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:20:49.675477",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:21:05.711215",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:21:10.689686",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:21:12.952101",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:21:19.984885",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:21:36.050977",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:21:40.780613",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:21:43.347246",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:21:50.112201",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:22:06.227395",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:22:10.947075",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:22:13.763543",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:22:20.271747",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:22:36.661768",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:22:41.055768",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:22:44.639109",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:22:50.454212",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:23:07.074409",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:23:11.457121",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:23:14.781267",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:23:20.547558",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:23:37.322520",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:23:42.032984",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:23:45.082554",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:23:50.792526",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:24:07.589481",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:24:12.300412",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:24:15.409924",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:24:21.038313",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:24:37.977495",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:24:42.449597",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:24:45.794087",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:24:51.183477",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:25:08.562031",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:25:12.653921",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:25:16.068026",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:25:21.373954",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:25:38.760599",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:25:42.757010",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:25:46.243162",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:25:51.511846",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:26:08.900729",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:26:12.923294",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:26:16.951352",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:26:21.709902",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:26:39.239866",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:26:43.114906",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:26:47.115946",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:26:51.830627",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:27:09.422836",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:27:13.220162",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:27:17.366850",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:27:22.038800",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:27:39.592434",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:27:43.398190",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:27:47.563562",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:27:52.404248",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:28:09.852279",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:28:13.513882",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:28:17.791807",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:28:22.640358",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:28:40.247912",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:28:43.690759",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:28:48.035429",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:28:53.966137",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:29:10.537631",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:29:13.887210",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:29:18.361615",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:29:24.134760",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:29:40.934121",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:29:44.038982",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:29:48.681814",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T11:29:54.301373",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:00:04.840865",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:00:35.102899",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:01:05.364680",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:01:35.618142",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:02:05.855726",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:02:36.150001",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:03:06.380397",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:03:36.624004",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:04:06.847224",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:35:41.214589",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:35:41.214589",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:36:11.515370",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:36:11.515370",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:36:41.778100",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:36:41.778100",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:37:12.032424",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:37:12.032424",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:37:42.276831",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:37:42.276831",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:38:12.530845",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:38:12.530845",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:38:42.760222",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:38:42.760222",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:39:12.937417",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:39:12.937417",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:39:43.191378",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:39:43.191378",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:40:13.446731",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:40:13.446731",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:40:43.699529",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:40:43.699529",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:41:13.937272",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:41:13.937272",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:41:44.173395",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:41:44.173395",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:42:14.424809",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:42:14.424809",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:42:44.675620",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:42:44.675620",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:43:14.878485",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:43:14.878485",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:43:45.184750",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:43:45.184750",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:44:15.437368",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:44:15.437368",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:44:45.697797",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:44:45.697797",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:45:15.947601",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:45:15.947601",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:45:46.248652",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:45:46.248652",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:46:16.525541",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:46:16.525541",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:46:46.785662",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:46:46.785662",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:47:17.051257",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:47:17.051257",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:47:47.295795",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:47:47.295795",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:48:17.549786",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:48:17.549786",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:48:47.815298",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:48:47.815298",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:49:18.128886",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:49:18.128886",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:49:48.403243",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:49:48.403243",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:50:19.042456",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:50:19.042456",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:51:12.906051",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:51:12.906051",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:51:43.368555",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:51:43.368555",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:52:13.627037",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:52:13.627037",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:52:43.968287",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:52:43.968287",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:53:14.253120",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:53:14.253120",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:53:44.512299",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:53:44.512299",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:54:14.777833",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:54:14.777833",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:54:45.042047",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:54:45.042047",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:55:15.290249",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:55:15.290249",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:55:45.600124",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:55:45.600124",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:56:15.876110",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:56:15.876110",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:56:46.127115",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:56:46.127115",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:57:16.287474",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:57:16.287474",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:57:46.492315",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:57:46.492315",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:58:16.727711",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:58:16.727711",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:58:47.024773",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:58:47.024773",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:59:17.328808",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:59:17.328808",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:59:47.584990",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T13:59:47.584990",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:00:17.818749",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:00:17.818749",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:00:48.079578",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:00:48.079578",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:01:18.388763",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:01:18.388763",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:01:48.595226",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:01:48.595226",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:02:18.858457",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:02:18.858457",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:02:49.123872",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:02:49.123872",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:03:19.393510",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:03:19.393510",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:03:49.705112",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:03:49.705112",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:04:19.977340",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:04:19.977340",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:04:50.267423",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:04:50.267423",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:05:20.775530",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:05:20.775530",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:05:51.028784",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:05:51.028784",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:06:21.321836",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:06:21.321836",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:06:51.623759",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:06:51.623759",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:07:21.951443",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:07:21.951443",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:07:52.188391",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:07:52.188391",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:08:22.496862",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:08:22.496862",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:08:52.775819",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:08:52.775819",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:09:23.046057",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:09:23.046057",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:09:53.329159",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:09:53.329159",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:10:23.624281",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:10:23.624281",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:10:53.886437",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:10:53.886437",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:11:24.193420",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:11:24.193420",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:11:54.477684",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:11:54.477684",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:12:24.768296",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:12:24.768296",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:12:55.056575",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:12:55.056575",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:13:25.331717",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:13:25.331717",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:13:55.570140",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:13:55.570140",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:14:25.826573",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:14:25.826573",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:14:56.111503",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:14:56.111503",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:15:26.412614",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:15:26.412614",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:15:56.684742",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:15:56.684742",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:16:26.961769",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:16:26.961769",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:16:57.239322",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:16:57.239322",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:17:27.531720",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:17:27.531720",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:17:57.846176",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:17:57.846176",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:18:28.106526",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:18:28.106526",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:18:58.386695",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:18:58.386695",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:19:28.665445",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:19:28.665445",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:19:58.993209",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:19:58.993209",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:20:29.269377",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:20:29.269377",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:20:59.528202",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:20:59.528202",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:21:29.774782",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:21:29.774782",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:22:00.039471",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:22:00.039471",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:22:30.306814",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:22:30.306814",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:23:00.632243",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:23:00.632243",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:23:30.908834",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:23:30.908834",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:24:01.239146",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:24:01.239146",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:24:31.516932",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:24:31.516932",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:25:01.732779",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:25:01.732779",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:25:32.000440",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:25:32.000440",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:26:02.262648",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:26:02.262648",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:26:32.547034",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:26:32.547034",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:27:02.847197",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:27:02.847197",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:27:33.103352",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:27:33.103352",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:28:03.393349",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:28:03.393349",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:28:33.678473",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:28:33.678473",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:29:03.947161",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:29:03.947161",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:29:34.233449",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:29:34.233449",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:30:04.435489",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:30:04.435489",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:30:34.685960",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:30:34.685960",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:31:04.908134",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:31:04.908134",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:31:35.158393",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:31:35.158393",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:32:05.444810",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:32:05.444810",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:32:35.714520",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:32:35.714520",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:33:05.991719",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:33:05.991719",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:33:36.258687",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:33:36.258687",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:34:06.527171",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:34:06.527171",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:34:36.780195",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:34:36.780195",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:35:07.034365",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:35:07.034365",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:35:37.332117",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:35:37.332117",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:36:07.629861",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:36:07.629861",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:36:37.852956",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:36:37.852956",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:37:08.143052",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:37:08.143052",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:37:38.370333",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:37:38.370333",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:38:08.657738",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:38:08.657738",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:38:38.918475",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:38:38.918475",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:39:09.186846",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:39:09.186846",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:39:39.451725",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:39:39.451725",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:40:09.706700",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:40:09.706700",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:40:40.195408",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:40:40.195408",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:41:10.965192",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:41:10.965192",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:41:41.851873",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:41:41.851873",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:42:12.329221",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:42:12.329221",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:42:42.592580",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:42:42.592580",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:43:12.859500",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:43:12.859500",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:43:43.135176",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:43:43.135176",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:44:13.393162",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:44:13.393162",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:44:43.648116",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:44:43.648116",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:45:13.855425",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:45:13.855425",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:45:44.156678",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:45:44.156678",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:46:14.446808",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:46:14.446808",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:46:44.725335",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:46:44.725335",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:47:15.001271",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:47:15.001271",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:47:45.313606",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:47:45.313606",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:48:15.594216",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:48:15.594216",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:48:45.842268",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:48:45.842268",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:49:16.137408",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:49:16.137408",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:49:46.425412",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:49:46.425412",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:50:16.669186",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:50:16.669186",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:50:46.929430",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:50:46.929430",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:51:17.189881",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:51:17.189881",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:51:47.427989",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:51:47.427989",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:52:17.703404",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:52:17.703404",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:52:47.952690",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:52:47.952690",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:53:18.234879",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:53:18.234879",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:53:48.483796",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:53:48.483796",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:54:18.757596",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:54:18.757596",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:54:48.988790",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:54:48.988790",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:55:19.208895",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:55:19.208895",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:55:49.328690",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:55:49.328690",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:56:19.448684",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:56:19.448684",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:56:49.615947",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:56:49.615947",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:57:19.754420",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:57:19.754420",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:57:49.956994",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:57:49.956994",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:58:20.156569",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:58:20.156569",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:58:50.404255",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:58:50.404255",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:59:20.668840",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:59:20.668840",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:59:50.918970",
+    "strategy": "自适应智能策略",
+    "code": "600563",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  },
+  {
+    "timestamp": "2026-03-30T14:59:50.918970",
+    "strategy": "自适应智能策略",
+    "code": "000027",
+    "direction": -1,
+    "weight": 0.65,
+    "confidence": 0.65,
+    "strategy_type": "trend",
+    "reason": "卖出评分0.7"
+  }
+]

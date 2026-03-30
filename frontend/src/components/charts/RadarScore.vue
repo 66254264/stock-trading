@@ -1,5 +1,8 @@
 <template>
-  <div ref="chartRef" style="height: 300px;" />
+  <div v-if="!code" style="height:300px;display:flex;align-items:center;justify-content:center;color:#666;font-size:13px;">
+    请在上方选择股票查看雷达图
+  </div>
+  <div v-else ref="chartRef" style="height: 300px;" />
 </template>
 
 <script setup>

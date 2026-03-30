@@ -32,11 +32,23 @@ class AdaptiveStrategy(BaseStrategy):
         "bear": {"trend": 0.15, "momentum": 0.15, "volume": 0.25, "volatility": 0.25, "pattern": 0.20},
     }
 
+    SECTOR_MAP = {
+        "000001": "银行", "600036": "银行", "601398": "银行", "601288": "银行",
+        "600519": "白酒", "000858": "白酒", "000568": "白酒", "603369": "白酒",
+        "000333": "家电", "000651": "家电", "002032": "家电",
+        "600276": "医药", "000538": "医药", "300760": "医药",
+        "601318": "保险", "601601": "保险", "600030": "券商", "601688": "券商",
+        "000725": "电子", "002415": "电子", "603501": "电子",
+        "300750": "新能源", "002594": "新能源", "600438": "新能源",
+        "002475": "科技", "300059": "科技", "002230": "科技",
+    }
+
     def __init__(self, regime_detector: MarketRegimeDetector = None):
         super().__init__(name="自适应智能策略")
         self.regime_detector = regime_detector or MarketRegimeDetector()
         self._regime_state: RegimeState = RegimeState()
         self._index_data: pd.DataFrame = pd.DataFrame()
+        self._realtime_data: dict = {}
 
     @property
     def regime_state(self) -> RegimeState:
@@ -47,6 +59,10 @@ class AdaptiveStrategy(BaseStrategy):
         self._index_data = df
         if df is not None and not df.empty:
             self._regime_state = self.regime_detector.update(df)
+
+    def set_realtime_data(self, rt_data: dict):
+        """注入实时行情数据（由引擎在每次轮询时调用，用于板块联动计算）"""
+        self._realtime_data = rt_data or {}
 
     def generate_signals(self, data: Dict[str, pd.DataFrame],
                          date: pd.Timestamp) -> List[Signal]:
@@ -76,7 +92,7 @@ class AdaptiveStrategy(BaseStrategy):
             if idx < 60:
                 continue
 
-            score_detail = self._score_stock(df, idx, weights)
+            score_detail = self._score_stock(df, idx, weights, code)
             total_score = score_detail["total"]
 
             self._last_scores[code] = {
@@ -86,6 +102,7 @@ class AdaptiveStrategy(BaseStrategy):
                 "volume": round(score_detail.get("volume", 0), 1),
                 "volatility": round(score_detail.get("volatility", 0), 1),
                 "pattern": round(score_detail.get("pattern", 0), 1),
+                "sector_bonus": round(score_detail.get("sector_bonus", 0), 1),
                 "pass": total_score >= buy_threshold,
                 "threshold": buy_threshold,
             }
@@ -114,7 +131,7 @@ class AdaptiveStrategy(BaseStrategy):
     # ==================== 五维度评分系统 ====================
 
     def _score_stock(self, df: pd.DataFrame, idx: int,
-                     weights: dict) -> dict:
+                     weights: dict, code: str = "") -> dict:
         """对个股在当前日做五维度评分，返回各维度分和总分（0-100）"""
         close = df["close"].values[:idx + 1]
         high = df["high"].values[:idx + 1]
@@ -127,6 +144,9 @@ class AdaptiveStrategy(BaseStrategy):
         v = self._dim_volume(close, vol)
         vl = self._dim_volatility(close, high, low)
         p = self._dim_pattern(close, high, low, open_)
+
+        sector_bonus = self._sector_linkage_score(code)
+        p = np.clip(p + sector_bonus, 0, 100)
 
         total = (
             t * weights["trend"]
@@ -143,6 +163,7 @@ class AdaptiveStrategy(BaseStrategy):
             "volume": round(v, 1),
             "volatility": round(vl, 1),
             "pattern": round(p, 1),
+            "sector_bonus": round(sector_bonus, 1),
         }
 
     def _dim_trend(self, close: np.ndarray) -> float:
@@ -159,29 +180,29 @@ class AdaptiveStrategy(BaseStrategy):
 
         score = 50.0
 
-        # 均线排列得分
+        # 均线排列得分 — 扩大分值范围提升区分度
         if price > ma5 > ma10 > ma20 > ma60:
-            score += 25      # 完美多头排列
+            score += 30
         elif price > ma5 > ma10 > ma20:
-            score += 18
+            score += 22
         elif price > ma5 > ma10:
-            score += 12
+            score += 14
         elif price > ma5:
-            score += 5
+            score += 6
         elif price < ma5 < ma10 < ma20 < ma60:
-            score -= 25      # 完美空头排列
+            score -= 30
         elif price < ma5 < ma10 < ma20:
-            score -= 18
+            score -= 22
         elif price < ma5 < ma10:
-            score -= 12
+            score -= 14
         elif price < ma5:
-            score -= 5
+            score -= 6
 
         # 趋势斜率：MA20近5日变化
         if n >= 25:
             ma20_prev = np.mean(close[-25:-5])
             slope = (ma20 - ma20_prev) / ma20_prev if ma20_prev > 0 else 0
-            score += np.clip(slope * 500, -15, 15)
+            score += np.clip(slope * 600, -18, 18)
 
         # MACD 方向
         if n >= 35:
@@ -192,13 +213,13 @@ class AdaptiveStrategy(BaseStrategy):
             hist = dif[-1] - dea[-1]
             hist_prev = dif[-2] - dea[-2] if n >= 36 else 0
             if hist > 0 and hist > hist_prev:
-                score += 10
+                score += 12
             elif hist > 0:
-                score += 5
+                score += 6
             elif hist < 0 and hist < hist_prev:
-                score -= 10
+                score -= 12
             elif hist < 0:
-                score -= 5
+                score -= 6
 
         return np.clip(score, 0, 100)
 
@@ -210,12 +231,11 @@ class AdaptiveStrategy(BaseStrategy):
 
         score = 50.0
 
-        # 多周期收益率
         ret5 = close[-1] / close[-6] - 1 if n >= 6 else 0
         ret10 = close[-1] / close[-11] - 1 if n >= 11 else 0
         ret20 = close[-1] / close[-21] - 1 if n >= 21 else 0
 
-        # 短期动量
+        # 短期动量（ret5）
         if ret5 > 0.05:
             score += 12
         elif ret5 > 0.02:
@@ -229,22 +249,34 @@ class AdaptiveStrategy(BaseStrategy):
         elif ret5 < 0:
             score -= 3
 
+        # 中期动量（ret10）— 趋势持续性确认
+        if ret10 > 0.08:
+            score += 8
+        elif ret10 > 0.03:
+            score += 5
+        elif ret10 < -0.08:
+            score -= 8
+        elif ret10 < -0.03:
+            score -= 5
+
         # 动量加速度：短期年化 vs 中期年化
-        accel = ret5 * 50 - ret20 * 12.5  # 各自年化后比较
+        accel = ret5 * 50 - ret20 * 12.5
         score += np.clip(accel * 10, -15, 15)
 
-        # RSI(14) 位置
+        # RSI(14) — 消除重叠区间，更精细分档
         rsi = self._rsi(close, 14)
-        if 40 < rsi < 60:
-            score += 5      # 中性区域，有空间
-        elif 55 < rsi < 70:
-            score += 10     # 强势但未超买
+        if rsi >= 80:
+            score -= 3
         elif rsi >= 70:
-            score += 2      # 可能超买
-        elif 30 < rsi <= 40:
+            score += 3
+        elif rsi >= 55:
+            score += 10
+        elif rsi >= 40:
+            score += 5
+        elif rsi >= 30:
             score -= 5
-        elif rsi <= 30:
-            score += 5      # 超卖可能反弹
+        else:
+            score += 5
 
         return np.clip(score, 0, 100)
 
@@ -324,6 +356,7 @@ class AdaptiveStrategy(BaseStrategy):
         # 布林带 %B 位置
         ma20 = np.mean(close[-20:])
         std20 = np.std(close[-20:], ddof=1)
+        vol = None
         if std20 > 0:
             upper = ma20 + 2 * std20
             lower = ma20 - 2 * std20
@@ -331,13 +364,14 @@ class AdaptiveStrategy(BaseStrategy):
             pct_b = (close[-1] - lower) / bw if bw > 0 else 0.5
 
             if 0.3 < pct_b < 0.7:
-                score += 10     # 中间区域，风险可控
+                score += 10
             elif pct_b >= 0.9:
-                score -= 5      # 接近上轨
+                # 突破上轨：如果伴随放量则是强势突破，不扣分反加分
+                score += 5
             elif pct_b <= 0.1:
-                score += 5      # 接近下轨，可能反弹
+                score += 5
 
-        # 波动率收缩（Squeeze）：布林带宽度 vs 近60日平均
+        # 波动率收缩（Squeeze）：布林带宽度 vs 近60日平均，连续评分
         if n >= 60:
             bb_widths = []
             for i in range(max(0, n - 60), n):
@@ -354,18 +388,26 @@ class AdaptiveStrategy(BaseStrategy):
                 curr_bw = bb_widths[-1]
                 squeeze_ratio = curr_bw / avg_bw
                 if squeeze_ratio < 0.6:
-                    score += 15     # 波动极度收缩 → 蓄势突破
+                    score += 15
                 elif squeeze_ratio < 0.8:
                     score += 8
-                elif squeeze_ratio > 1.5:
-                    score -= 10     # 波动放大 → 风险高
+                elif squeeze_ratio < 1.0:
+                    score += np.clip((1.0 - squeeze_ratio) * 20, 0, 5)
+                elif squeeze_ratio < 1.5:
+                    score -= np.clip((squeeze_ratio - 1.0) * 10, 0, 8)
+                else:
+                    score -= 10
 
-        # ATR 绝对水平
+        # ATR% — 连续评分，消除 1.5%~5% 死区
         atr = self._calc_atr(close, high, low, 14)
         atr_pct = atr / close[-1] if close[-1] > 0 else 0
         if atr_pct > 0.05:
             score -= 10
-        elif atr_pct < 0.015:
+        elif atr_pct > 0.03:
+            score -= np.clip((atr_pct - 0.03) / 0.02 * 8, 0, 8)
+        elif atr_pct > 0.015:
+            score += np.clip((0.03 - atr_pct) / 0.015 * 5, 0, 5)
+        else:
             score += 5
 
         return np.clip(score, 0, 100)
@@ -424,14 +466,73 @@ class AdaptiveStrategy(BaseStrategy):
         dist_ma60 = (price - ma60) / ma60
 
         if 0 < dist_ma20 < 0.02:
-            score += 8      # 刚站上MA20
+            score += 8
         elif -0.02 < dist_ma20 < 0:
-            score += 5      # 回踩MA20（可能获得支撑）
+            score += 5
 
         if 0 < dist_ma60 < 0.03:
             score += 5
 
+        # 连续阳线加速突破（3连阳+放量 = 强势启动信号）
+        if n >= 3:
+            consecutive_bullish = 0
+            for k in range(1, min(6, n)):
+                if close[-k] > open_[-k]:
+                    consecutive_bullish += 1
+                else:
+                    break
+            if consecutive_bullish >= 4:
+                score += 12
+            elif consecutive_bullish >= 3:
+                score += 8
+
         return np.clip(score, 0, 100)
+
+    # ==================== 板块联动评分 ====================
+
+    def _sector_linkage_score(self, code: str) -> float:
+        """板块联动加减分（±10 范围），利用实时行情中同板块股票涨跌"""
+        if not code or not self._realtime_data:
+            return 0.0
+
+        my_sector = self.SECTOR_MAP.get(code)
+        if not my_sector:
+            return 0.0
+
+        my_rt = self._realtime_data.get(code, {})
+        my_change = my_rt.get("change_pct", 0) / 100 if my_rt.get("change_pct") else 0
+
+        sector_changes = []
+        has_limit_up = False
+        for c, sector in self.SECTOR_MAP.items():
+            if sector != my_sector or c == code:
+                continue
+            rt = self._realtime_data.get(c, {})
+            if not rt:
+                continue
+            chg = rt.get("change_pct", 0) / 100 if rt.get("change_pct") else 0
+            sector_changes.append(chg)
+            if chg >= 0.095:
+                has_limit_up = True
+
+        if not sector_changes:
+            return 0.0
+
+        avg_change = np.mean(sector_changes)
+
+        score = 0.0
+
+        if has_limit_up and my_change > 0.01:
+            score += 10.0
+        elif has_limit_up:
+            score += 5.0
+
+        if avg_change < -0.02 and my_change > 0:
+            score += 8.0
+        elif avg_change < -0.03 and my_change < -0.02:
+            score -= 8.0
+
+        return np.clip(score, -10, 10)
 
     # ==================== 卖出检测 ====================
 
@@ -447,24 +548,36 @@ class AdaptiveStrategy(BaseStrategy):
 
         sell_score = 0.0
 
-        # 均线空头排列且MACD死叉
         if len(close) >= 30:
             ma5 = np.mean(close[-5:])
             ma10 = np.mean(close[-10:])
             ma20 = np.mean(close[-20:])
-            if close[-1] < ma5 < ma10 < ma20:
-                sell_score += 0.4
 
-        # 放量长阴（单日跌 > 3% 且量放 1.5 倍）
+            if mode == "bull":
+                # 牛市中要求更严格的空头信号才卖出（让利润奔跑）
+                ma60 = np.mean(close[-60:]) if len(close) >= 60 else ma20
+                if close[-1] < ma5 < ma10 < ma20 < ma60:
+                    sell_score += 0.5
+                elif close[-1] < ma10 < ma20 and close[-1] < ma5:
+                    sell_score += 0.2
+            else:
+                if close[-1] < ma5 < ma10 < ma20:
+                    sell_score += 0.4
+
+        # 放量长阴 — 牛市阈值更宽容
         if len(close) >= 2 and vol is not None and len(vol) >= 21:
             daily_ret = close[-1] / close[-2] - 1
             avg_vol = np.mean(vol[-21:-1])
-            if daily_ret < -0.03 and avg_vol > 0 and vol[-1] > avg_vol * 1.5:
+            drop_threshold = -0.05 if mode == "bull" else -0.03
+            vol_threshold = 2.0 if mode == "bull" else 1.5
+            if daily_ret < drop_threshold and avg_vol > 0 and vol[-1] > avg_vol * vol_threshold:
                 sell_score += 0.5
 
-        # 熊市中条件更严格
+        # 熊市中卖出更积极
         if mode == "bear":
             sell_score *= 1.3
+        elif mode == "bull":
+            sell_score *= 0.7
 
         return sell_score
 

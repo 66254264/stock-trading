@@ -288,7 +288,7 @@ class MarketRegimeDetector:
         return np.clip(score, -1.0, 1.0)
 
     def _score_volume(self, volume: Optional[np.ndarray]) -> float:
-        """资金维度：成交量趋势 — 放量看趋势方向，缩量看位置"""
+        """资金维度：成交量趋势 — 连续评分，放量/缩量均有分值"""
         if volume is None or len(volume) < 30:
             return 0.0
 
@@ -297,26 +297,23 @@ class MarketRegimeDetector:
         score = 0.0
 
         avg5 = np.mean(vol[-5:])
+        avg10 = np.mean(vol[-10:]) if n >= 10 else avg5
         avg20 = np.mean(vol[-20:]) if n >= 20 else np.mean(vol)
         avg60 = np.mean(vol) if n >= 60 else avg20
 
         if avg20 > 0:
             ratio_5_20 = avg5 / avg20
-            if ratio_5_20 > 1.5:
-                score += 0.3    # 近期量能放大
-            elif ratio_5_20 > 1.1:
-                score += 0.1
-            elif ratio_5_20 < 0.6:
-                score -= 0.2    # 量能萎缩
+            score += np.clip((ratio_5_20 - 1.0) * 0.5, -0.3, 0.4)
 
         if avg60 > 0:
             ratio_20_60 = avg20 / avg60
-            if ratio_20_60 > 1.3:
-                score += 0.2
-            elif ratio_20_60 < 0.7:
-                score -= 0.2
+            score += np.clip((ratio_20_60 - 1.0) * 0.4, -0.3, 0.3)
 
-        return np.clip(score, -1.0, 1.0)
+        if avg20 > 0 and n >= 10:
+            ratio_10_20 = avg10 / avg20
+            score += np.clip((ratio_10_20 - 1.0) * 0.3, -0.2, 0.2)
+
+        return float(np.clip(score, -1.0, 1.0))
 
     def _score_position(self, close: np.ndarray,
                         high: np.ndarray, low: np.ndarray) -> float:

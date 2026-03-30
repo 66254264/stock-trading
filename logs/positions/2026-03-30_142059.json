@@ -1,0 +1,39 @@
+[
+  {
+    "timestamp": "2026-03-30T14:20:59.540473",
+    "balance": {
+      "total": 997724.88,
+      "available": 981224.88,
+      "market_value": 16500.0,
+      "frozen": 0,
+      "initial_capital": 1000000,
+      "total_pnl": -2275.12,
+      "total_pnl_pct": -0.23
+    },
+    "positions": {
+      "000001": {
+        "code": "000001",
+        "name": "平安银行",
+        "shares": 1500,
+        "available_shares": 0,
+        "frozen_shares": 1500,
+        "avg_cost": 9.851,
+        "current_price": 11.0,
+        "cost_amount": 14776.5,
+        "market_value": 16500.0,
+        "pnl": 1723.5,
+        "pnl_pct": 0.1166,
+        "today_change_pct": -0.18,
+        "today_high": 11.05,
+        "today_low": 10.94,
+        "today_open": 10.98,
+        "today_turnover": 0.28,
+        "today_amplitude": 1.0,
+        "buy_date": "2026-03-30",
+        "holding_days": 0,
+        "strategy": "test"
+      }
+    },
+    "position_count": 1
+  }
+]

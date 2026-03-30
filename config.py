@@ -24,9 +24,9 @@ BACKTEST = {
 # ============ 策略选择器配置 ============
 SELECTOR = {
     "evaluation_window": 60,          # 评估窗口（交易日）
-    "rebalance_interval": 20,         # 再平衡间隔（交易日）
+    "rebalance_interval": 15,         # 再平衡间隔（缩短以更快淘汰差策略）
     "min_weight": 0.0,                # 单策略最小权重
-    "max_weight": 0.6,                # 单策略最大权重
+    "max_weight": 0.45,               # 单策略最大权重（从0.6降到0.45，更均衡）
     "risk_free_rate": 0.02,           # 无风险利率（年化）
 }
 
@@ -41,26 +41,26 @@ RISK_CONTROL = {
 # ============ 自适应止损配置 ============
 STOP_LOSS = {
     "atr_period": 14,                 # ATR计算周期
-    "atr_multiplier": 2.0,            # 止损距离 = N x ATR
-    "trailing_start_atr": 1.5,        # 盈利超过 1.5xATR 后启动移动止盈
-    "trailing_step_ratio": 0.5,       # 移动止盈回撤容忍度（ATR的倍数）
-    "breakeven_threshold": 0.06,      # 盈利超过6%后止损线上移到成本价
-    "time_stop_days": 20,             # 持仓超过N天未盈利则平仓
-    "max_stop_pct": 0.08,             # ATR止损的最大百分比上限
+    "atr_multiplier": 2.5,            # 止损距离 = N x ATR（放宽容忍度，减少假止损）
+    "trailing_start_atr": 2.0,        # 盈利超过 2.0xATR 后启动移动止盈（延迟触发让利润跑更远）
+    "trailing_step_ratio": 0.8,       # 移动止盈回撤容忍度（放宽到0.8xATR，避免小波动被震出）
+    "breakeven_threshold": 0.08,      # 盈利超过8%后止损线上移到成本价（给更多空间）
+    "time_stop_days": 30,             # 持仓超过30天未盈利则平仓（给中线策略更多时间）
+    "max_stop_pct": 0.10,             # ATR止损的最大百分比上限（从8%放宽到10%）
 }
 
 # ============ 信号过滤器配置 ============
 SIGNAL_FILTER = {
     "trend_ma": 60,                   # 趋势判断均线周期
     "vol_ma": 20,                     # 成交量均线周期
-    "vol_threshold": 0.50,            # 年化波动率过高阈值
-    "min_score": 0.5,                 # 低于此分数的买入信号被过滤
+    "vol_threshold": 0.45,            # 年化波动率过高阈值（收紧，高波动时更谨慎）
+    "min_score": 0.7,                 # 提高过滤门槛，只保留高质量信号（原0.5过低）
 }
 
 # ============ Web服务配置 ============
 WEB = {
     "host": "127.0.0.1",
-    "port": 8501,
+    "port": 8550,
     "debug": True,
 }
 
@@ -93,7 +93,7 @@ EASYTRADER = {
 TRADE_STOCKS = DEFAULT_STOCKS         # 实时交易监控的股票池（可独立配置）
 
 # ============ 实时交易策略组合 ============
+# 多策略共振：自适应为主（60%权重），MACD+动量为辅（各20%）
 TRADE_STRATEGIES = [
-    "MA5_20", "MACD", "RSI", "KDJ", "布林带",
-    "动量突破20", "放量突破2x", "均值回归",
+    "自适应智能策略", "MACD", "动量突破20",
 ]

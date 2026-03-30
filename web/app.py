@@ -21,6 +21,7 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.middleware.cors import CORSMiddleware
 
 _ws_logger = _logging.getLogger("quant.ws")
+_api_logger = _logging.getLogger("quant.api")
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -562,7 +563,10 @@ async def screener_run(request: Request):
         except Exception:
             pass
         top_n = int(body.get("top_n", 20))
-        result = _trading_engine.run_screener_manual(top_n=top_n)
+        _api_logger.info(f"[screener_run] 收到请求 | top_n={top_n} | raw body={body}")
+        loop = asyncio.get_event_loop()
+        result = await loop.run_in_executor(None, lambda: _trading_engine.run_screener_manual(top_n=top_n))
+        _api_logger.info(f"[screener_run] 选股完成 | top_n={top_n} | 返回数量={result.get('count', '?')}")
         return JSONResponse(result)
     except Exception as e:
         return JSONResponse({"error": str(e)}, status_code=500)

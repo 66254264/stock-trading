@@ -102,11 +102,12 @@ def start_trading_engine(mode: str = "paper"):
 
     stock_codes = saved.get("stock_codes") or getattr(config, "TRADE_STOCKS", config.DEFAULT_STOCKS)
 
-    # 新框架默认使用自适应智能策略
-    strategy_keys = saved.get("strategy_keys") or ["自适应智能策略"]
+    # 多策略共振：自适应为主，MACD+动量为辅助共振信号源
+    DEFAULT_STRATEGY_COMBO = ["自适应智能策略", "MACD", "动量突破20"]
+    strategy_keys = saved.get("strategy_keys") or DEFAULT_STRATEGY_COMBO
     valid_keys = [k for k in strategy_keys if k in ALL_STRATEGY_FACTORY]
     if not valid_keys:
-        valid_keys = ["自适应智能策略"]
+        valid_keys = DEFAULT_STRATEGY_COMBO
     strategies = build_strategies(valid_keys)
 
     if saved:

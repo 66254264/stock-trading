@@ -102,8 +102,7 @@ class TradingEngine:
         # 策略选择器
         sel_cfg = getattr(config, "SELECTOR", {})
         self.selector = StrategySelector(**sel_cfg)
-        n = len(strategies) if strategies else 1
-        self.current_weights = {s.name: 1.0 / n for s in strategies}
+        self.current_weights = self._calc_strategy_weights(strategies)
 
         # 信号过滤器
         filter_cfg = getattr(config, "SIGNAL_FILTER", {})
@@ -164,6 +163,11 @@ class TradingEngine:
         self._decision_history: list = []
         self._max_decision_history = 50
 
+        # ===== 日内做T状态跟踪 =====
+        self._t_trade_today: Dict[str, str] = {}
+        self._t_pending_rebuy: Dict[str, dict] = {}
+        self._t_trade_date: str = ""
+
         # ===== 智能选股系统 =====
         screener_cfg = t_cfg.get("screener", {})
         self.screener = StockScreener(
@@ -175,6 +179,21 @@ class TradingEngine:
 
         # WebSocket 广播回调（由 web 层注入）
         self._ws_broadcast_fn = None
+
+    @staticmethod
+    def _calc_strategy_weights(strategies) -> dict:
+        """自适应策略占 60% 主导权重，辅助策略平分剩余 40%"""
+        n = len(strategies) if strategies else 1
+        has_adaptive = any(isinstance(s, AdaptiveStrategy) for s in strategies)
+        if has_adaptive and n > 1:
+            weights = {}
+            for s in strategies:
+                if isinstance(s, AdaptiveStrategy):
+                    weights[s.name] = 0.6
+                else:
+                    weights[s.name] = 0.4 / (n - 1)
+            return weights
+        return {s.name: 1.0 / n for s in strategies}
 
     # ======================== 生命周期管理 ========================
 
@@ -347,17 +366,21 @@ class TradingEngine:
                 self.alert_mgr.alert_daily_loss(loss_pct, self.health_checker.max_daily_loss)
                 return
 
-            # 6. 暂停状态则只监控不交易
+            # 6. 暂停状态则只监控不交易，但仍生成决策数据供前端查看
             if not can_trade:
                 if self._loop_count % 10 == 0:
                     logger.info(f"监控中(暂停): 权益=¥{equity:,.0f} 回撤={self.risk_mgr.state.current_drawdown*100:.2f}%")
+                    self._generate_readonly_decisions(data)
                 return
 
             # 7. 大盘择时
             self._update_market_regime()
 
-            # 8. 止损检查
+            # 8. 止损/止盈检查
             self._check_stop_loss(data)
+
+            # 8.5 日内做T检查
+            self._check_intraday_t(data)
 
             # 9. 策略信号生成与交易执行
             self._generate_and_execute_signals(data)
@@ -386,6 +409,26 @@ class TradingEngine:
         self.alert_mgr.alert_data_failure(str(error), consecutive)
         self.health_checker.check_data_health(consecutive)
 
+    def _generate_readonly_decisions(self, realtime_data: Dict[str, dict]):
+        """非交易状态下仅生成决策评分数据，不执行任何交易"""
+        try:
+            today = pd.Timestamp(datetime.now().date())
+            available_data = self._build_available_data(realtime_data)
+            if not available_data:
+                return
+
+            all_signals: Dict[str, List[Signal]] = {}
+            for s in self.strategies:
+                try:
+                    signals = s.generate_signals(available_data, today)
+                    all_signals[s.name] = signals
+                except Exception:
+                    all_signals[s.name] = []
+
+            self._cache_decision_data(all_signals, realtime_data)
+        except Exception as e:
+            logger.debug(f"只读决策生成失败: {e}")
+
     # ======================== 核心交易逻辑 ========================
 
     def _generate_and_execute_signals(self, realtime_data: Dict[str, dict]):
@@ -397,7 +440,9 @@ class TradingEngine:
         if not available_data:
             return
 
-        # 生成信号
+        if self._adaptive_strategy:
+            self._adaptive_strategy.set_realtime_data(realtime_data)
+
         all_signals: Dict[str, List[Signal]] = {}
         for s in self.strategies:
             try:
@@ -482,6 +527,52 @@ class TradingEngine:
                 self.exit_mgr.remove_position(code)
                 self.position_mgr.remove_plan(code)
                 logger.info(f"卖出成功: {code}({stock_name}) @ {result.executed_price:.2f} x {result.executed_shares} [{sell_reason}]")
+
+        # ===== 处理加仓信号（已持仓 + 有买入信号） =====
+        for code, buy_sigs in code_buy_signals.items():
+            if code not in positions:
+                continue
+            if code in code_sell_signals:
+                continue
+            pos = positions[code]
+            rt = realtime_data.get(code, {})
+            price = rt.get("price", 0)
+            if price <= 0:
+                continue
+
+            pnl_pct = (price - pos.avg_cost) / pos.avg_cost if pos.avg_cost > 0 else 0
+            avg_conf = np.mean([s.confidence for s in buy_sigs])
+            score = avg_conf * 100
+            add_amount = self.position_mgr.calc_add_position(
+                code, pnl_pct, score, total_equity,
+            )
+            if add_amount <= 0:
+                continue
+
+            add_amount = min(add_amount, available_cash * 0.90)
+            if add_amount < 2000:
+                continue
+            add_shares = int(add_amount / price / 100) * 100
+            if add_shares <= 0:
+                continue
+
+            stock_name = rt.get("name", "")
+            reason = f"金字塔加仓(浮盈{pnl_pct*100:.1f}%,评分{score:.0f})"
+            result = self.broker.buy(
+                code, price, add_shares, strategy=reason,
+                volume=rt.get("volume", 100000),
+                amount=rt.get("amount", 1e8),
+                turnover=rt.get("turnover", 2.0),
+                amplitude=rt.get("amplitude", 3.0),
+            )
+            result.name = stock_name
+            if result.status == OrderStatus.FILLED:
+                self.trade_logger.log_order_result(result)
+                self.alert_mgr.alert_trade(result.to_dict())
+                self._daily_trades_count += 1
+                available_cash -= add_amount
+                current_pos_ratio = 1.0 - (available_cash / total_equity) if total_equity > 0 else 1.0
+                logger.info(f"加仓成功: {code}({stock_name}) @ {result.executed_price:.2f} x {result.executed_shares} [{reason}]")
 
         # ===== 处理买入信号（新建仓） =====
         buy_candidates = []
@@ -572,16 +663,31 @@ class TradingEngine:
                 mode = getattr(self._adaptive_strategy, "_last_mode", "range")
                 threshold = getattr(self._adaptive_strategy, "_last_threshold", 70)
 
+            for code in list(stock_scores.keys()):
+                rt = realtime_data.get(code, {})
+                stock_scores[code]["name"] = rt.get("name", "")
+
+            buy_counts: Dict[str, int] = {}
+            for s_name, sigs in all_signals.items():
+                for sig in sigs:
+                    if sig.direction == 1:
+                        buy_counts[sig.code] = buy_counts.get(sig.code, 0) + 1
+
             signals_list = []
             for s_name, sigs in all_signals.items():
                 for sig in sigs:
+                    rt = realtime_data.get(sig.code, {})
+                    rc = buy_counts.get(sig.code, 0) if sig.direction == 1 else 0
                     signals_list.append({
                         "strategy": s_name,
                         "code": sig.code,
+                        "name": rt.get("name", ""),
                         "direction": "buy" if sig.direction == 1 else "sell",
                         "weight": round(sig.weight, 3),
                         "confidence": round(sig.confidence, 3),
                         "reason": sig.reason,
+                        "time": datetime.now().strftime("%H:%M:%S"),
+                        "resonance_count": rc,
                     })
 
             exit_states = {}
@@ -594,6 +700,7 @@ class TradingEngine:
                         "holding_days": tracker.holding_days,
                         "trailing_active": tracker.trailing_active,
                         "trailing_stop": round(tracker.trailing_stop, 2) if tracker.trailing_stop else None,
+                        "partial_exit_count": getattr(tracker, "partial_exit_count", 0),
                     }
 
             pos_plans = {}
@@ -606,6 +713,18 @@ class TradingEngine:
                     "take_profit_pct": round(plan.take_profit_pct, 3),
                 }
 
+            t_trade_states = {}
+            for code, status in self._t_trade_today.items():
+                pending = self._t_pending_rebuy.get(code)
+                t_trade_states[code] = {
+                    "status": status,
+                    "pending_rebuy": {
+                        "sell_price": round(pending["sell_price"], 2),
+                        "shares": pending["shares"],
+                        "high_price": round(pending.get("high_price", 0), 2),
+                    } if pending else None,
+                }
+
             decision = {
                 "timestamp": datetime.now().isoformat(),
                 "market_regime": self._regime_state.to_dict(),
@@ -616,6 +735,7 @@ class TradingEngine:
                 "signals": signals_list,
                 "exit_states": exit_states,
                 "position_plans": pos_plans,
+                "t_trade_states": t_trade_states,
             }
 
             self._last_decisions = decision
@@ -623,13 +743,30 @@ class TradingEngine:
             if len(self._decision_history) > self._max_decision_history:
                 self._decision_history = self._decision_history[-self._max_decision_history:]
         except Exception as e:
-            logger.debug(f"缓存决策数据失败: {e}")
+            logger.error(f"缓存决策数据失败: {e}", exc_info=True)
 
     def get_decisions(self) -> dict:
-        return self._last_decisions
+        if not self._last_decisions:
+            return {}
+        return json.loads(json.dumps(self._last_decisions, default=self._json_default))
+
+    @staticmethod
+    def _json_default(obj):
+        if isinstance(obj, (np.integer,)):
+            return int(obj)
+        if isinstance(obj, (np.floating,)):
+            return float(obj)
+        if isinstance(obj, (np.bool_,)):
+            return bool(obj)
+        if isinstance(obj, np.ndarray):
+            return obj.tolist()
+        return str(obj)
 
     def get_decision_history(self) -> list:
-        return self._decision_history[-20:]
+        history = self._decision_history[-20:]
+        if not history:
+            return []
+        return json.loads(json.dumps(history, default=self._json_default))
 
     # ======================== 智能出场检查 ========================
 
@@ -705,6 +842,127 @@ class TradingEngine:
                     "price": price, "pnl_pct": round(pnl_pct, 4),
                     "sell_ratio": sell_ratio,
                 })
+
+    def _check_intraday_t(self, realtime_data: Dict[str, dict]):
+        """日内做T检查：正T（先买后卖）和反T（先卖后买）"""
+        today_str = date.today().isoformat()
+        if self._t_trade_date != today_str:
+            self._t_trade_today.clear()
+            self._t_pending_rebuy.clear()
+            self._t_trade_date = today_str
+
+        positions = self.broker.get_positions()
+        balance = self.broker.get_balance()
+        available_cash = balance.get("available", 0)
+
+        mode = "bull" if self._regime_state.is_bull else ("bear" if self._regime_state.is_bear else "range")
+        t_params = {
+            "bull":  {"forward_drop": -0.025, "reverse_rise": 0.03, "rebuy_pullback": 0.015, "max_ratio": 0.3},
+            "range": {"forward_drop": -0.030, "reverse_rise": 0.035, "rebuy_pullback": 0.015, "max_ratio": 0.25},
+            "bear":  {"forward_drop": -0.020, "reverse_rise": 0.025, "rebuy_pullback": 0.010, "max_ratio": 0.2},
+        }
+        params = t_params[mode]
+
+        for code, pos in positions.items():
+            if code in self._t_trade_today:
+                if self._t_trade_today[code] == "reverse_sold":
+                    self._try_rebuy(code, realtime_data, params)
+                continue
+
+            rt = realtime_data.get(code, {})
+            price = rt.get("price", 0)
+            if price <= 0:
+                continue
+
+            change_pct = rt.get("change_pct", 0) / 100 if rt.get("change_pct") else 0
+            hist_df = self._history_cache.get(code)
+            ma5 = None
+            if hist_df is not None and len(hist_df) >= 5:
+                ma5 = hist_df["close"].iloc[-5:].mean()
+
+            # --- 正T: 持仓股低开/急跌 → 买入降成本 ---
+            if change_pct < params["forward_drop"] and ma5 and price < ma5:
+                t_shares = int(pos.shares * params["max_ratio"] / 100) * 100
+                t_amount = t_shares * price
+                if t_shares >= 100 and t_amount <= available_cash * 0.9 and t_amount >= 2000:
+                    reason = f"正T买入(跌{change_pct*100:.1f}%,低于MA5)"
+                    result = self.broker.buy(
+                        code, price, t_shares, strategy=reason,
+                        volume=rt.get("volume", 100000),
+                        amount=rt.get("amount", 1e8),
+                    )
+                    result.name = rt.get("name", "")
+                    if result.status == OrderStatus.FILLED:
+                        self._t_trade_today[code] = "forward_bought"
+                        available_cash -= t_amount
+                        self.trade_logger.log_order_result(result)
+                        logger.info(f"正T买入: {code} @ {result.executed_price:.2f} x {t_shares}")
+                continue
+
+            # --- 反T: 持仓股冲高 → 卖出部分可售股份 ---
+            if change_pct > params["reverse_rise"]:
+                available_shares = pos.available_shares
+                t_shares = int(available_shares * params["max_ratio"] / 100) * 100
+                if t_shares >= 100:
+                    reason = f"反T卖出(涨{change_pct*100:.1f}%)"
+                    result = self.broker.sell(
+                        code, price, t_shares, strategy=reason,
+                        volume=rt.get("volume", 100000),
+                        amount=rt.get("amount", 1e8),
+                    )
+                    result.name = rt.get("name", "")
+                    if result.status == OrderStatus.FILLED:
+                        self._t_trade_today[code] = "reverse_sold"
+                        self._t_pending_rebuy[code] = {
+                            "sell_price": result.executed_price,
+                            "shares": result.executed_shares,
+                            "high_price": price,
+                            "loop_count": 0,
+                        }
+                        self.trade_logger.log_order_result(result)
+                        logger.info(f"反T卖出: {code} @ {result.executed_price:.2f} x {result.executed_shares}")
+
+    def _try_rebuy(self, code: str, realtime_data: Dict[str, dict], params: dict):
+        """反T回买检查"""
+        pending = self._t_pending_rebuy.get(code)
+        if not pending:
+            return
+
+        pending["loop_count"] += 1
+        if pending["loop_count"] > 60:
+            self._t_pending_rebuy.pop(code, None)
+            self._t_trade_today[code] = "rebuy_timeout"
+            logger.info(f"反T回买超时放弃: {code}")
+            return
+
+        rt = realtime_data.get(code, {})
+        price = rt.get("price", 0)
+        if price <= 0:
+            return
+
+        if price > pending.get("high_price", price):
+            pending["high_price"] = price
+
+        pullback = (pending["high_price"] - price) / pending["high_price"] if pending["high_price"] > 0 else 0
+        if pullback >= params["rebuy_pullback"] and price < pending["sell_price"]:
+            shares = pending["shares"]
+            balance = self.broker.get_balance()
+            if shares * price > balance.get("available", 0) * 0.95:
+                return
+
+            reason = f"反T回买(从高点回落{pullback*100:.1f}%)"
+            result = self.broker.buy(
+                code, price, shares, strategy=reason,
+                volume=rt.get("volume", 100000),
+                amount=rt.get("amount", 1e8),
+            )
+            result.name = rt.get("name", "")
+            if result.status == OrderStatus.FILLED:
+                t_profit = (pending["sell_price"] - price) * shares
+                self._t_pending_rebuy.pop(code, None)
+                self._t_trade_today[code] = "rebuy_done"
+                self.trade_logger.log_order_result(result)
+                logger.info(f"反T回买: {code} @ {result.executed_price:.2f} x {shares}, T利润≈¥{t_profit:.0f}")
 
     def _handle_meltdown(self, data: Dict[str, dict]):
         """熔断处理：清仓所有持仓"""
@@ -1073,9 +1331,11 @@ class TradingEngine:
     def run_screener_manual(self, top_n: int = 20) -> Dict:
         """手动触发智能选股（支持指定数量）"""
         try:
+            logger.info(f"手动选股开始 | 请求 top_n={top_n} | 原 screener.top_n={self.screener.top_n}")
             self.screener.top_n = top_n
             result = self.screener.run()
             self._screener_last_date = date.today().isoformat()
+            logger.info(f"手动选股完成 | top_n={top_n} | 实际返回={len(result)}条")
             return {"success": True, "count": len(result), "result": self.screener.get_result()}
         except Exception as e:
             logger.error(f"手动选股失败: {e}")
@@ -1104,8 +1364,7 @@ class TradingEngine:
         self.strategies = strategies
         if keys:
             self._strategy_keys = list(keys)
-        n = len(strategies) if strategies else 1
-        self.current_weights = {s.name: 1.0 / n for s in strategies}
+        self.current_weights = self._calc_strategy_weights(strategies)
         self._save_user_config()
         logger.info(f"策略已更新: {[s.name for s in strategies]}")
 

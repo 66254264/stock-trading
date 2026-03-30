@@ -13,6 +13,9 @@
 import logging
 import time
 import json
+import subprocess
+import sys
+import tempfile
 import os
 from datetime import datetime, timedelta
 from typing import List, Dict, Optional, Tuple
@@ -50,6 +53,41 @@ class StockScreener:
         self._last_run_time: str = ""
         self._load_cache()
 
+    def _fetch_market_data(self, ak) -> "pd.DataFrame":
+        """获取全市场行情，先尝试直接调用，失败则用子进程隔离"""
+        import pandas as pd
+
+        try:
+            return ak.stock_zh_a_spot_em()
+        except Exception as e:
+            logger.warning(f"直接获取行情失败({e})，启用子进程模式")
+
+        with tempfile.NamedTemporaryFile(suffix=".parquet", delete=False) as f:
+            tmp_path = f.name
+
+        script = (
+            "import akshare as ak; "
+            f"ak.stock_zh_a_spot_em().to_parquet(r'{tmp_path}')"
+        )
+        try:
+            proc = subprocess.run(
+                [sys.executable, "-c", script],
+                capture_output=True, text=True, timeout=180,
+            )
+            if proc.returncode != 0:
+                raise RuntimeError(f"子进程选股失败: {proc.stderr[-500:]}")
+            df = pd.read_parquet(tmp_path)
+            logger.info(f"子进程获取行情成功: {len(df)} 只")
+            return df
+        except subprocess.TimeoutExpired:
+            raise RuntimeError("子进程获取行情超时(180s)")
+        finally:
+            import os
+            try:
+                os.unlink(tmp_path)
+            except OSError:
+                pass
+
     def run(self) -> List[Dict]:
         """执行全A股智能筛选，返回 top_n 只推荐股票"""
         import akshare as ak
@@ -58,12 +96,7 @@ class StockScreener:
         t0 = time.time()
 
         # ===== Step 1: 获取全市场实时行情 =====
-        # 全市场5800+只一次性快照只有东方财富接口支持，腾讯无全量扫描接口
-        try:
-            df = ak.stock_zh_a_spot_em()
-        except Exception as e:
-            logger.error(f"获取行情数据失败: {e}")
-            return self._last_result
+        df = self._fetch_market_data(ak)
 
         raw_count = len(df)
         logger.info(f"获取全A股行情(东方财富): {raw_count} 只")

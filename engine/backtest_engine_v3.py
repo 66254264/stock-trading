@@ -366,39 +366,50 @@ class MultiStrategyBacktestV3:
 
     def _adaptive_stop_check(self, pos: Position, row, date: pd.Timestamp) -> Tuple[bool, str]:
         """
-        自适应止损系统 — ATR动态止损 + 移动止盈 + 时间止损 + 保本止损
-        返回 (should_sell, reason)
+        自适应止损系统 v2 — ATR动态止损 + 阶梯式移动止盈 + 时间止损 + 保本止损
+        改进：ATR止损根据持仓时间动态收紧，移动止盈根据盈利幅度调整回撤容忍度
         """
         atr = pos.atr_at_entry
         price = pos.current_price
         cost = pos.avg_cost
         days_held = (date - pos.buy_date).days
 
-        atr_mult = self.stop_cfg.get("atr_multiplier", 2.0)
-        trailing_start_atr = self.stop_cfg.get("trailing_start_atr", 1.5)
-        trailing_step = self.stop_cfg.get("trailing_step_ratio", 0.5)
-        breakeven_thresh = self.stop_cfg.get("breakeven_threshold", 0.06)
-        time_stop_days = self.stop_cfg.get("time_stop_days", 20)
-        max_stop_pct = self.stop_cfg.get("max_stop_pct", 0.08)
+        atr_mult = self.stop_cfg.get("atr_multiplier", 2.5)
+        trailing_start_atr = self.stop_cfg.get("trailing_start_atr", 2.0)
+        trailing_step = self.stop_cfg.get("trailing_step_ratio", 0.8)
+        breakeven_thresh = self.stop_cfg.get("breakeven_threshold", 0.08)
+        time_stop_days = self.stop_cfg.get("time_stop_days", 30)
+        max_stop_pct = self.stop_cfg.get("max_stop_pct", 0.10)
 
-        # ATR 止损
+        # ATR 止损（持仓前3天给予额外缓冲，避免入场波动导致误止损）
         if atr > 0:
-            atr_stop_distance = atr_mult * atr
+            if days_held <= 3:
+                effective_mult = atr_mult * 1.3
+            else:
+                effective_mult = atr_mult
+            atr_stop_distance = effective_mult * atr
             atr_stop_pct = atr_stop_distance / cost
             stop_pct = min(atr_stop_pct, max_stop_pct)
         else:
             stop_pct = max_stop_pct
 
-        # 1. 保本止损：盈利超过阈值后止损线上移到成本价
+        # 1. 保本止损：盈利超过阈值后止损线上移到成本价+1%
         if pos.pnl_pct >= breakeven_thresh:
-            if price <= cost * 1.005:
+            if price <= cost * 1.01:
                 return True, f"保本止损(最高盈利{pos.pnl_pct*100:.1f}%回落至成本)"
 
-        # 2. 移动止盈
+        # 2. 阶梯式移动止盈（盈利越多，容忍回撤越少）
         if atr > 0 and (price - cost) >= trailing_start_atr * atr:
             pos.trailing_active = True
         if pos.trailing_active and atr > 0:
-            trailing_stop_price = pos.highest_price - trailing_step * atr
+            gain_from_high = (pos.highest_price - cost) / cost if cost > 0 else 0
+            if gain_from_high > 0.20:
+                effective_step = trailing_step * 0.6
+            elif gain_from_high > 0.10:
+                effective_step = trailing_step * 0.8
+            else:
+                effective_step = trailing_step
+            trailing_stop_price = pos.highest_price - effective_step * atr
             if price <= trailing_stop_price:
                 return True, f"移动止盈(高点{pos.highest_price:.2f}回撤至{price:.2f})"
 
@@ -406,9 +417,9 @@ class MultiStrategyBacktestV3:
         if pos.pnl_pct <= -stop_pct:
             return True, f"ATR止损({stop_pct*100:.1f}%)"
 
-        # 4. 时间止损：持仓超过 N 天未盈利
-        if days_held >= time_stop_days and pos.pnl_pct <= 0:
-            return True, f"时间止损({days_held}天未盈利)"
+        # 4. 时间止损：持仓超过N天且亏损超过2%才触发（轻微亏损继续持有）
+        if days_held >= time_stop_days and pos.pnl_pct <= -0.02:
+            return True, f"时间止损({days_held}天,亏损{pos.pnl_pct*100:.1f}%)"
 
         return False, ""
 
@@ -626,11 +637,13 @@ class MultiStrategyBacktestV3:
                     final_weight = min(1.0, best_sig_weight * position_scale)
 
                     se = self.strategy_engines.get(best_strategy)
-                    if se and se.trades:
+                    if se and se.trades and len(se.trades) >= 5:
                         wins = [t for t in se.trades if t.pnl > 0]
                         wr = len(wins) / len(se.trades)
                         avg_w = np.mean([t.pnl_pct for t in wins]) if wins else 0.03
                         avg_l = abs(np.mean([t.pnl_pct for t in se.trades if t.pnl <= 0])) if se.trades else 0.02
+                        if wr < 0.2 and len(se.trades) >= 10:
+                            continue
                     else:
                         wr, avg_w, avg_l = 0.4, 0.03, 0.02
 

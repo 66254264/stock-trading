@@ -127,14 +127,6 @@ class PaperBroker(BrokerBase):
                 timestamp=now, strategy=strategy,
             )
 
-        if code in self.positions:
-            return OrderResult(
-                order_id=order_id, code=code, side=OrderSide.BUY,
-                status=OrderStatus.REJECTED, requested_price=price,
-                requested_shares=shares, reject_reason="已持有该股票",
-                timestamp=now, strategy=strategy,
-            )
-
         volume = kwargs.get("volume", 100000)
         amount_hint = kwargs.get("amount", 1e8)
         turnover = kwargs.get("turnover", 2.0)
@@ -158,12 +150,22 @@ class PaperBroker(BrokerBase):
             )
 
         self.cash -= total_cost
-        self.positions[code] = BrokerPosition(
-            code=code, shares=shares, avg_cost=exec_price,
-            current_price=exec_price, market_value=total_amount,
-            buy_date=date.today().isoformat(), strategy=strategy,
-            frozen_shares=shares,  # T+1: 当日买入冻结
-        )
+
+        if code in self.positions:
+            pos = self.positions[code]
+            old_cost_total = pos.avg_cost * pos.shares
+            new_cost_total = exec_price * shares
+            pos.avg_cost = (old_cost_total + new_cost_total) / (pos.shares + shares)
+            pos.shares += shares
+            pos.frozen_shares += shares
+            pos.update_price(exec_price)
+        else:
+            self.positions[code] = BrokerPosition(
+                code=code, shares=shares, avg_cost=exec_price,
+                current_price=exec_price, market_value=total_amount,
+                buy_date=date.today().isoformat(), strategy=strategy,
+                frozen_shares=shares,
+            )
 
         result = OrderResult(
             order_id=order_id, code=code, side=OrderSide.BUY,
